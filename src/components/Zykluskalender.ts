@@ -27,8 +27,8 @@ export function phaseOf(day: number): Phase {
 /** How thick the lining of the womb is, from 0 (none) to 100 (thickest). */
 export function liningThickness(day: number): number {
   const d = clampDay(day);
-  if (d <= BLEEDING_END) return 40 - (d - 1) * 7; // it is shed during the bleeding: 40 down to 12
-  if (d < OVULATION_DAY) return 12 + Math.round(((d - BLEEDING_END) * 58) / (OVULATION_DAY - BLEEDING_END)); // it grows
+  if (d <= BLEEDING_END) return 30 - (d - 1) * 6; // it is shed during the bleeding: 30 down to 6
+  if (d < OVULATION_DAY) return 6 + Math.round(((d - BLEEDING_END) * 64) / (OVULATION_DAY - BLEEDING_END)); // it grows
   if (d <= 26) return 80; // thick, ready for an egg cell
   return 80 - (d - 26) * 15; // the last days: it loosens (65, 50)
 }

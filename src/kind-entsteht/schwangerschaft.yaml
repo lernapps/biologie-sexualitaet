@@ -17,7 +17,7 @@ blocks:
     title: Die Schwangerschaft in sechs Stufen
     blocks:
       - type: text
-        text: Eine Schwangerschaft dauert etwa 40 Wochen, das sind rund 9 Monate. Ziehe den Regler und schau, womit sich die Größe des Kindes vergleichen lässt.
+        text: Eine Schwangerschaft dauert etwa 40 Wochen, das sind rund 9 Monate. Ärztinnen zählen die Wochen ab dem ersten Tag der letzten Regelblutung. Die Befruchtung liegt dann etwa in Woche 2. Ziehe den Regler und schau, womit sich die Größe des Kindes vergleichen lässt.
       - type: vue-component
         id: zeitleiste
         component: Schwangerschaftszeitleiste
@@ -29,7 +29,7 @@ blocks:
           pictureLabel: "Zeichnung: Größenvergleich, {vergleich}"
           scaleNote: Die Zeichnungen sind nicht maßstabsgetreu.
         nojs: |
-          Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohnsamen. 8. Woche: so groß wie eine mittelgroße Weintraube. 12. Woche: so groß wie eine Aprikose, rund 20 Gramm. 20. Woche: so groß wie eine Honigmelone, rund 400 Gramm, erste leichte Bewegungen spürbar. 28. Woche: etwa 35 Zentimeter lang, rund 1000 Gramm, so groß wie ein Blumenkohl. 40. Woche: zur Geburt meist 48 bis 54 Zentimeter lang und 3000 bis 4000 Gramm schwer.
+          Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohnsamen. 8. Woche: so groß wie eine mittelgroße Weintraube. 12. Woche: so groß wie eine Aprikose, rund 20 Gramm. 20. Woche: so groß wie eine Honigmelone, rund 400 Gramm, erste leichte Bewegungen spürbar. 28. Woche: etwa 35 Zentimeter lang, rund 1200 Gramm, so groß wie ein Blumenkohl. 40. Woche: zur Geburt meist 48 bis 54 Zentimeter lang und 3000 bis 4000 Gramm schwer.
       - type: single-choice
         id: drei-monate
         text: Mia sagt, nach drei Monaten sei das Baby schon so groß wie ein Neugeborenes. Was zeigt die Zeitleiste?
@@ -56,7 +56,7 @@ blocks:
         explanation: So heißt das Kind in den ersten Wochen, in denen sich seine Organe anlegen.
       - type: definition
         term: Fötus
-        explanation: So heißt das Kind ab etwa der 9. Woche nach der Befruchtung bis zur Geburt.
+        explanation: So heißt das Kind ab etwa der 9. Woche nach der Befruchtung bis zur Geburt. In der Zählung der Zeitleiste ist das etwa die 11. Woche.
       - type: definition
         term: Plazenta
         explanation: Das Organ in der Gebärmutter, das das Kind mit dem Blut der Mutter verbindet. Man sagt auch Mutterkuchen.
@@ -66,16 +66,16 @@ blocks:
       - type: labelled-figure
         image: images/embryo-stufen.svg
         alt: "Sechs Zeichnungen, jede in einer hellblauen Fruchtblase, von links nach rechts immer größer. Marker: 1 Embryo in der 4. Woche, ein winziger gekrümmter Keim, 2 Embryo in der 8. Woche, 3 Fötus in der 12. Woche, 4 Fötus in der 20. Woche, 5 Fötus in der 28. Woche, 6 Kind in der 40. Woche, mit dem Kopf nach unten."
-        caption: Das Kind in der 4., 8., 12., 20., 28. und 40. Woche, schematisch.
+        caption: Das Kind in der 4., 8., 12., 20., 28. und 40. Woche, schematisch. Die Marker stehen über den Kreisen.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
         labels:
-          - { marker: "1", x: 8.3, y: 50, text: 4. Woche }
-          - { marker: "2", x: 25, y: 50, text: 8. Woche }
-          - { marker: "3", x: 41.7, y: 50, text: 12. Woche }
-          - { marker: "4", x: 58.3, y: 50, text: 20. Woche }
-          - { marker: "5", x: 75, y: 50, text: 28. Woche }
-          - { marker: "6", x: 91.7, y: 50, text: 40. Woche }
+          - { marker: "1", x: 8.3, y: 10, text: 4. Woche }
+          - { marker: "2", x: 25, y: 10, text: 8. Woche }
+          - { marker: "3", x: 41.7, y: 10, text: 12. Woche }
+          - { marker: "4", x: 58.3, y: 10, text: 20. Woche }
+          - { marker: "5", x: 75, y: 10, text: 28. Woche }
+          - { marker: "6", x: 91.7, y: 10, text: 40. Woche }
       - type: text
         text: |
           Das Kind liegt in der **Gebärmutter** in der Fruchtblase, die sich nach und nach mit Fruchtwasser füllt. Es isst und atmet nicht selbst. Über die **Plazenta** und die **Nabelschnur** bekommt es Sauerstoff und Nährstoffe aus dem Blut der Mutter.
@@ -135,13 +135,13 @@ blocks:
           - Zitrone
         explanation: Die Vergleiche wachsen mit den Wochen, von der Traube bis zum Blumenkohl.
       - type: true-false
-        id: neugeboren-zwanzig
-        text: Jona meint, in der 20. Woche wiege das Kind schon etwa 3000 Gramm wie bei der Geburt. Jona hat recht.
-        answer: false
-        explanation: In der 20. Woche wiegt das Kind erst rund 400 Gramm. Die 3000 Gramm erreicht es meist erst kurz vor der Geburt.
+        id: zwoelf-zwanzig
+        text: Jona meint, in der 12. Woche wiege das Kind schon rund 20 Gramm. Jona hat recht.
+        answer: true
+        explanation: In der 12. Woche wiegt das Kind rund 20 Gramm und ist etwa so groß wie eine Aprikose. Das Gewicht wächst danach schnell.
   - type: section
     id: ausblick
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Selin fragt weiter: „Wie kommt das Kind wieder heraus, und was darf Tante Aylin nicht tun?“ Darum geht es auf der nächsten Seite."
+        text: "Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es um den Zettel mit der Geburt."

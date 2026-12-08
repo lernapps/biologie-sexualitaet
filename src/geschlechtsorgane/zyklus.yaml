@@ -57,7 +57,10 @@ blocks:
     blocks:
       - type: definition
         term: Menstruationszyklus
-        explanation: Der Ablauf, der sich im Körper etwa jeden Monat wiederholt. Er beginnt am ersten Tag der Blutung.
+        explanation: Der Ablauf, der sich im Körper etwa alle 4 Wochen wiederholt. Er beginnt am ersten Tag der Blutung.
+      - type: definition
+        term: Gebärmutterschleimhaut
+        explanation: Die weiche Schicht, die das Innere der Gebärmutter auskleidet. Sie baut sich in jedem Zyklus neu auf.
       - type: definition
         term: Eisprung
         explanation: Der Moment, in dem eine reife Eizelle aus dem Eierstock in den Eileiter springt.
@@ -102,23 +105,18 @@ blocks:
           - Die reife Eizelle springt in den Eileiter.
           - Die Schleimhaut ist dick und bereit für eine Eizelle.
         explanation: Der Zyklus beginnt mit der Blutung. Dann wächst die Schleimhaut, es folgt der Eisprung, und danach wartet die dicke Schleimhaut auf eine befruchtete Eizelle.
-      - type: single-choice
-        id: kalender-deuten
-        text: Selin hat am 3. Tag ihres Zyklus Blutung. Wann ist ungefähr ihr Eisprung, wenn der Zyklus wie im Kalender 28 Tage dauert?
-        options:
-          - text: An Tag 3, denn da beginnt der Zyklus.
-            correct: false
-            info: An Tag 3 ist noch die Blutung. Der Eisprung kommt erst später.
-          - text: Ungefähr an Tag 14, in der Mitte des Zyklus.
-            correct: true
-            info: Richtig. Bei 28 Tagen liegt er etwa in der Mitte, kann aber ein paar Tage früher oder später kommen.
-          - text: Ungefähr an Tag 28, am Ende des Zyklus.
-            correct: false
-            info: Am Ende des Zyklus wird die Schleimhaut abgestoßen.
-          - text: Immer genau an Tag 14, nie früher oder später.
-            correct: false
-            info: Auch bei 28 Tagen kann der Eisprung ein paar Tage früher oder später sein.
-        explanation: Der Eisprung liegt ungefähr in der Mitte des Zyklus, aber nicht bei jedem Zyklus am selben Tag.
+      - type: number
+        id: eisprung-32
+        text: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor der nächsten Blutung liegt. An welchem Tag des Zyklus ist er dann?
+        answer: 18
+        tolerance: 0
+        unit: Tag
+        mistakes:
+          - answer: 14
+            message: Tag 14 gilt für einen Zyklus mit 28 Tagen. Hier ist der Zyklus länger, der Eisprung rückt mit.
+          - answer: 16
+            message: 16 ist die Mitte von 32 Tagen. Gerechnet wird aber vom Ende des Zyklus aus, 14 Tage zurück.
+        explanation: 32 minus 14 sind 18. Bei einem längeren Zyklus liegt der Eisprung später. Der Tag 14 im Kalender ist nur ein Beispiel.
       - type: single-choice
         id: fall-unregelmaessig
         text: Mias Zyklus dauert einmal 26 Tage, dann 33 Tage. Sie hat erst seit einem Jahr ihre Regelblutung. Was stimmt?
@@ -146,4 +144,4 @@ blocks:
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Die nächste Frage aus der Fragenbox beginnt das nächste Kapitel: „Wie kommt das Baby in den Bauch?“"
+        text: "Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der Eizelle zum Kind“ mit dem nächsten Zettel."

@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Frau Berg zieht den Zettel: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
+          Frau Berg zieht den nächsten Zettel: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
 
           Sie sagt: „Wir schauen uns beide an. Wir fangen in alphabetischer Reihenfolge an, also mit den männlichen. Dann folgen die weiblichen, und am Ende vergleichen wir.“
 
@@ -44,13 +44,13 @@ blocks:
         explanation: Die Organe, mit denen Menschen Kinder zeugen oder bekommen können.
       - type: definition
         term: Spermienzelle
-        explanation: Die männliche Keimzelle. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt.
+        explanation: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
       - type: definition
         term: Keimdrüse
         explanation: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
       - type: text
         text: |
-          Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
+          Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
       - type: labelled-figure
         image: images/maennlich-seitenschnitt.svg
         alt: "Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack."
@@ -64,7 +64,7 @@ blocks:
           - { marker: "4", x: 67.1, y: 48.0, text: Bläschendrüse }
           - { marker: "5", x: 54.6, y: 50.7, text: Prostata }
           - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
-          - { marker: "7", x: 24.6, y: 67.8, text: Penis }
+          - { marker: "7", x: 40, y: 55.5, text: Penis }
           - { marker: "8", x: 40.6, y: 91, text: Hodensack }
       - type: table
         caption: Was jedes Organ tut
@@ -75,7 +75,7 @@ blocks:
           - ["Nebenhoden", "hier reifen die Spermienzellen und warten"]
           - ["Samenleiter", "leiten die Spermienzellen weiter"]
           - ["Prostata und Bläschendrüse", "bilden Flüssigkeit, in der die Spermienzellen schwimmen"]
-          - ["Harn-Samen-Röhre", "führt Urin oder Samenflüssigkeit nach außen, nie beides zugleich"]
+          - ["Harn-Samen-Röhre", "führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich"]
           - ["Penis", "bringt Urin und Samenflüssigkeit nach außen"]
           - ["Hodensack", "hält die Hoden etwas kühler"]
       - type: text
@@ -113,7 +113,7 @@ blocks:
               - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
               - { marker: "8", x: 40.6, y: 91, text: Hodensack }
         distractors:
-          - Eileiter
+          - Harnblase
         explanation: Die Bilder zeigen die Organe in einem Schnitt von der Seite. Hoden und Nebenhoden liegen zusammen im Hodensack.
       # ordering+
       - type: ordering
@@ -164,4 +164,4 @@ blocks:
     title: Und jetzt?
     blocks:
       - type: text
-        text: Jetzt sind die weiblichen Geschlechtsorgane dran. Dort liegt vieles innen im Bauch.
+        text: Auf der nächsten Seite, „Die weiblichen Geschlechtsorgane“, geht es weiter. Dort liegt vieles innen im Bauch.

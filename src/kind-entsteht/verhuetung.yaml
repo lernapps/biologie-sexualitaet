@@ -17,7 +17,7 @@ blocks:
     title: Wo kann man eingreifen?
     blocks:
       - type: text
-        text: Ein Kind kann nur entstehen, wenn eine Spermienzelle auf eine Eizelle trifft und sich die Zellkugel einnistet. Im Kalender kennst du den Eisprung. Ziehe den Regler zum Eisprung und schau, was dann passiert.
+        text: Ein Kind kann nur entstehen, wenn eine Spermienzelle auf eine Eizelle trifft und sich die Zellkugel einnistet. Im Kalender kennst du den Eisprung. Ziehe den Regler zum Eisprung und schau, was dann passiert. Bei jeder Frau liegt der Eisprung an einem anderen Tag. Tag 14 ist nur ein Beispiel.
       - type: vue-component
         id: kalender
         component: Zykluskalender
@@ -37,23 +37,6 @@ blocks:
           start: 14
         nojs: |
           Ein Kalender mit 28 Tagen. Tag 1 bis 5: Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung. Tag 15 bis 28: Die Schleimhaut ist dick, danach wird sie abgestoßen, wenn keine Eizelle befruchtet wurde.
-      - type: single-choice
-        id: pille-eisprung
-        text: Die Pille verhindert den Eisprung. Welcher Tag im Kalender fällt damit weg?
-        options:
-          - text: Tag 3, weil dann die Blutung ist.
-            correct: false
-            info: An Tag 3 ist die Regelblutung. Sie kommt bei der Pille meist weiter, nur der Eisprung fehlt.
-          - text: Tag 14, weil dann die Eizelle springt.
-            correct: true
-            info: Richtig. Ohne Eisprung gibt es keine Eizelle, die befruchtet werden kann.
-          - text: Tag 20, weil dann die Schleimhaut dick ist.
-            correct: false
-            info: Die dicke Schleimhaut ist nicht das, was die Pille verhindert.
-          - text: Tag 28, weil dann der Zyklus endet.
-            correct: false
-            info: Der Zyklus endet immer. Die Pille greift beim Eisprung ein.
-        explanation: Die Pille verhindert den Eisprung. Ohne Eizelle kann kein Kind entstehen.
   - type: section
     id: erklaerung
     title: Methoden der Verhütung
@@ -61,6 +44,12 @@ blocks:
       - type: definition
         term: Verhütung
         explanation: Alles, was eine Schwangerschaft verhindert.
+      - type: definition
+        term: Pille
+        explanation: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Sie verhindert den Eisprung.
+      - type: definition
+        term: Kupferspirale
+        explanation: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein.
       - type: definition
         term: Kondom
         explanation: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Samenflüssigkeit bleibt darin.
@@ -77,11 +66,11 @@ blocks:
         rows:
           - ["Kondom", "Spermien kommen nicht zur Eizelle", "ja"]
           - ["Pille", "kein Eisprung", "nein"]
-          - ["Spirale", "Spermien weniger beweglich, Einnistung schwerer", "nein"]
+          - ["Kupferspirale", "Spermien weniger beweglich, Einnistung schwerer", "nein"]
       - type: text
         text: |
-          Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Spirale verhindern nur eine Schwangerschaft. Die Pille und die Spirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher.
-          Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia. Die Beratung unterliegt der Schweigepflicht.
+          Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher.
+          Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin darf nichts weitererzählen.
   - type: section
     id: merke
     title: Merke
@@ -144,7 +133,7 @@ blocks:
         explanation: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
       - type: multiple-choice
         id: beratung
-        text: Wohin kann sich Mia wenden, wenn sie Fragen zu Verhütung hat?
+        text: Wohin kann sich eine Jugendliche wenden, wenn sie Fragen zu Verhütung hat?
         options:
           - text: Zu einer Frauenärztin oder einem Frauenarzt.
             correct: true
@@ -152,9 +141,9 @@ blocks:
           - text: Zu pro familia, einer Beratungsstelle.
             correct: true
             info: Richtig. Dort wird kostenlos beraten, und alles bleibt vertraulich.
-          - text: In irgendein Internetforum, dort weiß jeder Bescheid.
+          - text: Zu einer Freundin, die schon Erfahrung damit hat.
             correct: false
-            info: Im Forum kann jeder schreiben, auch ohne Fachwissen. Das ist nicht verlässlich.
+            info: Eine Freundin kann zuhören, hat aber kein Fachwissen und weiß nicht alles.
           - text: Nur zu den Eltern, sonst darf niemand beraten.
             correct: false
             info: Beratungsstellen dürfen beraten und müssen schweigen. Die Eltern sind eine Möglichkeit, aber nicht die einzige.
@@ -164,4 +153,4 @@ blocks:
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Damit sind alle Zettel dieses Kapitels beantwortet. Später lernst du mehr: Hormone im Zyklus, Verhütungsmethoden im Vergleich und der Schutz vor Infektionen."
+        text: "Damit sind alle Zettel dieses Kapitels beantwortet."

@@ -28,7 +28,7 @@ blocks:
             info: Auch ein Nippen bringt Alkohol ins Blut und über die Plazenta zum Kind.
           - text: Sie trinkt keinen, weil Alkohol zum Kind gelangt.
             correct: true
-            info: Richtig. Das Kind hat dann denselben Alkoholspiegel wie die Mutter.
+            info: Richtig. Das Kind hat dann so viel Alkohol im Blut wie die Mutter.
           - text: Sie trinkt ihn nur im ersten Monat nicht, danach geht es.
             correct: false
             info: In der ganzen Schwangerschaft sollte sie auf Alkohol verzichten.
@@ -45,19 +45,19 @@ blocks:
         explanation: Die Öffnung der Gebärmutter nach unten. Sie ist in der Schwangerschaft geschlossen und öffnet sich bei der Geburt.
       - type: text
         text: |
-          Die Geburt hat drei Phasen. Zuerst kommen die **Wehen**, und der **Muttermund** öffnet sich bis auf etwa 10 Zentimeter. Das ist die längste Phase, beim ersten Kind oft viele Stunden. Dann wird das Kind mit Presswehen geboren. Zuletzt löst sich die Plazenta und kommt als Nachgeburt heraus. Eine Hebamme oder eine Ärztin begleitet die Geburt. Manchmal ist ein **Kaiserschnitt** nötig, eine Operation, bei der das Kind durch die Bauchdecke geholt wird.
+          Die Geburt hat drei Phasen. Zuerst kommen die **Wehen**, und der **Muttermund** öffnet sich bis auf etwa 10 Zentimeter. Das ist die längste Phase, beim ersten Kind oft viele Stunden. Dann presst die Mutter bei den Wehen mit, und das Kind wird geboren. Zuletzt löst sich die Plazenta und kommt als Nachgeburt heraus. Eine Hebamme, die bei Geburten hilft, oder eine Ärztin begleitet die Geburt. Manchmal ist ein **Kaiserschnitt** nötig, eine Operation, bei der Ärztinnen und Ärzte das Kind sicher durch einen Schnitt im Bauch holen.
       - type: table
         caption: Wie sich eine Schwangere schützt
         header: ["Was", "Warum"]
         rowHeaders: true
         rows:
-          - ["Kein Alkohol", "Alkohol gelangt zum Kind, es hat denselben Spiegel"]
+          - ["Kein Alkohol", "Alkohol gelangt zum Kind, es hat so viel im Blut wie die Mutter"]
           - ["Nicht rauchen", "Rauch enthält rund 250 giftige Stoffe, viele erreichen das Kind"]
           - ["Medikamente", "Nur nach Rücksprache, auch rezeptfreie"]
           - ["Vorsorge", "Regelmäßige Termine zeigen früh, ob alles gut ist"]
       - type: text
         text: |
-          Zur **Vorsorge** gehört der Mutterpass, in dem alle Untersuchungen stehen. Die Krankenkassen übernehmen die Kosten.
+          Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen stehen. Die Krankenkassen bezahlen sie.
   - type: section
     id: merke
     title: Merke
@@ -93,9 +93,9 @@ blocks:
           - text: Tabakrauch enthält rund 250 giftige Stoffe.
             correct: true
             info: Richtig. Viele davon gelangen über die Nabelschnur zum Kind.
-          - text: Eine gute Mutter hört sofort mit allem auf, was Spaß macht.
+          - text: Wer in der Schwangerschaft Wein trinkt, ist eine schlechte Mutter.
             correct: false
-            info: Das ist eine Wertung, und sie trifft auch sachlich nicht zu.
+            info: Das ist eine Meinung über einen Menschen. Sie lässt sich nicht nachprüfen.
         explanation: Fakten kann man nachprüfen. Wertungen drücken eine Meinung über Menschen aus.
       - type: single-choice
         id: fall-tabletten
@@ -104,7 +104,7 @@ blocks:
           - text: Rezeptfreie Tabletten sind immer harmlos, sie nimmt eine.
             correct: false
             info: Auch rezeptfreie Medikamente können dem Kind schaden.
-          - text: Sie fragt vorher in der Apotheke, ob sie passen.
+          - text: Sie fragt vorher die Ärztin oder in der Apotheke.
             correct: true
             info: Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
           - text: Sie nimmt eine halbe, dann ist es nur halb so schlimm.
@@ -125,11 +125,11 @@ blocks:
           - left: Vorsorge
             right: Sie zeigt früh, wenn etwas nicht stimmt.
         distractors:
-          - Das Kind wird sonst zu groß.
+          - Das Kind bekommt sonst zu wenig Platz.
         explanation: Jeder Schutz hat einen Grund, der aus der Versorgung über Plazenta und Nabelschnur folgt.
   - type: section
     id: ausblick
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, dass ein Kind entsteht?“"
+        text: "Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frage aus der Fragenbox in diesem Kapitel."

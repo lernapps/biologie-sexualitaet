@@ -59,13 +59,13 @@ blocks:
         rows:
           - ["Wer will es?", "alle", "nicht alle"]
           - ["Nein, Stopp", "gilt", "zählt nicht"]
-          - ["Gefühl", "gut", "schlecht"]
-          - ["Geheimnis", "nein", "wird verlangt"]
+          - ["Gefühl", "gut", "ungut oder verwirrend"]
+          - ["Schweigen", "nicht verlangt", "verlangt"]
       - type: text
         text: |
           **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
-          Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111.
+          Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist.
   - type: section
     id: merke
     title: Merke
@@ -92,7 +92,7 @@ blocks:
           - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
             correct: false
             info: Das ist gewollte Nähe. Beide wollen es.
-          - text: Ein älterer Junge hält Tarek fest, obwohl der wegwill.
+          - text: Ein älterer Junge hält Selin fest, obwohl sie wegwill.
             correct: true
             info: Richtig. Er übergeht Tareks Willen.
         explanation: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
@@ -103,7 +103,7 @@ blocks:
           - text: Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia.
             correct: false
             info: Das ist ein gutes Geheimnis. Es macht Freude und bleibt nur kurz geheim.
-          - text: Jonas Cousin verlangt, dass Jona verschweigt, wie er ihn gegen seinen Willen festgehalten hat.
+          - text: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.
             correct: true
             info: Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
           - text: Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten.
@@ -115,35 +115,35 @@ blocks:
         explanation: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
       - type: single-choice
         id: foto-weiterschicken
-        text: Jona hat ein peinliches Foto von Tarek. Darf er es in den Klassenchat schicken?
+        text: Mia hat ein peinliches Foto von Selin. Darf sie es in den Klassenchat schicken?
         options:
           - text: Ja, es ist ja nur ein Spaß für die Klasse.
             correct: false
-            info: Auch ein Spaß ist ein Eingriff, wenn Tarek es nicht will.
-          - text: Ja, weil Jona das Foto selbst gemacht hat.
+            info: Auch ein Spaß ist ein Eingriff, wenn Selin es nicht will.
+          - text: Ja, weil Mia das Foto selbst gemacht hat.
             correct: false
-            info: Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Tarek.
-          - text: Nein, nur Tarek entscheidet, wer das Foto sieht.
+            info: Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Selin.
+          - text: Nein, nur Selin entscheidet, wer das Foto sieht.
             correct: true
             info: Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-          - text: Ja, wenn er Tarek vorher kurz Bescheid sagt.
+          - text: Ja, wenn sie Selin vorher kurz Bescheid sagt.
             correct: false
-            info: Bescheid sagen reicht nicht. Tarek muss ausdrücklich Ja sagen dürfen.
-        explanation: Jeder entscheidet selbst, ob Bilder von ihm weitergeschickt werden.
+            info: Bescheid sagen reicht nicht. Selin muss ausdrücklich Ja sagen dürfen.
+        explanation: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
       - type: single-choice
         id: grenze-achten
-        text: Jona kitzelt Tarek. Tarek ruft Stopp, Jona lacht und macht weiter. Was ist richtig?
+        text: Mia kitzelt Selin. Selin ruft Stopp, Mia lacht und macht weiter. Was ist richtig?
         options:
-          - text: Jona darf weitermachen, weil es nur ein Spiel ist.
+          - text: Mia darf weitermachen, weil es nur ein Spiel ist.
             correct: false
             info: Wenn einer Stopp sagt, ist es kein Spiel mehr.
-          - text: Jona darf weitermachen, wenn Tarek dabei lacht.
+          - text: Mia darf weitermachen, wenn Selin dabei lacht.
             correct: false
             info: Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
-          - text: Jona soll noch einmal fragen, ob Tarek das wirklich meint.
+          - text: Mia soll noch einmal fragen, ob Selin das wirklich meint.
             correct: false
             info: Das Stopp war deutlich. Nachfragen ist nicht nötig.
-          - text: Jona muss sofort aufhören, auch wenn er es lustig meint.
+          - text: Mia muss sofort aufhören, auch wenn sie es lustig meint.
             correct: true
             info: Richtig. Ein Stopp gilt immer, auch bei Freunden.
         explanation: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
@@ -168,9 +168,9 @@ blocks:
           - left: Eltern, Lehrkräfte, Schulsozialarbeit
             right: Erwachsene, denen du vertraust und die du kennst.
           - left: Nummer gegen Kummer, 116 111
-            right: Kostenlose, anonyme Beratung für Kinder und Jugendliche.
+            right: Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.
           - left: Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530
-            right: Anonyme Beratung nach Übergriffen, kostenlos.
+            right: Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
         distractors:
           - Nur für Erwachsene mit einem Anliegen.
         explanation: Es gibt Hilfe in der Nähe und anonym am Telefon.
@@ -179,4 +179,4 @@ blocks:
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“"
+        text: "Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Menstruationszyklus“, sieht sich die Klasse an, wie die Geschlechtsorgane aussehen und wozu sie da sind."

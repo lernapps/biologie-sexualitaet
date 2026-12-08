@@ -46,6 +46,9 @@ blocks:
       - type: definition
         term: Befruchtung
         explanation: Eine Spermienzelle dringt in eine Eizelle ein und verschmilzt mit ihr. Dann kann ein Kind entstehen.
+      - type: definition
+        term: Sex
+        explanation: Zwei Erwachsene sind sich körperlich sehr nah, und der Penis kommt in die Scheide. Beim Samenerguss gelangen Spermienzellen hinein. Sex ist nur in Ordnung, wenn beide es wollen.
       - type: table
         caption: Eizelle und Spermienzelle im Vergleich
         header: ["Merkmal", "Eizelle", "Spermium"]
@@ -56,7 +59,7 @@ blocks:
           - ["Lebt", "12 bis 24 Stunden", "bis 5 Tage"]
       - type: text
         text: |
-          Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben, weil beide es wollen. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
+          Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
       - type: labelled-figure
         image: images/befruchtung-weg.jpg
         alt: "Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg."
@@ -64,7 +67,7 @@ blocks:
         source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
         licence: CC-BY-SA-4.0
         labels:
-          - { marker: "1", x: 10.8, y: 53.2, text: Eizelle nach dem Eisprung }
+          - { marker: "1", x: 16, y: 62, text: Eizelle nach dem Eisprung }
           - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
           - { marker: "3", x: 14.8, y: 14.6, text: Zwei Zellen }
           - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
@@ -109,7 +112,7 @@ blocks:
             source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
             licence: CC-BY-SA-4.0
             labels:
-              - { marker: "1", x: 10.8, y: 53.2, text: Eizelle nach dem Eisprung }
+              - { marker: "1", x: 16, y: 62, text: Eizelle nach dem Eisprung }
               - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
               - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
               - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
@@ -117,14 +120,14 @@ blocks:
         explanation: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
       - type: number
         id: spermien-tage
-        text: "Spermienzellen leben im Körper einer Frau bis zu 5 Tage. Die Eizelle lebt nach dem Eisprung 12 bis 24 Stunden. Wie viele Tage vor dem Eisprung können Spermienzellen höchstens in den Körper gelangt sein und trotzdem noch befruchten?"
+        text: Sex war am Montag, der Eisprung ist am Samstag. Wie viele Tage liegen dazwischen?
         answer: 5
         tolerance: 0
         unit: Tage
         mistakes:
-          - answer: 1
-            message: 1 Tag ist die Lebensdauer der Eizelle, nicht der Spermienzellen.
-        explanation: Spermienzellen überleben bis zu 5 Tage. Darum kann eine Befruchtung auch noch einige Tage nach dem Sex stattfinden.
+          - answer: 4
+            message: Zähle von Montag bis Samstag Tag für Tag weiter, der Samstag zählt mit als der fünfte Tag nach dem Montag.
+        explanation: Montag bis Samstag sind 5 Tage. So lange können Spermienzellen im Körper einer Frau leben. Eine Befruchtung ist also noch möglich, wenn die Eizelle am Samstag springt.
       - type: single-choice
         id: kuessen
         text: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?
@@ -147,4 +150,4 @@ blocks:
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Die nächste Frage aus der Fragenbox lautet: „Wie groß ist das Baby nach drei Monaten?“ Das siehst du auf der nächsten Seite."
+        text: "Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie groß das Kind nach drei Monaten ist."

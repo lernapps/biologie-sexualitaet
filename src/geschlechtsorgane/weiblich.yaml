@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Frau Berg bleibt bei der Frage von vorhin: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“ Jetzt sind die weiblichen Organe dran.
+          Frau Berg bleibt bei der Frage von der Seite „Die männlichen Geschlechtsorgane“: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“ Jetzt sind die weiblichen Organe dran.
 
           Am Ende dieser Seite kannst du Bau und Aufgaben der weiblichen **Geschlechtsorgane** beschreiben und sie mit den männlichen vergleichen.
   - type: section
@@ -22,23 +22,8 @@ blocks:
         caption: Die inneren weiblichen Geschlechtsorgane, von vorn gesehen.
         source: "Vereinfachte Neuzeichnung nach Scheme female reproductive system-de-2.svg (CDC, Mysid, Hic et nunc; gemeinfrei; Wikimedia Commons), Bearbeitung Oliver Jägle"
         licence: CC-BY-SA-4.0
-      - type: single-choice
-        id: paare
-        text: Schau dir das Schema an. Welche Aussage über die Organe stimmt?
-        options:
-          - text: Die Eierstöcke gibt es zweimal, die Gebärmutter nur einmal.
-            correct: true
-            info: Richtig. Links und rechts liegt je ein Eierstock, die Gebärmutter ist einzeln.
-          - text: Die Gebärmutter gibt es zweimal, die Eierstöcke nur einmal.
-            correct: false
-            info: Es ist genau umgekehrt. Die Gebärmutter ist in der Mitte und einzeln.
-          - text: Alle Organe im Bild gibt es nur ein einziges Mal.
-            correct: false
-            info: Eierstöcke und Eileiter gibt es links und rechts.
-          - text: Alle Organe im Bild gibt es genau zweimal, links und rechts.
-            correct: false
-            info: Gebärmutter und Scheide gibt es nur einmal.
-        explanation: Eierstöcke und Eileiter liegen paarweise links und rechts. Gebärmutter und Scheide gibt es nur einmal.
+      - type: text
+        text: Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Die Namen lernst du gleich.
   - type: section
     id: erklaerung
     title: Aufbau und Aufgaben
@@ -74,10 +59,10 @@ blocks:
           - ["Gebärmutter", "hier wächst ein Kind, wenn eine Frau schwanger ist"]
           - ["Gebärmutterhals", "verbindet Gebärmutter und Scheide"]
           - ["Scheide", "dehnbarer Gang zwischen Gebärmutter und außen"]
-          - ["Vulva", "die äußeren Teile, sie schützen den Eingang"]
+          - ["Vulva", "die äußeren Teile mit Schamlippen, Klitoris und Harnröhrenöffnung"]
       - type: text
         text: |
-          Schon zu Beginn der Pubertät liegen in den Eierstöcken etwa 400 000 unreife Eizellen. Es werden also nicht jeden Monat neue Eizellen gebildet. Pro Zyklus reift meist eine.
+          Zur **Vulva** gehören Venushügel, äußere und innere Schamlippen, Klitoris, Harnröhrenöffnung und Scheideneingang. Aus der Harnröhre fließt der Urin. Schon zu Beginn der Pubertät liegen in den Eierstöcken etwa 400 000 unreife Eizellen. Es werden also nicht jeden Monat neue Eizellen gebildet. Pro Zyklus reift meist eine. Der Zyklus ist der Ablauf, der sich etwa alle 4 Wochen wiederholt. Genaueres folgt auf der nächsten Seite.
       - type: labelled-figure
         image: images/weiblich-aussen.svg
         alt: "Schematische Zeichnung der Vulva von vorn. Marker: 1 Venushügel oben, 2 äußere Schamlippen links, 3 innere Schamlippen, 4 Klitoris oben in der Mitte, 5 Harnröhrenöffnung, 6 Scheideneingang unten in der Mitte."
@@ -122,7 +107,7 @@ blocks:
               - { marker: "3", x: 50, y: 38.4, text: Gebärmutter }
               - { marker: "5", x: 50, y: 80.4, text: Scheide }
         distractors:
-          - Hoden
+          - Harnblase
         explanation: Eierstock, Eileiter, Gebärmutter und Scheide gehören zu den inneren Organen. Hoden gibt es nur bei Jungen.
       - type: matching
         id: organ-aufgabe
@@ -155,11 +140,23 @@ blocks:
             correct: false
             info: Beide liegen innen im Bauch.
         explanation: Die Vulva ist außen, die Scheide ist innen.
-      - type: true-false
-        id: eizellen-jeden-monat
-        text: Selin meint, die Eierstöcke bilden jeden Monat neue Eizellen. Selin hat recht.
-        answer: false
-        explanation: Die unreifen Eizellen sind schon vor der Pubertät im Eierstock angelegt, etwa 400 000. Jeden Monat reift davon meist eine.
+      - type: single-choice
+        id: eizellen-vierzig
+        text: Mia fragt, woher die Eizellen einer 40 Jahre alten Frau stammen. Was stimmt?
+        options:
+          - text: Sie werden jeden Monat in den Eierstöcken neu gebildet.
+            correct: false
+            info: Das ist ein Irrtum. Die Eizellen werden nicht jeden Monat neu gebildet.
+          - text: Sie waren schon vor der Pubertät unreif im Eierstock angelegt.
+            correct: true
+            info: Richtig. Aus diesem Vorrat reift ab der Pubertät meist eine pro Zyklus heran.
+          - text: Sie wachsen aus der Gebärmutterschleimhaut nach.
+            correct: false
+            info: Die Schleimhaut hat mit der Bildung von Eizellen nichts zu tun.
+          - text: Sie kommen mit dem Blut aus den Eileitern.
+            correct: false
+            info: Die Eileiter fangen die Eizelle nur auf, sie bilden sie nicht.
+        explanation: Die Eizellen sind schon vor der Pubertät unreif im Eierstock angelegt. Nur eine reift pro Zyklus.
   - type: section
     id: vergleich
     title: Zum Vergleich
@@ -172,11 +169,10 @@ blocks:
           - ["Drüse", "Hoden", "Eierstock"]
           - ["Zelle", "Spermium", "Eizelle"]
           - ["Weg", "Samenleiter", "Eileiter"]
-          - ["Drüsen", "Prostata", "keine"]
           - ["Außen", "Penis", "Vulva"]
   - type: section
     id: ausblick
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Die nächste Frage lautet: „Was ist die Periode, und ist Bluten schlimm?“ Dazu lernst du den Menstruationszyklus kennen."
+        text: "Auf der nächsten Seite, „Der Menstruationszyklus“, geht es um den nächsten Zettel aus der Fragenbox."
