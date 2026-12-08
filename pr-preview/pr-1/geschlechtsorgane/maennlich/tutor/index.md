@@ -146,8 +146,8 @@ Auf der nächsten Seite, „Die weiblichen Geschlechtsorgane“, geht es weiter.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er ist aufgebraucht, denn jede Zelle wird nur einmal gebildet. – Das ist ein Irrtum. Der Vorrat wird nicht aufgebraucht.
   - ✗ Er wird von der Prostata aus ihrer Flüssigkeit aufgefüllt. – Die Prostata bildet nur Flüssigkeit, die Spermienzellen kommen aus den Hoden.
-  - ✓ Er wird laufend durch neue Spermienzellen aus den Hoden aufgefüllt. – Richtig. Die Hoden bilden ab der Pubertät ständig neue.
+  - ✓ Er wird laufend durch neue Spermienzellen aufgefüllt. – Richtig. Die Hoden bilden ab der Pubertät ständig neue.
   - ✗ Er bleibt gleich, denn Spermienzellen leben ewig. – Spermienzellen leben nur begrenzt lange und werden durch neue ersetzt.
-- Lösung: Er wird laufend durch neue Spermienzellen aus den Hoden aufgefüllt.
+- Lösung: Er wird laufend durch neue Spermienzellen aufgefüllt.
 - Erklärung: Spermienzellen werden ab der Pubertät laufend neu gebildet.
 - Link: [../?via=tutor#fall-aufgebraucht](../?via=tutor#fall-aufgebraucht)

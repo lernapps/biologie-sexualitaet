@@ -122,12 +122,15 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 
 ### Aufgabe spermien-tage
 
-- Aufgabe: Sex war am Montag, der Eisprung ist am Samstag. Wie viele Tage liegen dazwischen?
-- Antwortformat: eine Zahl eintippen (Tage)
-- Lösung: 5 Tage
-- Erklärung: Montag bis Samstag sind 5 Tage. So lange können Spermienzellen im Körper einer Frau höchstens leben, im Durchschnitt eher 2 bis 3 Tage. Eine Befruchtung ist also noch möglich, wenn die Eizelle am Samstag springt.
-- Typische Fehler und was die App sagt:
-  - 4: Zähle von Montag bis Samstag Tag für Tag weiter, der Samstag zählt mit als der fünfte Tag nach dem Montag.
+- Aufgabe: Selin fragt, ob eine Befruchtung klappen kann, wenn zwei Erwachsene am Montag Sex haben und der Eisprung erst am Donnerstag ist. Was antwortet Frau Berg?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Nein, die Spermienzellen sterben schon nach einem Tag. – Spermienzellen leben im Körper einer Frau bis zu 5 Tage.
+  - ✗ Nein, die Eizelle ist dann noch nicht da, also treffen sie sich nie. – Die Spermienzellen können warten, bis die Eizelle kommt.
+  - ✓ Ja, die Spermienzellen können bis zu 5 Tage auf die Eizelle warten. – Richtig. Von Montag bis Donnerstag sind es 3 Tage, das reicht.
+  - ✗ Ja, aber nur, wenn die Eizelle den Spermienzellen entgegenschwimmt. – Die Eizelle schwimmt nicht, die Spermienzellen schwimmen zu ihr.
+- Lösung: Ja, die Spermienzellen können bis zu 5 Tage auf die Eizelle warten.
+- Erklärung: Spermienzellen leben bis zu 5 Tage, die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
 - Link: [../?via=tutor#spermien-tage](../?via=tutor#spermien-tage)
 
 ### Aufgabe kuessen

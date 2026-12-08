@@ -90,8 +90,6 @@ Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut
 
 - Aufgabe `fall-deo` (unten)
 
-- Aufgabe `pickel-waschen` (unten)
-
 - Aufgabe `fall-scheide` (unten)
 
 - Aufgabe `tampon-wechsel` (unten)
@@ -123,7 +121,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 
 ### Aufgabe haende-waschen
 
-- Aufgabe: Bring das Händewaschen in die richtige Reihenfolge.
+- Aufgabe: Jona will sich richtig die Hände waschen. Bring die Schritte in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Hände unter dem Wasserhahn nass machen., 2. Seife auf beide Hände geben., 3. 20 bis 30 Sekunden einseifen, auch zwischen den Fingern., 4. Hände abspülen und gut abtrocknen.
 - Erklärung: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen.
@@ -135,25 +133,12 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Er duscht zu selten, einmal am Tag reicht nicht. – Einmal am Tag reicht normalerweise aus.
-  - ✓ Er hat sein verschwitztes T-Shirt nicht gewechselt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
+  - ✓ Er trägt noch das verschwitzte T-Shirt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
   - ✗ Sein Deo wirkt bei Jungen nicht richtig. – Deo wirkt bei allen.
   - ✗ Schweiß riecht nur bei Kranken stark. – Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
-- Lösung: Er hat sein verschwitztes T-Shirt nicht gewechselt.
+- Lösung: Er trägt noch das verschwitzte T-Shirt.
 - Erklärung: Auch die Kleidung muss gewechselt werden, besonders nach dem Sport.
 - Link: [../?via=tutor#fall-deo](../?via=tutor#fall-deo)
-
-### Aufgabe pickel-waschen
-
-- Aufgabe: Mia hat seit zwei Wochen Pickel am Kinn und wäscht sich fünfmal am Tag mit Seife das Gesicht. Was ist das Problem?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu häufiges Waschen reizt die Haut, zweimal reicht. – Richtig. Gesicht morgens und abends sanft reinigen reicht. Bei Akne fragt man die Ärztin.
-  - ✗ Sie wäscht zu selten, deshalb kommen die Pickel immer wieder. – Pickel kommen von der Talgproduktion, nicht von zu wenig Waschen.
-  - ✗ Seife darf man im Gesicht gar nicht benutzen. – Man darf Seife benutzen, aber nicht zu oft und nicht zu fest.
-  - ✗ Pickel gehen nur weg, wenn man sie ausdrückt. – Ausdrücken macht es meist schlimmer und kann Narben geben.
-- Lösung: Zu häufiges Waschen reizt die Haut, zweimal reicht.
-- Erklärung: Sanft reinigen reicht.
-- Link: [../?via=tutor#pickel-waschen](../?via=tutor#pickel-waschen)
 
 ### Aufgabe fall-scheide
 
@@ -170,10 +155,13 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 
 ### Aufgabe tampon-wechsel
 
-- Aufgabe: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon soll möglichst nicht länger als 8 Stunden drin bleiben. Um wie viel Uhr morgens soll er spätestens raus?
-- Antwortformat: eine Zahl eintippen (Uhr)
-- Lösung: 6 Uhr
-- Erklärung: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen.
-- Typische Fehler und was die App sagt:
-  - 30: 22 plus 8 sind 30. Das ist keine Uhrzeit. Nach 24 Uhr beginnt der nächste Tag, ziehe 24 ab.
+- Aufgabe: Selin setzt um 7 Uhr einen Tampon ein. Die Schule geht bis 15 Uhr, die große Pause ist um 11 Uhr. Was ist richtig?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie lässt ihn bis 15 Uhr drin, weil 8 Stunden die Regel sind. – 8 Stunden sind die Obergrenze, besser wechselt man früher.
+  - ✗ Sie wechselt ihn erst abends, damit sie ihn nur einmal braucht. – So lange sollte ein Tampon nicht drin bleiben.
+  - ✗ Sie lässt ihn drin, bis er sich voll anfühlt, egal wie lange. – Die Zeit zählt, nicht das Gefühl.
+  - ✓ Sie wechselt ihn in der großen Pause, nach etwa 4 Stunden. – Richtig. Alle 4 bis 6 Stunden wechseln, also spätestens um 13 Uhr.
+- Lösung: Sie wechselt ihn in der großen Pause, nach etwa 4 Stunden.
+- Erklärung: Tampons wechselt man alle 4 bis 6 Stunden und lässt sie möglichst nicht länger als 8 Stunden drin.
 - Link: [../?via=tutor#tampon-wechsel](../?via=tutor#tampon-wechsel)

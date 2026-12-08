@@ -51,7 +51,7 @@ Am Ende dieser Seite kannst du die Entwicklung vom **Embryo** zum **Fötus** bes
 
 Eine Schwangerschaft dauert etwa 40 Wochen, das sind rund 9 Monate. Ärztinnen zählen die Wochen ab dem ersten Tag der letzten Regelblutung. Die Befruchtung liegt dann etwa in Woche 2. Ziehe den Regler und schau, womit sich die Größe des Kindes vergleichen lässt.
 
-Interaktiv: Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohnsamen. 8. Woche: so groß wie eine mittelgroße Weintraube. 12. Woche: so groß wie eine Aprikose, rund 20 Gramm. 20. Woche: so groß wie eine Honigmelone, rund 400 Gramm, erste leichte Bewegungen spürbar. 28. Woche: etwa 35 Zentimeter lang, rund 1200 Gramm, so groß wie ein Blumenkohl. 40. Woche: zur Geburt meist 48 bis 54 Zentimeter lang und 3000 bis 4000 Gramm schwer.
+Interaktiv: Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohnsamen. 8. Woche: so groß wie eine mittelgroße Weintraube. 12. Woche: so groß wie eine Aprikose, rund 20 Gramm. 20. Woche: so groß wie eine Honigmelone, rund 400 Gramm, erste leichte Bewegungen spürbar. 28. Woche: etwa 35 Zentimeter lang, rund 1000 Gramm, so groß wie ein Blumenkohl. 40. Woche: zur Geburt meist 48 bis 54 Zentimeter lang und 3000 bis 4000 Gramm schwer.
 
 - Aufgabe `drei-monate` (unten)
 
@@ -85,8 +85,6 @@ Wovon sich das Kind ernährt, kommt über die Nabelschnur aus dem Blut der Mutte
 
 - Aufgabe `woche-vergleich` (unten)
 
-- Aufgabe `zwoelf-zwanzig` (unten)
-
 ### Und jetzt?
 
 Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es um den Zettel mit der Geburt.
@@ -106,12 +104,15 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 
 ### Aufgabe gewicht-faktor
 
-- Aufgabe: In der 12. Woche wiegt das Kind rund 20 Gramm, in der 20. Woche rund 400 Gramm. Um das Wievielfache ist es schwerer geworden?
-- Antwortformat: eine Zahl eintippen (mal so schwer)
-- Lösung: 20 mal so schwer
-- Erklärung: 400 geteilt durch 20 sind 20. Das Kind ist in acht Wochen etwa 20-mal so schwer geworden.
-- Typische Fehler und was die App sagt:
-  - 380: 380 Gramm ist der Unterschied. Gefragt ist, wie oft 20 Gramm in 400 Gramm passen.
+- Aufgabe: Ein Kind wiegt in der 12. Woche rund 20 g, in der 20. Woche rund 400 g, in der 28. Woche rund 1000 g und bei der Geburt rund 3500 g. In welchem Abschnitt nimmt es pro Woche am meisten zu?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Zwischen der 12. und der 20. Woche. – Es nimmt dort rund 48 g pro Woche zu, später mehr.
+  - ✗ Zwischen der 20. und der 28. Woche. – Es sind dort rund 75 g pro Woche, später noch mehr.
+  - ✓ Zwischen der 28. Woche und der Geburt. – Richtig. Dort sind es rund 210 g pro Woche, mehr als vorher.
+  - ✗ In allen Abschnitten gleich viel pro Woche. – Die Zunahme wird immer größer.
+- Lösung: Zwischen der 28. Woche und der Geburt.
+- Erklärung: Das Kind nimmt vor allem gegen Ende der Schwangerschaft stark zu.
 - Link: [../?via=tutor#gewicht-faktor](../?via=tutor#gewicht-faktor)
 
 ### Aufgabe halbes-gewicht
@@ -119,12 +120,12 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 - Aufgabe: Mia sagt, in der 28. Woche wiege das Kind schon mehr als die Hälfte seines Geburtsgewichts. Stimmt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein, mit 1200 Gramm wiegt es noch nicht die Hälfte. – Richtig. Bis zur Geburt nimmt das Kind noch viel zu.
+  - ✓ Nein, mit rund 1000 Gramm wiegt es noch nicht die Hälfte. – Richtig. Bis zur Geburt nimmt das Kind noch viel zu.
   - ✗ Ja, in der 28. Woche ist das Kind schon fast fertig. – Es ist noch lange nicht fertig. Das Gewicht steigt danach stark.
-  - ✗ Ja, denn 1200 Gramm sind mehr als die Hälfte von 2000. – Das Geburtsgewicht liegt bei 3000 bis 4000 Gramm, nicht bei 2000.
+  - ✗ Ja, denn 1000 Gramm sind mehr als die Hälfte von 1500. – Das Geburtsgewicht liegt bei 3000 bis 4000 Gramm, nicht bei 2000.
   - ✗ Nein, denn das Kind wiegt erst nach der Geburt etwas. – Auch im Bauch hat das Kind schon ein Gewicht.
-- Lösung: Nein, mit 1200 Gramm wiegt es noch nicht die Hälfte.
-- Erklärung: Das Kind wiegt in der 28. Woche rund 1200 Gramm, bei der Geburt meist 3000 bis 4000 Gramm.
+- Lösung: Nein, mit rund 1000 Gramm wiegt es noch nicht die Hälfte.
+- Erklärung: Das Kind wiegt in der 28. Woche rund 1000 Gramm, bei der Geburt meist 3000 bis 4000 Gramm.
 - Link: [../?via=tutor#halbes-gewicht](../?via=tutor#halbes-gewicht)
 
 ### Aufgabe versorgung
@@ -147,11 +148,3 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 - Lösung: Ende der 8. Woche – Mittelgroße Weintraube; Ende der 12. Woche – Aprikose; Ende der 20. Woche – Honigmelone; 28. Woche – Blumenkohl
 - Erklärung: Die Vergleiche wachsen mit den Wochen, von der Traube bis zum Blumenkohl.
 - Link: [../?via=tutor#woche-vergleich](../?via=tutor#woche-vergleich)
-
-### Aufgabe zwoelf-zwanzig
-
-- Aufgabe: Jona meint, in der 12. Woche wiege das Kind schon rund 20 Gramm. Jona hat recht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: In der 12. Woche wiegt das Kind rund 20 Gramm und ist etwa so groß wie eine Aprikose. Das Gewicht wächst danach schnell.
-- Link: [../?via=tutor#zwoelf-zwanzig](../?via=tutor#zwoelf-zwanzig)

@@ -90,7 +90,7 @@ Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen 
 
 - Aufgabe `fall-unregelmaessig` (unten)
 
-- Aufgabe `alle-gleichzeitig` (unten)
+- Aufgabe `naechste-blutung` (unten)
 
 ### Und jetzt?
 
@@ -130,21 +130,23 @@ Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der 
 
 ### Aufgabe fall-unregelmaessig
 
-- Aufgabe: Mias Zyklus dauert einmal 26 Tage, dann 33 Tage. Sie hat erst seit einem Jahr ihre Regelblutung. Was stimmt?
+- Aufgabe: Mia hat seit einem Jahr ihre Regelblutung. Ihre letzten Zyklen dauerten 26, 33 und 29 Tage. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Zyklus muss immer genau 28 Tage dauern. – Das stimmt nicht. Die Dauer ist bei jedem Menschen anders.
-  - ✗ Dann stimmt etwas mit Mias Körper nicht. – Am Anfang sind schwankende Abstände normal.
-  - ✓ Das ist am Anfang oft so und normal. – Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
-  - ✗ Mia hat sicher etwas falsch gemacht. – Mia kann daran nichts falsch machen. Der Körper stellt sich erst ein.
-- Lösung: Das ist am Anfang oft so und normal.
-- Erklärung: In den ersten Jahren ist der Zyklus oft unregelmäßig. Das ist normal.
+  - ✗ Ein Zyklus muss immer genau 28 Tage dauern, sonst ist es ein Fehler. – Die Dauer ist bei jedem Menschen anders.
+  - ✗ Mia sollte sofort zur Ärztin, weil die Zahlen verschieden sind. – Schwankende Zahlen im ersten Jahr sind normal.
+  - ✓ Die Abstände schwanken, weil sich der Rhythmus erst einpendelt. – Richtig. Auch ein später Eisprung verschiebt die nächste Blutung.
+  - ✗ Die Zahlen zeigen, dass Mia ihre Tage falsch zählt. – Es liegt nicht am Zählen, sondern am noch unregelmäßigen Rhythmus.
+- Lösung: Die Abstände schwanken, weil sich der Rhythmus erst einpendelt.
+- Erklärung: In den ersten Jahren schwanken die Zyklen oft. Das ist normal.
 - Link: [../?via=tutor#fall-unregelmaessig](../?via=tutor#fall-unregelmaessig)
 
-### Aufgabe alle-gleichzeitig
+### Aufgabe naechste-blutung
 
-- Aufgabe: Selin sagt, in einer Klasse hätten alle Mädchen ihre Periode zur gleichen Zeit. Selin hat recht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Jeder Zyklus läuft für sich. Dass Freundinnen zur selben Zeit ihre Periode haben, ist Zufall.
-- Link: [../?via=tutor#alle-gleichzeitig](../?via=tutor#alle-gleichzeitig)
+- Aufgabe: Selins Blutung beginnt am 3. März. Ihr Zyklus dauert 28 Tage. An welchem Tag im März beginnt die nächste Blutung?
+- Antwortformat: eine Zahl eintippen (März)
+- Lösung: 31 März
+- Erklärung: Der Zyklus reicht vom 3. März bis zum 30. März, 28 Tage. Am 31. März beginnt der nächste.
+- Typische Fehler und was die App sagt:
+  - 30: Der Zyklus zählt den ersten Tag der Blutung mit. Dann ist der 28. Tag der 30. März und die nächste Blutung beginnt einen Tag später.
+- Link: [../?via=tutor#naechste-blutung](../?via=tutor#naechste-blutung)

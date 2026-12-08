@@ -117,26 +117,26 @@ Damit sind alle Zettel dieses Kapitels beantwortet.
 
 ### Aufgabe fall-erstes-mal
 
-- Aufgabe: Mia hört von einer Freundin, beim ersten Mal könne man nicht schwanger werden. Was stimmt?
+- Aufgabe: Mia hört von einer Freundin etwas über das erste Mal. Welche Aussage stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das stimmt, denn der Körper ist noch nicht so weit. – Man weiß nicht, wann der erste Eisprung kommt. Er kann schon da sein.
-  - ✗ Das stimmt nur, wenn es vor der ersten Regelblutung ist. – Der erste Eisprung kommt oft vor der ersten Regelblutung. Dann ist man schon fruchtbar.
-  - ✓ Nein, auch beim ersten Mal kann man schwanger werden. – Richtig. Sobald der erste Eisprung da war, kann eine Eizelle befruchtet werden.
-  - ✗ Das stimmt nur an den Tagen mit Regelblutung. – Spermienzellen leben bis zu 5 Tage. Auch dann kann eine Schwangerschaft entstehen.
-- Lösung: Nein, auch beim ersten Mal kann man schwanger werden.
+  - ✗ Beim ersten Mal ist der Körper noch geschützt. – Einen solchen Schutz gibt es nicht.
+  - ✗ Schwanger werden geht erst nach der ersten Regelblutung. – Der erste Eisprung kommt oft vor der ersten Regelblutung.
+  - ✗ Schwanger werden geht nur in den Tagen mit Blutung. – In den Tagen mit Blutung ist es unwahrscheinlicher, aber Spermienzellen leben bis zu 5 Tage.
+  - ✓ Auch beim ersten Mal kann eine Eizelle befruchtet werden. – Richtig. Niemand weiß, wann der erste Eisprung kommt.
+- Lösung: Auch beim ersten Mal kann eine Eizelle befruchtet werden.
 - Erklärung: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
 - Link: [../?via=tutor#fall-erstes-mal](../?via=tutor#fall-erstes-mal)
 
 ### Aufgabe beratung
 
-- Aufgabe: Wohin kann sich eine Jugendliche wenden, wenn sie Fragen zu Verhütung hat?
-- Antwortformat: alle richtigen Antworten wählen
+- Aufgabe: Selin ist 13 und will bei pro familia Fragen zu Verhütung stellen. Sie fürchtet, ihre Eltern erfahren davon. Was gilt?
+- Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu einer Frauenärztin oder einem Frauenarzt. – Richtig. Die Beratung ist vertraulich.
-  - ✓ Zu pro familia, einer Beratungsstelle. – Richtig. Dort wird kostenlos beraten, und alles bleibt vertraulich.
-  - ✗ Zu einer Freundin, die schon Erfahrung damit hat. – Eine Freundin kann zuhören, hat aber kein Fachwissen und weiß nicht alles.
-  - ✗ Nur zu den Eltern, sonst darf niemand beraten. – Beratungsstellen dürfen beraten und müssen schweigen. Die Eltern sind eine Möglichkeit, aber nicht die einzige.
-- Lösung: Zu einer Frauenärztin oder einem Frauenarzt.; Zu pro familia, einer Beratungsstelle.
-- Erklärung: Fachleute beraten vertraulich. Eltern sind eine gute Wahl, aber nicht die einzige.
+  - ✗ Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten. – Beratung ohne Anruf bei den Eltern ist möglich.
+  - ✓ Die Beraterin darf nichts weitererzählen, das ist die Schweigepflicht. – Richtig. Auch wenn Selin noch jung ist, bleibt das Gespräch vertraulich.
+  - ✗ Die Beraterin erzählt es der Schule, damit alle Bescheid wissen. – Die Schule erfährt nichts von dem Gespräch.
+  - ✗ Die Beraterin darf es nur der Ärztin sagen, aber nicht den Eltern. – Auch der Ärztin erzählt sie nichts ohne Erlaubnis.
+- Lösung: Die Beraterin darf nichts weitererzählen, das ist die Schweigepflicht.
+- Erklärung: Beratung ist vertraulich. Die Beraterin darf nichts weitererzählen.
 - Link: [../?via=tutor#beratung](../?via=tutor#beratung)

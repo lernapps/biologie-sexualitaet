@@ -68,7 +68,7 @@ Gewollte Nähe oder Übergriff?:
 - Gefühl | gut | ungut oder verwirrend
 - Schweigen | nicht verlangt | verlangt
 
-**Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
+**Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
 Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist.
 
@@ -114,9 +114,9 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Aufgabe: Welche Situationen sind Übergriffe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe.
+  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe, Selin will sie.
   - ✓ Ein Onkel will Mia küssen, obwohl sie Nein sagt. – Richtig. Er achtet ihr Nein nicht.
-  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe.
+  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe, beide wollen es.
   - ✓ Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro. – Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
 - Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
 - Erklärung: Entscheidend ist, ob alle es wollen und ob niemand Druck macht.
@@ -127,9 +127,9 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Aufgabe: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis.
+  - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis, es macht Freude.
   - ✓ Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat. – Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
-  - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis.
+  - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis, es soll eine Überraschung bleiben.
   - ✓ Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt. – Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
 - Lösung: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.; Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
 - Erklärung: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
@@ -150,15 +150,15 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 ### Aufgabe grenze-achten
 
-- Aufgabe: Mia kitzelt Selin. Selin ruft Stopp, Mia lacht und macht weiter. Was ist richtig?
+- Aufgabe: Selin sagt Nein zu einer Umarmung von Jona und lacht dabei verlegen. Jona sagt, wer lacht, meint es nicht ernst. Was gilt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Mia darf weitermachen, weil es nur ein Spiel ist. – Wenn einer Stopp sagt, ist es kein Spiel mehr.
-  - ✗ Mia darf weitermachen, wenn Selin dabei lacht. – Lachen kann auch Unwohlsein sein.
-  - ✗ Mia soll noch einmal fragen, ob Selin das wirklich meint. – Das Stopp war deutlich.
-  - ✓ Mia muss sofort aufhören, auch wenn sie es lustig meint. – Richtig. Ein Stopp gilt immer, auch bei Freunden.
-- Lösung: Mia muss sofort aufhören, auch wenn sie es lustig meint.
-- Erklärung: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
+  - ✗ Jona darf umarmen, denn das Lachen zeigt, dass sie es eigentlich will. – Lachen kann auch Unsicherheit sein. Das Nein zählt.
+  - ✗ Jona darf einmal nachfassen, ob sie es wirklich so meint. – Das Nein war deutlich und braucht keine Wiederholung.
+  - ✓ Das Nein gilt, auch wenn Selin dabei lacht. – Richtig. Auf das Nein kommt es an, nicht auf das Gesicht.
+  - ✗ Jona darf umarmen, wenn er es freundlich meint. – Freundlich gemeint ist kein Grund, ein Nein zu übergehen.
+- Lösung: Das Nein gilt, auch wenn Selin dabei lacht.
+- Erklärung: Ein Nein gilt, auch wenn jemand dabei lacht.
 - Link: [../?via=tutor#grenze-achten](../?via=tutor#grenze-achten)
 
 ### Aufgabe situation-reaktion

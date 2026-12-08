@@ -90,9 +90,7 @@ Die Zahlen 9 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. 
 
 - Aufgabe `veraenderung-ursache` (unten)
 
-- Aufgabe `jungen-spanne` (unten)
-
-- Aufgabe `fall-frueh` (unten)
+- Aufgabe `zeichen-wer` (unten)
 
 - Aufgabe `fall-stimmung` (unten)
 
@@ -102,15 +100,15 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 
 ### Aufgabe groesse-sagt-nichts
 
-- Aufgabe: Lena und Karim sind beide 11. Frau Berg fragt, welche Beobachtung am wenigsten darüber sagt, wie weit jemand in der Pubertät ist. Was antwortest du?
+- Aufgabe: In der 5b sind Lena (11, 1,55 m, merkt noch nichts), Karim (11, 1,40 m, Pickel und stärkeres Schwitzen) und Anna (10, 1,30 m, Schweiß, Achselhaare und die erste Regelblutung). Wer ist in der Pubertät am weitesten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Körpergröße. – Richtig. Die Größe hängt auch von der Familie ab und verrät wenig.
-  - ✗ Haare unter den Achseln. – Achselhaare sind ein Zeichen der Pubertät und zeigen, dass sie begonnen hat.
-  - ✗ Starkes Schwitzen. – Mehr Schweiß ist ein Zeichen der Pubertät und zeigt, dass sie begonnen hat.
-  - ✗ Der Stimmbruch. – Der Stimmbruch ist ein deutliches Zeichen der Pubertät bei Jungen.
-- Lösung: Die Körpergröße.
-- Erklärung: Wie weit jemand in der Pubertät ist, erkennt man an ihren Zeichen, die Größe sagt wenig darüber.
+  - ✗ Lena, denn sie ist von den dreien die größte. – Die Größe verrät das nicht, sie hängt auch von der Familie ab.
+  - ✗ Karim, denn Pickel sind das deutlichste Zeichen. – Pickel sind ein Zeichen, aber Anna hat mehr Zeichen als Karim.
+  - ✓ Anna, denn bei ihr zeigen sich die meisten Zeichen. – Richtig. Alter und Größe sagen wenig, die Zeichen zeigen den Stand.
+  - ✗ Alle drei gleich, denn sie sind fast gleich alt. – Gleich alt heißt nicht gleich weit.
+- Lösung: Anna, denn bei ihr zeigen sich die meisten Zeichen.
+- Erklärung: Man erkennt den Stand an den Zeichen, nicht an Alter oder Größe.
 - Link: [../?via=tutor#groesse-sagt-nichts](../?via=tutor#groesse-sagt-nichts)
 
 ### Aufgabe jona-berichtigen
@@ -134,39 +132,23 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 - Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
 - Link: [../?via=tutor#veraenderung-ursache](../?via=tutor#veraenderung-ursache)
 
-### Aufgabe jungen-spanne
+### Aufgabe zeichen-wer
 
-- Aufgabe: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre umfasst die Spanne, in der die Pubertät bei den meisten Jungen beginnt?
-- Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 4 Jahre
-- Erklärung: 14 minus 10 sind 4 Jahre.
-- Typische Fehler und was die App sagt:
-  - 14: 14 ist das obere Ende der Spanne. Gefragt ist ihre Länge, also der Abstand zwischen 10 und 14.
-  - 24: Du hast die beiden Zahlen addiert. Gefragt ist der Abstand, also eine Differenz.
-- Link: [../?via=tutor#jungen-spanne](../?via=tutor#jungen-spanne)
-
-### Aufgabe fall-frueh
-
-- Aufgabe: Lara und Eva sind beide 12. Lara hat seit einem Jahr Brüste und ihre erste Regelblutung. Bei Eva hat sich noch nichts verändert. Was ist richtig?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lara ist gesünder, weil sie schon viel weiter ist. – Weiter zu sein heißt nicht gesünder zu sein.
-  - ✗ Eva ist gesünder, weil sie noch ganz ein Kind ist. – Auch Eva ist nicht gesünder.
-  - ✓ Bei beiden kann alles gut sein, früh und spät sind normal. – Richtig. Reden mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111, hilft bei Sorgen.
-  - ✗ Bei einer von beiden stimmt bestimmt etwas nicht. – Das stimmt nicht.
-- Lösung: Bei beiden kann alles gut sein, früh und spät sind normal.
-- Erklärung: Früh und spät sind beide normal.
-- Link: [../?via=tutor#fall-frueh](../?via=tutor#fall-frueh)
+- Aufgabe: Ordne jedem Zeichen zu, bei wem es vorkommt.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Erste Regelblutung – Nur bei Mädchen.; Deutlicher Stimmbruch – Vor allem bei Jungen.; Schweiß und Pickel – Bei Mädchen und Jungen.
+- Erklärung: Manche Zeichen gibt es bei beiden, manche eher bei einem Geschlecht.
+- Link: [../?via=tutor#zeichen-wer](../?via=tutor#zeichen-wer)
 
 ### Aufgabe fall-stimmung
 
-- Aufgabe: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
+- Aufgabe: Tarek ist seit Wochen oft traurig, isst kaum noch und will nicht mehr mit Freunden spielen. Jona sagt, das gehöre eben zur Pubertät. Was ist die beste Antwort?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das kommt nur vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist der Grund.
-  - ✗ Das gibt es nur bei Mädchen, aber nicht bei Jungen. – Auch bei Jungen ändern sich die Gefühle.
-  - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
-  - ✗ Das geht von allein weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es nicht.
-- Lösung: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
-- Erklärung: Gefühle ändern sich bei Jungen wie bei Mädchen.
+  - ✗ Jona hat recht, da muss Tarek jetzt einfach durch. – Stimmungswechsel gehören dazu, Dauertraurigkeit aber nicht einfach.
+  - ✓ Das ist normal, aber so lange Traurigkeit gehört besprochen. – Richtig. Eltern, Lehrkräfte oder die Nummer gegen Kummer, 116 111, helfen.
+  - ✗ Mia soll Tarek aufmuntern, dann ist es bald vorbei. – Aufmuntern allein reicht nicht, wenn es lange anhält.
+  - ✗ Tarek soll es für sich behalten, bis es vergeht, und nichts sagen. – Für sich behalten macht es oft schwerer.
+- Lösung: Das ist normal, aber so lange Traurigkeit gehört besprochen.
+- Erklärung: Stimmungswechsel sind normal. Hält die Traurigkeit lange an, redet man mit einer Vertrauensperson.
 - Link: [../?via=tutor#fall-stimmung](../?via=tutor#fall-stimmung)
