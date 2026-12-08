@@ -9,6 +9,20 @@
       "competencies": [
         "pubertaet"
       ]
+    },
+    {
+      "path": "werden-erwachsen/koerperpflege/",
+      "title": "Körperpflege und Hygiene",
+      "competencies": [
+        "hygiene"
+      ]
+    },
+    {
+      "path": "werden-erwachsen/nein-sagen/",
+      "title": "Mein Körper gehört mir",
+      "competencies": [
+        "sexuelle-selbstbestimmung"
+      ]
     }
   ]
 }
