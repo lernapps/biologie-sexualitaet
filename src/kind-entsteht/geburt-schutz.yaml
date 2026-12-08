@@ -26,7 +26,7 @@ blocks:
           - text: Sie nippt nur kurz, denn dann merkt das Kind es kaum.
             correct: false
             info: Auch ein Nippen bringt Alkohol ins Blut und über die Plazenta zum Kind.
-          - text: Sie trinkt keinen Alkohol, weil er über die Plazenta zum Kind gelangt.
+          - text: Sie trinkt keinen, weil Alkohol zum Kind gelangt.
             correct: true
             info: Richtig. Das Kind hat dann denselben Alkoholspiegel wie die Mutter.
           - text: Sie trinkt ihn nur im ersten Monat nicht, danach geht es.
@@ -104,7 +104,7 @@ blocks:
           - text: Rezeptfreie Tabletten sind immer harmlos, sie nimmt eine.
             correct: false
             info: Auch rezeptfreie Medikamente können dem Kind schaden.
-          - text: Sie fragt vorher in der Apotheke oder bei der Ärztin, ob sie passen.
+          - text: Sie fragt vorher in der Apotheke, ob sie passen.
             correct: true
             info: Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
           - text: Sie nimmt eine halbe, dann ist es nur halb so schlimm.

@@ -123,7 +123,7 @@ blocks:
           - text: Ja, weil Jona das Foto selbst gemacht hat.
             correct: false
             info: Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Tarek.
-          - text: Nein, nur Tarek entscheidet, ob andere das Foto sehen dürfen.
+          - text: Nein, nur Tarek entscheidet, wer das Foto sieht.
             correct: true
             info: Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
           - text: Ja, wenn er Tarek vorher kurz Bescheid sagt.

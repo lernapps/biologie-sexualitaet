@@ -32,10 +32,10 @@ blocks:
           - text: Die Gebärmutter gibt es zweimal, die Eierstöcke nur einmal.
             correct: false
             info: Es ist genau umgekehrt. Die Gebärmutter ist in der Mitte und einzeln.
-          - text: Alle Organe gibt es nur einmal.
+          - text: Alle Organe im Bild gibt es nur ein einziges Mal.
             correct: false
             info: Eierstöcke und Eileiter gibt es links und rechts.
-          - text: Alle Organe gibt es zweimal.
+          - text: Alle Organe im Bild gibt es genau zweimal, links und rechts.
             correct: false
             info: Gebärmutter und Scheide gibt es nur einmal.
         explanation: Eierstöcke und Eileiter liegen paarweise links und rechts. Gebärmutter und Scheide gibt es nur einmal.

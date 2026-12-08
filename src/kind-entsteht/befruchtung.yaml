@@ -29,13 +29,13 @@ blocks:
           - text: Die Eizelle, denn sie ist rund und groß.
             correct: false
             info: Rund und groß heißt nicht beweglich. Die Eizelle wird vom Eileiter weitertransportiert.
-          - text: Die Spermienzelle, denn sie hat einen Schwanz zum Schwimmen.
+          - text: Die Spermienzelle, sie hat einen Schwanz.
             correct: true
             info: Richtig. Der Schwanz treibt sie an, die Eizelle hat keinen.
           - text: Beide, denn beide liegen im Bild nebeneinander.
             correct: false
             info: Dass sie nebeneinander gezeichnet sind, sagt nichts darüber. Die Eizelle hat keinen Antrieb.
-          - text: Keine, beide werden nur getragen.
+          - text: Keine von beiden, beide werden nur getragen.
             correct: false
             info: Die Spermienzelle schwimmt selbst, deshalb hat sie einen Schwanz.
         explanation: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle bewegt sich nicht selbst.
@@ -129,16 +129,16 @@ blocks:
         id: kuessen
         text: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?
         options:
-          - text: Das stimmt, denn beim Küssen gelangen Spermienzellen in den Körper.
+          - text: Ja, denn beim Küssen gelangen Spermienzellen in den Körper.
             correct: false
             info: Beim Küssen gelangen keine Spermienzellen in die Scheide.
-          - text: Das stimmt nicht. Eine Schwangerschaft braucht Spermienzellen in der Scheide.
+          - text: Nein. Dafür müssen Spermienzellen in die Scheide gelangen.
             correct: true
             info: Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
-          - text: Das stimmt nicht, weil beim Küssen die Eizelle nicht reift.
+          - text: Nein, weil beim Küssen die Eizelle nicht reift.
             correct: false
             info: Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
-          - text: Das stimmt nur, wenn man sich lange küsst.
+          - text: Das stimmt nur, wenn man sich sehr lange küsst.
             correct: false
             info: Auch langes Küssen reicht nicht.
         explanation: Zur Befruchtung muss eine Spermienzelle zur Eizelle gelangen. Das geschieht beim Küssen nicht.

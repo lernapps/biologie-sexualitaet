@@ -29,13 +29,13 @@ blocks:
           - text: Bakterien auf der Haut zersetzen den Schweiß.
             correct: true
             info: Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
-          - text: Der Schweiß wird in der Luft sauer.
+          - text: Der Schweiß wird in der Luft schnell sauer.
             correct: false
             info: Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
-          - text: Der Körper gibt dabei Giftstoffe ab.
+          - text: Der Körper scheidet dabei Giftstoffe aus.
             correct: false
             info: Schweiß ist kein Gift. Er kühlt den Körper.
-          - text: Der Schweiß vermischt sich mit Staub.
+          - text: Der Schweiß vermischt sich mit Staub und Dreck.
             correct: false
             info: Staub macht keinen Geruch. Es sind die Bakterien.
         explanation: Bakterien auf der Haut zersetzen den Schweiß. Dabei entsteht der Geruch.
@@ -126,16 +126,16 @@ blocks:
         id: fall-deo
         text: Tarek riecht nach dem Sport. Er sprüht viel Deo auf, duscht aber nicht. Warum ist das keine gute Lösung?
         options:
-          - text: Deo deckt den Geruch nur zu, der Schweiß bleibt auf der Haut.
+          - text: Deo deckt den Geruch nur zu, Waschen fehlt.
             correct: true
             info: Richtig. Erst Waschen entfernt Schweiß und Bakterien.
-          - text: Deo macht die Haut dauerhaft fettig.
+          - text: Deo macht die Haut dauerhaft sehr fettig.
             correct: false
             info: Deo macht die Haut nicht dauerhaft fettig. Der Grund ist ein anderer.
           - text: Deo darf man nur in der Pubertät nicht benutzen.
             correct: false
             info: Deo darf man auch in der Pubertät benutzen, am besten nach dem Waschen.
-          - text: Deo wirkt nur bei Mädchen.
+          - text: Deo wirkt nur bei Mädchen, nicht bei Jungen.
             correct: false
             info: Deo wirkt bei allen. Nur Waschen fehlt hier.
         explanation: Deo mindert Geruch. Waschen reinigt die Haut.
@@ -143,16 +143,16 @@ blocks:
         id: fall-scheide
         text: Selin fragt, ob sie sich innen in der Scheide mit Seife waschen soll. Was antwortet Frau Berg?
         options:
-          - text: Ja, einmal pro Woche mit milder Seife.
+          - text: Ja, einmal pro Woche mit milder Seife und Wasser.
             correct: false
             info: Seife innen stört den Schutz der Scheide. Auch milde Seife nicht.
           - text: Ja, mit einer Spülung nach der Regelblutung.
             correct: false
             info: Spülungen sind überflüssig, denn die Scheide reinigt sich selbst.
-          - text: Nein, außen reicht lauwarmes Wasser, innen reinigt sie sich selbst.
+          - text: Nein, außen reicht Wasser, innen reinigt sie sich.
             correct: true
             info: Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
-          - text: Nein, aber ein Intimspray hilft gegen Geruch.
+          - text: Nein, aber ein Intimspray hilft gegen den Geruch.
             correct: false
             info: Sprays können die Haut reizen. Sie sind nicht nötig.
         explanation: Die Scheide braucht innen keine Pflege. Außen genügt Wasser.

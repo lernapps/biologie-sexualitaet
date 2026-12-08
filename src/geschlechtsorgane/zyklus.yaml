@@ -115,7 +115,7 @@ blocks:
           - text: Ungefähr an Tag 28, am Ende des Zyklus.
             correct: false
             info: Am Ende des Zyklus wird die Schleimhaut abgestoßen.
-          - text: Immer genau an Tag 14.
+          - text: Immer genau an Tag 14, nie früher oder später.
             correct: false
             info: Auch bei 28 Tagen kann der Eisprung ein paar Tage früher oder später sein.
         explanation: Der Eisprung liegt ungefähr in der Mitte des Zyklus, aber nicht bei jedem Zyklus am selben Tag.

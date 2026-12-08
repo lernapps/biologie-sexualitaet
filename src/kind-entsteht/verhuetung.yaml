@@ -115,10 +115,10 @@ blocks:
           - text: Die Pille wirkt im Blut, das Kondom bleibt an der Haut.
             correct: false
             info: Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
-          - text: Das Kondom verhindert den Kontakt mit Körperflüssigkeiten und Schleimhaut.
+          - text: Es verhindert den Kontakt mit Körperflüssigkeiten.
             correct: true
             info: Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
-          - text: Das Kondom tötet alle Krankheitserreger ab.
+          - text: Das Kondom tötet alle Krankheitserreger sofort ab.
             correct: false
             info: Es tötet keine Erreger. Es hält sie nur zurück.
           - text: Die Pille ist zu schwach, um Erreger zu stoppen.
@@ -135,10 +135,10 @@ blocks:
           - text: Das stimmt nur, wenn es vor der ersten Regelblutung ist.
             correct: false
             info: Der erste Eisprung kommt oft vor der ersten Regelblutung. Dann ist man schon fruchtbar.
-          - text: Das stimmt nicht, auch beim ersten Mal kann eine Schwangerschaft entstehen.
+          - text: Nein, auch beim ersten Mal kann man schwanger werden.
             correct: true
             info: Richtig. Sobald der erste Eisprung da war, kann eine Eizelle befruchtet werden.
-          - text: Das stimmt nur an den Tagen mit Blutung.
+          - text: Das stimmt nur an den Tagen mit Regelblutung.
             correct: false
             info: Spermienzellen leben bis zu 5 Tage. Auch dann kann eine Schwangerschaft entstehen.
         explanation: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.

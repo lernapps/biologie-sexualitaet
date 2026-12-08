@@ -22,7 +22,7 @@ blocks:
         id: hoden-aussen
         text: Tarek fragt, warum die Hoden bei Jungen außen am Körper hängen und nicht innen im Bauch. Was vermutest du?
         options:
-          - text: Weil Spermienzellen es etwas kühler brauchen als im Bauch.
+          - text: Weil Spermienzellen es etwas kühler brauchen.
             correct: true
             info: Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
           - text: Weil die Hoden im Bauch zu wenig Platz hätten.
@@ -31,7 +31,7 @@ blocks:
           - text: Weil die Hoden dort besser vor Kälte geschützt sind.
             correct: false
             info: Es ist genau umgekehrt. Sie brauchen es etwas kühler.
-          - text: Weil sie so leichter wachsen können.
+          - text: Weil sie dort mehr Platz zum Wachsen haben.
             correct: false
             info: Das Wachsen hängt nicht vom Platz ab. Entscheidend ist die Temperatur.
         explanation: Spermienzellen entstehen am besten bei einer Temperatur, die etwas unter der Körperwärme liegt.
@@ -149,13 +149,13 @@ blocks:
           - text: Das stimmt, nach vielen Spermienzellen ist der Vorrat leer.
             correct: false
             info: Das ist ein Irrtum. Der Vorrat wird nicht aufgebraucht.
-          - text: Das stimmt nicht, die Hoden bilden ab der Pubertät ständig neue.
+          - text: Nein, die Hoden bilden ab der Pubertät ständig neue.
             correct: true
             info: Richtig. Im Nebenhoden warten sie, und im Hoden entstehen laufend neue.
           - text: Das stimmt nicht, denn die Prostata füllt sie wieder auf.
             correct: false
             info: Die Prostata bildet nur Flüssigkeit. Die Spermienzellen kommen aus den Hoden.
-          - text: Das stimmt nur bei Jungen, die noch wachsen.
+          - text: Das stimmt nur, solange ein Junge noch wächst.
             correct: false
             info: Das hat nichts mit dem Wachsen zu tun.
         explanation: Spermienzellen werden ab der Pubertät laufend neu gebildet.

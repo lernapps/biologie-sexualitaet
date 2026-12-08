@@ -106,16 +106,16 @@ blocks:
         id: versorgung
         text: Selins Tante Aylin ist schwanger. Wie bekommt ihr Kind im Bauch Nahrung und Sauerstoff?
         options:
-          - text: Es schluckt das Essen, das Aylin isst.
+          - text: Es schluckt über den Mund das Essen, das Aylin isst.
             correct: false
             info: Das Kind isst nicht selbst. Die Nährstoffe kommen über das Blut.
           - text: Es atmet über die Nase die Luft in der Fruchtblase.
             correct: false
             info: In der Fruchtblase atmet es nicht. Der Sauerstoff kommt aus dem Blut.
-          - text: Es bekommt beides über Plazenta und Nabelschnur aus dem Blut der Mutter.
+          - text: Es bekommt beides über Plazenta und Nabelschnur.
             correct: true
             info: Richtig. Die Plazenta verbindet das Kind mit dem Blut der Mutter.
-          - text: Es braucht bis zur Geburt keine Nahrung.
+          - text: Es braucht bis zur Geburt noch keine Nahrung.
             correct: false
             info: Es braucht Nährstoffe, um zu wachsen. Sie kommen durch die Nabelschnur.
         explanation: Plazenta und Nabelschnur versorgen das Kind mit Sauerstoff und Nährstoffen.
