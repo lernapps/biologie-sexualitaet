@@ -22,23 +22,6 @@ blocks:
         caption: Eine Eizelle und mehrere Spermienzellen, schematisch. Die Eizelle ist viel größer.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
-      - type: single-choice
-        id: wer-schwimmt
-        text: Warum hat die Spermienzelle einen Schwanz, die Eizelle aber nicht?
-        options:
-          - text: Die Eizelle ist zu groß, um einen Schwanz zu tragen.
-            correct: false
-            info: Es geht nicht um die Größe, sondern darum, wie sie sich bewegen.
-          - text: Die Spermienzelle schwimmt selbst, die Eizelle wird getragen.
-            correct: true
-            info: Richtig. Der Schwanz treibt die Spermienzelle an.
-          - text: Die Spermienzelle bohrt sich mit dem Schwanz in die Eizelle.
-            correct: false
-            info: Der Schwanz dient zum Schwimmen, nicht zum Bohren.
-          - text: Die Spermienzelle ist leichter, deshalb schwimmt sie.
-            correct: false
-            info: Das Gewicht erklärt es nicht. Der Schwanz ist ihr Antrieb.
-        explanation: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle wird vom Eileiter getragen.
   - type: section
     id: erklaerung
     title: Wie es zur Befruchtung kommt
@@ -119,39 +102,39 @@ blocks:
               - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
         explanation: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
       - type: single-choice
-        id: spermien-tage
-        text: Selin fragt, ob eine Befruchtung klappen kann, wenn zwei Erwachsene am Montag Sex haben und der Eisprung erst am Donnerstag ist. Was antwortet Frau Berg?
+        id: zwei-faelle
+        text: "Fall A: Zwei Erwachsene haben am Montag Sex, der Eisprung ist am Freitag. Fall B: Der Eisprung ist am Montag, die beiden haben am Mittwoch Sex. In welchem Fall kann eine Befruchtung entstehen?"
         options:
-          - text: Nein, die Spermienzellen sterben schon nach einem Tag.
-            correct: false
-            info: Spermienzellen leben im Körper einer Frau bis zu 5 Tage.
-          - text: Nein, die Eizelle ist dann noch nicht da, also treffen sie sich nie.
-            correct: false
-            info: Die Spermienzellen können warten, bis die Eizelle kommt.
-          - text: Ja, die Spermienzellen können bis zu 5 Tage auf die Eizelle warten.
+          - text: In Fall A, denn Spermienzellen warten bis zu 5 Tage, die Eizelle lebt kürzer.
             correct: true
-            info: Richtig. Von Montag bis Donnerstag sind es 3 Tage, das reicht.
-          - text: Ja, aber nur, wenn die Eizelle den Spermienzellen entgegenschwimmt.
+            info: Richtig. Montag bis Freitag sind 4 Tage, das schaffen Spermienzellen.
+          - text: In beiden Fällen, denn Spermienzellen finden die Eizelle auch später noch.
             correct: false
-            info: Die Eizelle schwimmt nicht, die Spermienzellen schwimmen zu ihr.
-        explanation: Spermienzellen leben bis zu 5 Tage, die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
-      - type: single-choice
-        id: kuessen
-        text: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?
+            info: Die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
+          - text: In Fall B, denn die Eizelle ist schon da, wenn die Spermienzellen kommen.
+            correct: false
+            info: Am Mittwoch ist die Eizelle schon zwei Tage nach dem Eisprung und nicht mehr befruchtbar.
+          - text: In keinem Fall, denn Sex und Eisprung liegen an verschiedenen Tagen.
+            correct: false
+            info: Sex und Eisprung müssen nicht am selben Tag liegen, weil Spermienzellen länger warten.
+        explanation: Spermienzellen leben bis zu 5 Tage, die Eizelle nur 12 bis 24 Stunden.
+      - type: multiple-choice
+        id: befruchtung-aussagen
+        text: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig?
         options:
-          - text: Ja, denn beim Küssen gelangen Spermienzellen in den Körper.
+          - text: Die befruchtete Eizelle nistet sich noch im Eileiter ein.
             correct: false
-            info: Beim Küssen gelangen keine Spermienzellen in die Scheide.
-          - text: Nein, weil beim Küssen die Eizelle nicht reift.
-            correct: false
-            info: Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
-          - text: Das stimmt nur, wenn man sich sehr lange küsst.
-            correct: false
-            info: Auch langes Küssen reicht nicht.
-          - text: Nein. Dafür müssen Spermienzellen in die Scheide gelangen.
+            info: Sie wandert weiter und nistet sich erst in der Gebärmutterschleimhaut ein.
+          - text: Von vielen Millionen Spermienzellen dringt nur eine in die Eizelle ein.
             correct: true
-            info: Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
-        explanation: Zur Befruchtung muss eine Spermienzelle zur Eizelle gelangen. Das geschieht beim Küssen nicht.
+            info: Richtig. Danach nimmt die Eizelle keine weitere auf.
+          - text: Die Eizelle schwimmt den Spermienzellen entgegen.
+            correct: false
+            info: Die Eizelle wird getragen, die Spermienzellen schwimmen selbst.
+          - text: Die befruchtete Eizelle teilt sich schon auf dem Weg zur Gebärmutter.
+            correct: true
+            info: Richtig. Sie ist dann eine kleine Kugel aus Zellen.
+        explanation: Eine Spermienzelle befruchtet. Die Eizelle teilt sich auf dem Weg und nistet sich in der Gebärmutter ein.
   - type: section
     id: ausblick
     title: Und jetzt?

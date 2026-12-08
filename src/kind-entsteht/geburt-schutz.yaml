@@ -17,22 +17,22 @@ blocks:
     title: Ein Fall
     blocks:
       - type: single-choice
-        id: fall-wein
-        text: Selins Tante Aylin ist schwanger. Auf einer Hochzeit sagt ihr Mann, ein Schluck Sekt zum Anstoßen sei doch nichts. Was sagt Frau Berg dazu?
+        id: geburtsphase-fall
+        text: Selins Tante Aylin hat Wehen alle 5 Minuten. Die Hebamme tastet und sagt, der Muttermund sei erst 4 Zentimeter offen. Das Kind ist noch nicht da. In welcher Phase der Geburt ist Aylin?
         options:
-          - text: Ein Schluck schadet nicht, mehr aber nicht.
+          - text: In der zweiten Phase, denn bei Wehen im Abstand von 5 Minuten wird das Kind geboren.
             correct: false
-            info: Auch wenig Alkohol gelangt zum Kind. Es gibt keine Menge, die sicher unbedenklich ist.
-          - text: Alkohol gelangt zum Kind, deshalb trinkt Aylin keinen.
+            info: Das Kind wird erst geboren, wenn der Muttermund etwa 10 Zentimeter offen ist.
+          - text: In der ersten Phase, denn der Muttermund öffnet sich noch bis etwa 10 Zentimeter.
             correct: true
-            info: Richtig. Das Kind hat dann so viel Alkohol im Blut wie die Mutter.
-          - text: Nur im ersten Monat ist Alkohol gefährlich.
+            info: Richtig. Diese Phase ist die längste, beim ersten Kind oft 8 bis 14 Stunden.
+          - text: In der dritten Phase, denn die Wehen sind schon so stark.
             correct: false
-            info: In der ganzen Schwangerschaft verzichtet man ganz darauf.
-          - text: Sekt zählt nicht, nur Bier und Wein sind gefährlich.
+            info: Die dritte Phase ist erst nach der Geburt des Kindes, wenn die Plazenta herauskommt.
+          - text: Noch gar nicht in der Geburt, denn Wehen allein gehören nicht dazu.
             correct: false
-            info: Alle alkoholischen Getränke enthalten Alkohol, auch Sekt.
-        explanation: Alkohol gelangt über Plazenta und Nabelschnur zum Kind. Darum verzichten Schwangere ganz darauf.
+            info: Die Wehen und das Öffnen des Muttermunds sind der Anfang der Geburt.
+        explanation: Bei 4 Zentimetern öffnet sich der Muttermund noch. Das ist die erste und längste Phase.
   - type: section
     id: erklaerung
     title: Geburt und Schutz
@@ -104,12 +104,12 @@ blocks:
           - text: Sie liest nur, ob "sicher" draufsteht, und nimmt sie dann.
             correct: false
             info: Auf der Packung steht nicht, ob sie in der Schwangerschaft passt.
-          - text: Sie nimmt sie, denn pflanzliche Mittel schaden nie.
-            correct: false
-            info: Auch Pflanzen können Wirkstoffe enthalten, die das Kind erreichen.
           - text: Sie fragt die Ärztin oder in der Apotheke, ob es passt.
             correct: true
             info: Richtig. Auch rezeptfreie und pflanzliche Mittel können dem Kind schaden.
+          - text: Sie nimmt sie, denn pflanzliche Mittel schaden nie.
+            correct: false
+            info: Auch Pflanzen können Wirkstoffe enthalten, die das Kind erreichen.
           - text: Sie nimmt nur die halbe Menge, das reicht.
             correct: false
             info: Auch eine halbe Menge kann zum Kind gelangen.

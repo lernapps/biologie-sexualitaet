@@ -80,12 +80,12 @@ blocks:
           - text: Mit 15 muss er von einem Arzt behandelt werden, damit es endlich beginnt.
             correct: false
             info: Ohne weitere Gründe ist das nicht nötig, der Beginn streut weit.
-          - text: Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich.
-            correct: true
-            info: Richtig. Der Beginn streut weit. Bei Sorgen kann Tim die Kinderärztin fragen.
           - text: Wenn er mehr Sport macht und mehr isst, holt er alles schnell nach.
             correct: false
             info: Sport und Essen setzen die Pubertät nicht in Gang, das tun die Hormone.
+          - text: Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich.
+            correct: true
+            info: Richtig. Der Beginn streut weit. Bei Sorgen kann Tim die Kinderärztin fragen.
         explanation: Die Spannen gelten für die meisten. Bei manchen beginnt die Pubertät später.
       - type: matching
         id: zeichen-kinder
@@ -119,12 +119,12 @@ blocks:
           - text: Bei beiden gleich, denn Traurigkeit ist immer ein Grund zu reden.
             correct: false
             info: Kurze Stimmungswechsel gehören zur Pubertät und sind noch kein Grund zur Sorge.
-          - text: Bei Mia, denn sie hat gleich mehrere Stimmungen an einem Tag.
-            correct: false
-            info: Schneller Wechsel ist typisch für die Pubertät, Mia geht es abends wieder gut.
           - text: Bei Tarek, denn seine Traurigkeit hält schon Wochen an.
             correct: true
             info: Richtig. Dauert sie lange, hilft ein Gespräch, auch bei 116 111.
+          - text: Bei Mia, denn sie hat gleich mehrere Stimmungen an einem Tag.
+            correct: false
+            info: Schneller Wechsel ist typisch für die Pubertät, Mia geht es abends wieder gut.
           - text: Bei keinem, denn beides gehört eben zur Pubertät.
             correct: false
             info: Wochenlange Traurigkeit gehört besprochen, auch wenn Stimmungswechsel normal sind.

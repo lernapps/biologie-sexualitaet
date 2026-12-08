@@ -26,7 +26,7 @@ Alle 8 liegen in Stufe 5-6; Ids wie in der Karte.
 | 3 | `schwangerschaft-und-geburt` | `schwangerschaft`, `geburt-schutz` |
 | 3 | `verhuetung` | `verhuetung` |
 
-Stand: Welle 1 gebaut, 10 Seiten, 54 Übungen. Ändert sich eine Seite, ändert sich diese Tabelle im selben Commit. Jede Seite beginnt mit der Frage aus der Fragenbox (`ziel`), endet mit `ausblick` auf die nächste Seite (mit Seitentitel, nie dieselbe Frage zweimal).
+Stand: Welle 1 gebaut, 10 Seiten, 48 Übungen (Runde 4: tief umgeschrieben). Ändert sich eine Seite, ändert sich diese Tabelle im selben Commit. Jede Seite beginnt mit der Frage aus der Fragenbox (`ziel`), endet mit `ausblick` auf die nächste Seite (mit Seitentitel, nie dieselbe Frage zweimal).
 
 ## Content structure
 
@@ -50,10 +50,10 @@ Muster nach der Kompetenz (Fragetypen der Runtime; Rückmeldung sagt warum, jede
 
 - Beschriften: `matching` mit `pairsFrom: material` aus `labelled-figure` (`legend: false`, Marker links, Name rechts); Organ ↔ Aufgabe mit `pairs` und eigenen Ablenkern (`distractors`). Beispiel: `src/geschlechtsorgane/weiblich.yaml`.
 - Reihenfolge: `ordering` (Zyklusphasen, Weg der Spermien, Weg bis zur Einnistung, Händewaschen, Geburtsphasen), im YAML mit `# ordering+` markiert (nach dem Ausbau in app-templates mit `layout` und Bildern neu fassen; `ordering+` kommt noch nicht).
-- Urteilen: `true-false` mit Begründung gegen eine typische Fehlvorstellung (z. B. „Küssen macht schwanger“, „Beim ersten Mal kann man nicht schwanger werden“).
-- Rechnen und Ablesen: `number` mit Fehlerwerten (`mistakes`) am Zykluskalender, an der Zeitleiste und an Lebensdauern (z. B. Eisprung bei 32 Tagen Zyklus, Tampon über Nacht).
+- Urteilen und Fall: Zwei-Fall-Vergleiche (Fall A gegen Fall B, z. B. Sex und Eisprung an verschiedenen Tagen), Fälle mit mehreren Kindern, die man nach dem Kriterium der Seite einordnet. Falsche Optionen sind echte Fehlvorstellungen und gleich lang wie die richtige; die Lage der richtigen Option ist gemischt; die Regel steht auf der Seite, nicht in der Frage.
+- Rechnen und Ablesen: `generated` (Tampon: Einsetzzeit + 8 Stunden; Eisprungtag = Zykluslänge minus 14) und `number` mit Fehlerwerten (`mistakes`), die Regel steht jeweils nur auf der Seite (Zunahme pro Woche aus dem Gewicht der 28. Woche der Zeitleiste).
 - Fall: `single-choice` oder `multiple-choice` mit den Figuren (erwünschte Nähe oder Übergriff: Nein sagen, weggehen, Hilfe holen, 116 111).
-- Komponenten (nur wo kein Block passt, je höchstens 20 kB gzip, nur `vue` und Runtime, Text ohne JavaScript als `nojs`): `Zykluskalender` (Tagesregler 1-28, Eizelle und Schleimhaut als Schema, Seiten `zyklus` und `verhuetung`), `Schwangerschaftszeitleiste` (Regler über sechs Stufen: 4., 8., 12., 20., 28., 40. Woche, mit Größenvergleich als Zeichnung im Code, Seite `schwangerschaft`). Sie zeigen den Verlauf, den eine feste `labelled-figure` nicht zeigt. Props sind nur Strings, Zahlen und Listen davon; Typen müssen in der `.vue` stehen (kein importierter Alias). Der Zykluskalender zeigt ein Schema mit 28 Tagen (Blutung Tag 1-5, Eisprung Tag 14), der Text sagt „oft 25 bis 35 Tage“. Hormone nur als Wort.
+- Komponenten (nur wo kein Block passt, je höchstens 20 kB gzip, nur `vue` und Runtime, Text ohne JavaScript als `nojs`): `Zykluskalender` (Tagesregler 1-28, Eizelle und Schleimhaut als Schema, Seiten `zyklus` und `verhuetung`), `Schwangerschaftszeitleiste` (Regler über sechs Stufen: 4., 8., 12., 20., 28., 40. Woche, mit Größenvergleich als Zeichnung im Code, Seite `schwangerschaft`). Dazu die Übungskomponente `ZyklusTag` (Seite `zyklus`): Regler auf einen Tag stellen, der zu einer Beschreibung passt (Eizelle hat den Eierstock verlassen; Blutung vorbei, Eizelle reift; Schleimhaut dick nach dem Eisprung; Eizelle aufgelöst), Tage 1-28, vier Aufgaben nach Seed, Zeigen ohne Phasentext. Sie zeigen den Verlauf, den eine feste `labelled-figure` nicht zeigt. Props sind nur Strings, Zahlen und Listen davon; Typen müssen in der `.vue` stehen (kein importierter Alias). Der Zykluskalender zeigt ein Schema mit 28 Tagen (Blutung Tag 1-5, Eisprung Tag 14), der Text sagt „oft 25 bis 35 Tage“. Hormone nur als Wort.
 - Daten: nur `src/data/schwangerschaft.yaml` (Woche, `kind`, Größenvergleich, Zahl, Neues; Quelle familienplanung.de, gelesen 2026-12-08), gelesen von der Komponente `Schwangerschaftszeitleiste` über `stages: { data: schwangerschaft }`. Keine weiteren Datendateien: kein Block liest sie (Organe und Methoden stehen in `table` und `matching`).
 
 ## Figures

@@ -148,12 +148,12 @@ blocks:
           - text: Mia hat recht, weil alle Eizellen im rechten Eierstock lagen.
             correct: false
             info: Beide Eierstöcke enthalten unreife Eizellen.
-          - text: Mia hat recht, denn der Eileiter bildet dann neue Eizellen.
-            correct: false
-            info: Der Eileiter fängt Eizellen nur auf, er bildet keine.
           - text: Mia irrt sich, denn der linke Eierstock hat ebenfalls Eizellen.
             correct: true
             info: Richtig. Es gibt zwei Eierstöcke, aus dem übrigen können Eizellen reifen.
+          - text: Mia hat recht, denn der Eileiter bildet dann neue Eizellen.
+            correct: false
+            info: Der Eileiter fängt Eizellen nur auf, er bildet keine.
           - text: Mia irrt sich, denn die Gebärmutter übernimmt dann die Aufgabe.
             correct: false
             info: Die Gebärmutter bildet keine Eizellen. Sie ist der Ort, an dem ein Kind wächst.

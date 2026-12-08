@@ -70,7 +70,7 @@ blocks:
       - type: text
         text: |
           Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt und schützt so vor vielen Infektionen. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher, denn es kann verrutschen oder falsch angewendet werden.
-          Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin darf nichts weitererzählen.
+          Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin erzählt in der Regel nichts weiter.
   - type: section
     id: merke
     title: Merke
@@ -86,68 +86,68 @@ blocks:
     blocks:
       - type: matching
         id: methode-wirkung
-        text: Ordne jeder Methode zu, wie sie eine Schwangerschaft verhindert.
+        text: Ordne jede Beschreibung der passenden Methode zu.
         pairs:
-          - left: Kondom
-            right: Die Spermienzellen kommen nicht zur Eizelle.
-          - left: Pille
-            right: Der Eisprung findet nicht statt.
-          - left: Kupferspirale
-            right: Die Spermienzellen werden weniger beweglich, die Einnistung wird schwerer.
+          - left: Sie schützt vor einer Schwangerschaft und vor vielen Infektionen.
+            right: Kondom
+          - left: Sie wird täglich eingenommen und verhindert den Eisprung.
+            right: Pille
+          - left: Eine Ärztin setzt sie in die Gebärmutter ein, sie verhindert nur eine Schwangerschaft.
+            right: Kupferspirale
         distractors:
-          - Die Eizelle wird nach dem Eisprung zerstört.
-        explanation: Jede Methode greift an einer anderen Stelle ein. Beim Kondom treffen sich die Zellen gar nicht.
+          - Zyklus beobachten
+        explanation: Jede Methode greift an einer anderen Stelle ein. Nur das Kondom schützt auch vor Infektionen.
       - type: single-choice
         id: kondom-infektion
-        text: Selin fragt, warum ein Kondom auch vor Infektionen schützt, die Pille aber nicht. Was antwortet Frau Berg?
+        text: Selins Cousine nimmt die Pille. Sie sagt, damit brauche sie kein Kondom mehr, denn die Pille schütze sie vor allem. Was stimmt?
         options:
-          - text: Die Pille wirkt im Blut, das Kondom bleibt an der Haut.
+          - text: Das stimmt, denn die Pille wirkt im ganzen Körper und hält auch Erreger auf.
             correct: false
-            info: Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
-          - text: Das Kondom tötet alle Krankheitserreger sofort ab.
+            info: Die Pille wirkt nur auf den Eisprung, nicht auf Erreger.
+          - text: Das stimmt nur, wenn sie die Pille nie vergisst und jeden Tag nimmt.
             correct: false
-            info: Es tötet keine Erreger. Es hält sie nur zurück.
-          - text: Es verhindert den Kontakt mit Körperflüssigkeiten.
+            info: Auch bei richtiger Einnahme schützt die Pille nicht vor Infektionen.
+          - text: Das stimmt nicht, denn die Pille schützt nur vor einer Schwangerschaft.
             correct: true
-            info: Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
-          - text: Die Pille ist zu schwach, um Erreger zu stoppen.
+            info: Richtig. Vor vielen Infektionen schützt das Kondom, weil es den Kontakt verhindert.
+          - text: Das stimmt nicht, denn die Pille schützt nur vor einem Teil der Infektionen.
             correct: false
-            info: Es geht nicht um Stärke. Die Pille wirkt auf den Eisprung, nicht auf Erreger.
-        explanation: Das Kondom verhindert den Kontakt, über den Erreger übertragen werden. Die Pille wirkt nur auf den Eisprung.
+            info: Die Pille schützt vor keiner Infektion, sie verhindert nur den Eisprung.
+        explanation: Die Pille verhindert den Eisprung. Vor Infektionen schützt das Kondom.
       - type: single-choice
         id: fall-erstes-mal
-        text: Mia hört von einer Freundin etwas über das erste Mal. Welche Aussage stimmt?
+        text: Jana hat einen Zyklus von 28 Tagen, ihr Eisprung ist an Tag 14. An Tag 10 haben sie und ihr Freund Sex ohne Verhütung. Jana sagt, an Tag 10 sei die Eizelle noch im Eierstock, also sei nichts passiert. Was stimmt?
         options:
-          - text: Beim ersten Mal ist der Körper noch geschützt.
+          - text: Jana hat recht, denn Spermienzellen treffen nur eine Eizelle, die schon im Eileiter ist.
             correct: false
-            info: Einen solchen Schutz gibt es nicht.
-          - text: Schwanger werden geht erst nach der ersten Regelblutung.
+            info: Spermienzellen können bis zu 5 Tage im Körper warten.
+          - text: Jana hat recht, denn nach der Blutung kann man nicht mehr schwanger werden.
             correct: false
-            info: Der erste Eisprung kann schon vor der ersten Regelblutung kommen.
-          - text: Schwanger werden geht nur in den Tagen mit Blutung.
+            info: Schwanger werden kann man an vielen Tagen des Zyklus, nicht nur während der Blutung.
+          - text: Jana irrt sich, denn nur am Tag des Eisprungs selbst kann es klappen.
             correct: false
-            info: In den Tagen mit Blutung ist es unwahrscheinlicher, aber Spermienzellen leben bis zu 5 Tage.
-          - text: Auch beim ersten Mal kann eine Eizelle befruchtet werden.
+            info: Es kann auch klappen, wenn Sex und Eisprung an verschiedenen Tagen liegen.
+          - text: Jana irrt sich, denn Spermienzellen können bis Tag 14 auf die Eizelle warten.
             correct: true
-            info: Richtig. Niemand weiß, wann der erste Eisprung kommt.
-        explanation: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
+            info: Richtig. Tag 10 bis Tag 14 sind vier Tage, Spermienzellen leben bis zu 5 Tage.
+        explanation: Spermienzellen leben bis zu 5 Tage. Auch Sex vor dem Eisprung kann zur Befruchtung führen.
       - type: single-choice
         id: beratung
-        text: Selin ist 13 und will bei pro familia Fragen zu Verhütung stellen. Sie fürchtet, ihre Eltern erfahren davon. Was gilt?
+        text: Selin ist 13 und überlegt, bei pro familia Fragen zu Verhütung zu stellen. Sie fürchtet, die Beraterin erzählt es ihren Eltern. Was stimmt?
         options:
-          - text: Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten.
-            correct: false
-            info: Beratung ohne Anruf bei den Eltern ist möglich.
-          - text: Die Beraterin darf nichts weitererzählen, das ist die Schweigepflicht.
+          - text: In der Regel gilt die Schweigepflicht, die Beraterin erzählt nichts weiter.
             correct: true
-            info: Richtig. Auch wenn Selin noch jung ist, bleibt das Gespräch vertraulich.
+            info: Richtig. Das Gespräch ist vertraulich, auch wenn Selin noch jung ist.
           - text: Die Beraterin erzählt es der Schule, damit alle Bescheid wissen.
             correct: false
             info: Die Schule erfährt nichts von dem Gespräch.
+          - text: Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten.
+            correct: false
+            info: Beratung ohne Anruf bei den Eltern ist möglich.
           - text: Die Beraterin darf es nur der Ärztin sagen, aber nicht den Eltern.
             correct: false
             info: Auch der Ärztin erzählt sie nichts ohne Erlaubnis.
-        explanation: Beratung ist vertraulich. Die Beraterin darf nichts weitererzählen.
+        explanation: Beratung ist vertraulich. Die Beraterin erzählt in der Regel nichts weiter.
   - type: section
     id: ausblick
     title: Und jetzt?
