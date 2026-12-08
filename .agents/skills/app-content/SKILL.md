@@ -20,19 +20,19 @@ Alle 8 liegen in Stufe 5-6; Ids wie in der Karte.
 | 1 `werden-erwachsen` | `pubertaet` | `veraenderungen` |
 | 1 | `hygiene` | `koerperpflege` |
 | 1 | `sexuelle-selbstbestimmung` | `nein-sagen` |
-| 2 `geschlechtsorgane` | `geschlechtsorgane` | `weiblich`, `maennlich` (zwei Seiten, ein Baustein) |
-| 2 | `menstruationszyklus` | `zyklus` |
+| 2 `geschlechtsorgane` | `geschlechtsorgane` | `maennlich`, `weiblich` (zwei Seiten, ein Baustein, alphabetisch) |
+| 2 | `menstruationszyklus` | `zyklus` (`src/geschlechtsorgane/zyklus.yaml`) |
 | 3 `kind-entsteht` | `befruchtung` | `befruchtung` |
 | 3 | `schwangerschaft-und-geburt` | `schwangerschaft`, `geburt-schutz` |
 | 3 | `verhuetung` | `verhuetung` |
 
-(Der Stand „wie gebaut“ steht in der Tabelle; ändert sich eine Seite, ändert sich diese Tabelle im selben Commit.)
+Stand: Welle 1 gebaut, 10 Seiten, 54 Übungen. Ändert sich eine Seite, ändert sich diese Tabelle im selben Commit. Jede Seite beginnt mit der Frage aus der Fragenbox (`ziel`), endet mit `ausblick` auf die nächste Seite (mit Seitentitel, nie dieselbe Frage zweimal).
 
 ## Content structure
 
 - Geschichte: Klasse 6b mit **Fragenbox**. Jede Seite beantwortet eine Frage aus der Box und endet mit der nächsten (`ausblick`). Figuren: **Jona** (12, kurze dunkle Haare), **Selin** (11, lange Haare mit Haarband), **Mia** (12, Zöpfe), **Tarek** (11, Brille), **Frau Berg** (Lehrerin, graue Haare). Immer dieselben Namen und dasselbe Aussehen. Übungen nennen Figuren, nie „du“ mit dem eigenen Körper.
 - Seitenaufbau (nach der Musterseite von #410), Abschnitts-ids überall gleich: `ziel` (Frage der Box), `einstieg` (etwas zum Beobachten), `erklaerung` (Bild mit Legende, `definition`, `table`), `merke` (Kasten `note`, nennt die häufige Fehlvorstellung), `uebung` (4 bis 6 Übungen, die letzte ein Fall der Figuren), `ausblick`. Höchstens 350 Wörter Lesetext. Bilder höchstens 70vh hoch, auch in Aufgaben.
-- Seiten `weiblich` und `maennlich`: gleicher Aufbau, gleiche Bildart und Legendenkategorien (Keimdrüsen, Wege, äußere Organe); `maennlich` endet mit Vergleichstabelle (`table`, `rowHeaders`, Zeilen = Merkmale, höchstens 3 Spalten), neutrale Reihenfolge.
+- Seiten `maennlich` und `weiblich` (alphabetisch): gleicher Aufbau, gleiche Bildart und Legendenkategorien (Keimdrüsen, Wege, Drüsen, äußere Organe). Die zweite Seite (`weiblich`) endet in einem Abschnitt `vergleich` mit der Vergleichstabelle (Spalten Männlich | Weiblich, höchstens 3 Spalten).
 - Pro Kapitel ein Rückblick in `summary` von `chapter.yaml`.
 
 ## Terminology
@@ -48,18 +48,18 @@ Alle 8 liegen in Stufe 5-6; Ids wie in der Karte.
 
 Muster nach der Kompetenz (Fragetypen der Runtime; Rückmeldung sagt warum, jede falsche Option hat ein eigenes `info`, jede Frage `explanation`; `examples: accepted/rejected` für jede Übung):
 
-- Beschriften: `matching` mit `pairsFrom: material` aus `labelled-figure` (`legend: false`, Marker links, Name rechts); Organ ↔ Aufgabe mit `pairs` aus `src/data/organe.yaml`. Beispiel: `src/geschlechtsorgane/weiblich.yaml`.
-- Reihenfolge: `ordering` (Zyklusphasen, Weg der Spermien, Weg bis zur Einnistung, Händewaschen, Geburtsphasen). Im Plan als „ordering+“ vermerkt: nach dem Ausbau in app-templates mit `layout` und Bildern neu fassen.
+- Beschriften: `matching` mit `pairsFrom: material` aus `labelled-figure` (`legend: false`, Marker links, Name rechts); Organ ↔ Aufgabe mit `pairs` und eigenen Ablenkern (`distractors`). Beispiel: `src/geschlechtsorgane/weiblich.yaml`.
+- Reihenfolge: `ordering` (Zyklusphasen, Weg der Spermien, Weg bis zur Einnistung, Händewaschen, Geburtsphasen), im YAML mit `# ordering+` markiert (nach dem Ausbau in app-templates mit `layout` und Bildern neu fassen; `ordering+` kommt noch nicht).
 - Urteilen: `true-false` mit Begründung gegen eine typische Fehlvorstellung (z. B. „Küssen macht schwanger“, „Beim ersten Mal kann man nicht schwanger werden“).
-- Ablesen: `number` und `single-choice` am Zykluskalender und an der Zeitleiste (Tage, Monate, Größenvergleich).
+- Rechnen und Ablesen: `number` mit Fehlerwerten (`mistakes`) am Zykluskalender, an der Zeitleiste und an Lebensdauern (z. B. Eisprung bei 32 Tagen Zyklus, Tampon über Nacht).
 - Fall: `single-choice` oder `multiple-choice` mit den Figuren (erwünschte Nähe oder Übergriff: Nein sagen, weggehen, Hilfe holen, 116 111).
-- Komponenten (nur wo kein Block passt, je höchstens 20 kB gzip, nur `vue` und Runtime, Text ohne JavaScript als `nojs`): `Zykluskalender` (Tagesregler 1-28, Eizelle und Schleimhaut als Schema, Seiten `zyklus` und `verhuetung`), `Schwangerschaftszeitleiste` (Monatsregler 1-9 mit Größenvergleich, Seite `schwangerschaft`). Sie zeigen den Verlauf, den eine feste `labelled-figure` nicht zeigt.
-- Daten: `src/data/organe.yaml` (Organ, Aufgabe, Lage), `src/data/verhuetung.yaml` (Methode, Wirkort, schützt vor Infektionen), `src/data/schwangerschaft.yaml` (Monat, Größenvergleich, Länge, Gewicht, Quelle).
+- Komponenten (nur wo kein Block passt, je höchstens 20 kB gzip, nur `vue` und Runtime, Text ohne JavaScript als `nojs`): `Zykluskalender` (Tagesregler 1-28, Eizelle und Schleimhaut als Schema, Seiten `zyklus` und `verhuetung`), `Schwangerschaftszeitleiste` (Regler über sechs Stufen: 4., 8., 12., 20., 28., 40. Woche, mit Größenvergleich als Zeichnung im Code, Seite `schwangerschaft`). Sie zeigen den Verlauf, den eine feste `labelled-figure` nicht zeigt. Props sind nur Strings, Zahlen und Listen davon; Typen müssen in der `.vue` stehen (kein importierter Alias). Der Zykluskalender zeigt ein Schema mit 28 Tagen (Blutung Tag 1-5, Eisprung Tag 14), der Text sagt „oft 25 bis 35 Tage“. Hormone nur als Wort.
+- Daten: nur `src/data/schwangerschaft.yaml` (Woche, `kind`, Größenvergleich, Zahl, Neues; Quelle familienplanung.de, gelesen 2026-12-08), gelesen von der Komponente `Schwangerschaftszeitleiste` über `stages: { data: schwangerschaft }`. Keine weiteren Datendateien: kein Block liest sie (Organe und Methoden stehen in `table` und `matching`).
 
 ## Figures
 
-- Nur schematische Bilder, keine Fotos von Menschen. Fremde Fotos nur von Zellen oder Gegenständen (Spermien, Seeigel-Eizelle, Mohnsamen, Früchte).
-- Vorlagen vor Neuzeichnen (Nachtrag 3): erst Klexikon, Commons (LadyofHats), Servier, NIH BioArt prüfen. Nur was es nicht gibt, zeichnet ein Fable-Agent: Figuren der 6b, Fragenbox, Zykluskalender, Zeitleiste, Hygiene-Szenen. Eigene Zeichnungen: CC BY-SA 4.0, Urheber Oliver Jägle, kein Text im SVG, unten rechts etwa 35 Einheiten frei fürs Lizenz-Abzeichen, Kontrast mindestens 4,5:1, nie nur Farbe als Unterschied.
+- Nur schematische Bilder, keine Fotos von Menschen. Fremdes Material in der App: `befruchtung-weg.jpg` (Fertilization.jpg, scientificanimations.com / Manu5, CC BY-SA 4.0, Commons), die Organschemata `weiblich-innen.svg` und `maennlich-seitenschnitt.svg` als vereinfachte Neuzeichnung nach Commons-Vorlagen (CDC/Mysid/Hic et nunc, gemeinfrei; Tsaitgaist/Sciencia58, CC BY-SA 4.0). Alles andere ist eigene Zeichnung (Fable): `figuren`, `szene-klasse`, `szene-haende`, `szene-nein`, `fragenbox`, `hygiene-tafel`, `weiblich-aussen`, `eizelle-spermium`, `embryo-stufen`, `verhuetung-mittel`.
+- Vorlagen vor Neuzeichnen (Nachtrag 3): erst Klexikon, Commons (LadyofHats), Servier, NIH BioArt prüfen. Nur was es nicht gibt, zeichnet ein Fable-Agent. Eigene Zeichnungen: CC BY-SA 4.0, Urheber Oliver Jägle, kein Text im SVG, unten rechts etwa 35 Einheiten frei fürs Lizenz-Abzeichen, Kontrast mindestens 4,5:1, nie nur Farbe als Unterschied.
 - Beschriftung deutsch über `labelled-figure` (Marker, Legende). `alt` beschreibt das ganze Bild und nennt jeden Marker mit Teil; `caption` sagt, worauf man schaut. Seeigel-Bilder: Bildtext „Seeigel, bei Menschen läuft es ähnlich ab“.
 - Der gemeinsame Körperumriss aus #410 bleibt neutral (Quelle `lernapps/biologie-koerper`, Branch `work`); Pubertät und Geschlechtsorgane werden in eigenen Schemata gezeigt.
 - Nachweis jedes fremden Bildes in `src/images/` (Quelle, Urheber, Lizenz, Link, Bearbeitung) und in der Medienübersicht.
@@ -80,3 +80,8 @@ BIÖG (früher BZgA): loveline.de, familienplanung.de, „Facts about Sex“ (`h
 ## Rules learned from mistakes
 
 - Keine triviale Übung (Nachtrag 4): Mindestens die Hälfte je Seite verlangt Anwenden, Erklären oder Deuten; falsche Antworten sind echte Fehlvorstellungen (z. B. „Größe zeigt, wie weit die Pubertät ist“, „ab 13 ist man in der Pubertät“). Entstanden aus einer trivialen Übung in #407. Fragen stellen Figuren, nie den eigenen Körper.
+- Antworten dürfen nicht an der Länge, am Ton oder an der Position erkennbar sein (Nachtrag, Orchestrator): Optionen gleich lang und gleich freundlich, richtige Antwort nicht immer an erster Stelle, nicht immer die längste. Das Skript `props.py` (nicht im Repo) prüft Länge und Position; Stand: richtige Option bei 8 von 24 Einzelauswahlen die längste, Position 0:7, 1:9, 2:6, 3:2.
+- Eine Frage, die ein Kind aus dem Seitentitel oder aus der Frage selbst beantwortet, ist trivial: Fall, Beobachtung oder Vorhersage nehmen (Lernenden-Check und Fachprüfer, 2026-12-08).
+- Ausblick und Ziel der nächsten Seite wiederholen nicht dieselbe Frage; der Ausblick nennt den Seitentitel.
+- YAML: ein Text mit „: “ oder „, “ in einer Flussliste braucht Anführungszeichen; Komponenten-Props dürfen keine importierten Typaliase tragen.
+- Tabellen höchstens 3 Spalten und kurze Wörter, sonst läuft die Tabelle bei 360 px über (geprüft mit Playwright, Seitenbreite 360 px).
