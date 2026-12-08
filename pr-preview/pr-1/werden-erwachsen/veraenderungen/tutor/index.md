@@ -55,7 +55,7 @@ Bild: Die Klasse 6b im Klassenzimmer. Von links nach rechts sind Jona, Selin, Mi
 
 ### Was in der Pubertät passiert
 
-In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt. Manche fangen früher an, manche später.
+In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt.
 
 - **Pubertät**: Die Zeit, in der der Körper erwachsen wird. Sie dauert mehrere Jahre.
 
@@ -76,7 +76,7 @@ Körperliche Veränderungen:
 
 **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei manchen Jungen schwellen die Brüste kurz an, das geht meist wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Samenzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
 
-Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu, bei Mädchen und bei Jungen.
+Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Das gehört dazu, bei Mädchen und bei Jungen.
 
 ### Merke
 
@@ -102,15 +102,15 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 
 ### Aufgabe groesse-sagt-nichts
 
-- Aufgabe: Lena und Karim sind beide 11. Lena ist 1,55 m groß und merkt noch nichts von der Pubertät. Karim ist 1,40 m groß, schwitzt stärker und hat Pickel. Wer ist in der Pubertät weiter?
+- Aufgabe: Lena und Karim sind beide 11. Lena ist 1,55 m groß und merkt nichts. Karim ist 1,40 m groß, schwitzt stärker und hat Pickel. Wer ist weiter in der Pubertät?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Lena, denn wer größer ist, ist meist weiter. – Die Größe sagt das nicht. Sie hängt auch von der Familie ab.
   - ✗ Beide gleich weit, denn sie sind gleich alt. – Gleich alt heißt nicht gleich weit.
   - ✓ Karim, denn bei ihm sind Zeichen der Pubertät zu sehen. – Richtig. Schweiß und Pickel sind Zeichen. Die Größe allein sagt wenig.
-  - ✗ Keiner, denn die Pubertät fängt erst mit 12 an. – Ein festes Alter gibt es nicht. Bei vielen fängt sie früher an.
+  - ✗ Keiner, denn die Pubertät fängt erst mit 12 an. – Ein festes Alter gibt es nicht.
 - Lösung: Karim, denn bei ihm sind Zeichen der Pubertät zu sehen.
-- Erklärung: Wie weit jemand in der Pubertät ist, zeigt sich an ihren Zeichen, nicht an Alter oder Größe allein.
+- Erklärung: Man erkennt es an den Zeichen, nicht an Alter oder Größe.
 - Link: [../?via=tutor#groesse-sagt-nichts](../?via=tutor#groesse-sagt-nichts)
 
 ### Aufgabe jona-berichtigen
@@ -118,12 +118,12 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 - Aufgabe: Jona behauptet, in der Pubertät verändere sich bei allen alles gleichzeitig und gleich. Welche Beobachtungen zeigen, dass er sich irrt?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tarek und Jona sind beide 11 und gleich groß. – Das widerspricht Jona nicht. Gleich groß kann man trotzdem verschieden weit sein.
+  - ✗ Tarek und Jona sind beide 11 und gleich groß. – Das widerspricht Jona nicht.
   - ✓ Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er an. – Richtig. Gleich alt, aber nicht gleich weit.
   - ✓ Anna hat mit 10 schon Pickel, ihre Freundin Lisa mit 12 noch nicht. – Richtig. Auch Pickel beginnen bei jedem zu einer anderen Zeit.
   - ✓ Mia wuchs zuerst und schwitzte später mehr. Bei Selin war es umgekehrt. – Richtig. Auch die Reihenfolge ist nicht bei allen gleich.
 - Lösung: Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er an.; Anna hat mit 10 schon Pickel, ihre Freundin Lisa mit 12 noch nicht.; Mia wuchs zuerst und schwitzte später mehr. Bei Selin war es umgekehrt.
-- Erklärung: Beginn, Reihenfolge und Tempo sind bei jedem anders. Gleich alt heißt nicht gleich weit.
+- Erklärung: Beginn, Reihenfolge und Tempo sind bei jedem anders.
 - Link: [../?via=tutor#jona-berichtigen](../?via=tutor#jona-berichtigen)
 
 ### Aufgabe veraenderung-ursache
@@ -131,7 +131,7 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 - Aufgabe: Ordne jede Veränderung dem zu, was dahinter steckt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Stimmbruch – Der Kehlkopf wächst, die Stimmbänder werden länger.; Mehr Schweiß – Die Schweißdrüsen arbeiten mehr.; Pickel – Die Haut bildet mehr Fett.
-- Erklärung: Jede Veränderung hat eine Ursache im Körper. Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
+- Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
 - Link: [../?via=tutor#veraenderung-ursache](../?via=tutor#veraenderung-ursache)
 
 ### Aufgabe jungen-spanne
@@ -139,7 +139,7 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 - Aufgabe: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre können zwischen dem frühesten und dem spätesten Beginn liegen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 4 Jahre
-- Erklärung: 14 minus 10 sind 4 Jahre. Der Beginn kann bei verschiedenen Jungen also um mehrere Jahre auseinanderliegen.
+- Erklärung: 14 minus 10 sind 4 Jahre.
 - Typische Fehler und was die App sagt:
   - 14: 14 ist das späteste Alter. Gefragt ist der Abstand zwischen frühestem und spätestem Beginn.
   - 24: Du hast die beiden Zahlen addiert. Gefragt ist der Abstand, also eine Differenz.
@@ -152,21 +152,21 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das geht bald wieder weg, dann ist alles wie vorher. – Die Veränderung bleibt, denn sie gehört zum Erwachsenwerden.
   - ✗ Das kommt vom Essen. Sie sollte ein bisschen weniger essen. – Essen steuert den Beginn der Pubertät nicht. Eine Diät hilft hier nicht.
-  - ✗ Das ist zu früh. Sie sollte sofort zur Ärztin gehen. – Mit 10 ist es nicht ungewöhnlich früh. Zur Ärztin darf man bei Sorgen, nötig ist es hier nicht.
+  - ✗ Das ist zu früh. Sie sollte sofort zur Ärztin gehen. – Mit 10 ist es nicht ungewöhnlich früh.
   - ✓ Bei manchen beginnt es früh. Das ist normal, und Reden hilft. – Richtig. Reden kannst du mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
 - Lösung: Bei manchen beginnt es früh. Das ist normal, und Reden hilft.
-- Erklärung: Ein früher Beginn ist normal. Lara muss sich nicht schämen und kann mit jemandem reden.
+- Erklärung: Ein früher Beginn ist normal. Reden hilft.
 - Link: [../?via=tutor#fall-frueh](../?via=tutor#fall-frueh)
 
 ### Aufgabe fall-stimmung
 
-- Aufgabe: Tarek ist seit Wochen oft traurig oder gereizt und streitet mit seiner Mutter. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
+- Aufgabe: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das kommt vom vielen Handy, nicht von der Pubertät. – Handy kann die Laune beeinflussen, aber die Pubertät ist ein eigener Grund.
-  - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Stimmungswechsel kommen bei allen vor. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
+  - ✗ Das kommt vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist ein eigener Grund.
+  - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
   - ✗ Das gibt es nur bei Mädchen, bei Jungen nicht. – Auch bei Jungen ändern sich Hormone und Gefühle.
   - ✗ Das geht weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es meist nicht. Reden hilft mehr.
 - Lösung: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
-- Erklärung: Die Pubertät verändert auch die Gefühle, bei Jungen genauso wie bei Mädchen.
+- Erklärung: Die Pubertät verändert die Gefühle bei Jungen wie bei Mädchen.
 - Link: [../?via=tutor#fall-stimmung](../?via=tutor#fall-stimmung)
