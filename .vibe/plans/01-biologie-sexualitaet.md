@@ -246,14 +246,14 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Zeichnungen Satz 1 durch einen Fable-Agenten (Auftrag mit Zweck, Alter, viewBox, Farben, Legende, kein Text im SVG, Lizenz): Figuren Jona, Selin, Mia, Tarek, Frau Berg (Szene für Seite 1), Schema Pubertät. Ergebnis bei 360 und 1280 px prüfen, nachbessern lassen. Dann die Musterseite werden-erwachsen/veraenderungen mit Ziel, Einstieg, Erklärung, Merke, 5 Übungen mit Fall, Ausblick bauen; Nachweis in src/images/, Glossar, Quellen, LICENSE und LICENSE-CONTENT.md, README. Dann npx vp build.
+- [x] Zeichnungen Satz 1 durch einen Fable-Agenten (Auftrag mit Zweck, Alter, viewBox, Farben, Legende, kein Text im SVG, Lizenz): Figuren Jona, Selin, Mia, Tarek, Frau Berg (Szene für Seite 1), Schema Pubertät. Ergebnis bei 360 und 1280 px prüfen, nachbessern lassen. Dann die Musterseite werden-erwachsen/veraenderungen mit Ziel, Einstieg, Erklärung, Merke, 5 Übungen mit Fall, Ausblick bauen; Nachweis in src/images/, Glossar, Quellen, LICENSE und LICENSE-CONTENT.md, README. Dann npx vp build.
 - [ ] Vorlagen für Schemata prüfen (Ergebnis des Vorlagen-Agenten; Klexikon, LadyofHats, Servier, NIH BioArt) und je Bild unter Key decisions notieren: genommene Vorlage (Urheber, Lizenz, Bearbeitung) oder Grund für eine Zeichnung durch Fable; deutsche Beschriftung über Marker und Legende; Bearbeitung nachweisen.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
