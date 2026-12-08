@@ -118,7 +118,7 @@ blocks:
             - "Stelle den Regler auf einen Tag nach dem Eisprung, an dem die Schleimhaut dick ist."
             - "Stelle den Regler auf einen Tag, an dem die Eizelle nicht befruchtet wurde und sich schon aufgelöst hat."
           from: [14, 6, 15, 16]
-          to: [15, 13, 26, 28]
+          to: [15, 13, 28, 28]
           mistakeEarly: "Dieser Tag ist zu früh. Auf diesem Tag ist im Bild noch nicht das passiert, was die Aufgabe beschreibt."
           mistakeLate: "Dieser Tag ist zu spät. Das, was die Aufgabe beschreibt, ist auf diesem Tag schon vorbei oder noch nicht da."
           sliderLabel: Tag des Zyklus
@@ -136,14 +136,14 @@ blocks:
           rejected:
             - { answer: 13, seed: 7 }
             - { answer: 5, seed: 12 }
-            - { answer: 28, seed: 1 }
+            - { answer: 14, seed: 1 }
             - { answer: 10, seed: 4 }
       - type: generated
         id: eisprung-tag
         given:
           n: { oneOf: [26, 30, 32, 35] }
         task:
-          text: "Selins Zyklus dauert {{n}} Tage. An welchem Tag ihres Zyklus liegt der Eisprung ungefähr?"
+          text: "Selins Zyklus dauert {{n}} Tage. An welchem Tag ihres Zyklus liegt der Eisprung nach der Regel der Seite?"
         answer: { value: "n - 14", compare: { number: { format: integer } } }
         mistakes:
           - {
@@ -166,7 +166,7 @@ blocks:
         options:
           - text: Lena, denn ihre Abstände sind unterschiedlich und das gehört dazu.
             correct: false
-            info: Lenas Abstände liegen weit außerhalb von 25 bis 35 Tagen, sie sollte sich bei Sorgen beraten lassen.
+            info: Lenas Abstände von 19 und 47 Tagen liegen weit außerhalb von 25 bis 35 Tagen, bei Sorgen lässt sie sich beraten.
           - text: Mia, denn ihre Abstände liegen alle im üblichen Bereich von 25 bis 35.
             correct: true
             info: Richtig. Kleine Schwankungen sind normal. Bei Sorgen fragt man eine Ärztin oder einen Arzt.

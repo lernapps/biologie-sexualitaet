@@ -150,7 +150,7 @@ blocks:
         given:
           h: { oneOf: [7, 8, 9, 10] }
         task:
-          text: "Selin setzt um {{h}} Uhr einen Tampon ein. Bis zu welcher vollen Uhrzeit sollte er spätestens gewechselt sein? Gib nur die Stunde an, zum Beispiel 17."
+          text: "Selin setzt um {{h}} Uhr einen Tampon ein. Bis zu welcher vollen Uhrzeit sollte er spätestens gewechselt sein? Gib nur die Stunde an, zum Beispiel 13."
         answer: { value: "h + 8", compare: { number: { format: integer } } }
         mistakes:
           - { value: "h + 4", message: "Nach 4 Stunden kann man wechseln, das ist aber nicht die Höchstdauer." }
