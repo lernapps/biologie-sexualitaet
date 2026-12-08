@@ -133,7 +133,7 @@ Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der 
 
 ```
 Nr. | beschreibung (verdeckt) | Lösung | F1 | F2
-1 | 3 | Tag 15 | Tag 14 | Tag 27
+1 | 3 | Tag 15 | Tag 14 | –
 2 | 4 | Tag 16 | Tag 15 | –
 3 | 1 | Tag 14 | Tag 13 | Tag 16
 4 | 2 | Tag 6 | Tag 5 | Tag 14
@@ -141,7 +141,7 @@ Nr. | beschreibung (verdeckt) | Lösung | F1 | F2
 
 ### Aufgabe eisprung-tag
 
-- Aufgabe: „Selins Zyklus dauert {n} Tage. An welchem Tag ihres Zyklus liegt der Eisprung ungefähr?“
+- Aufgabe: „Selins Zyklus dauert {n} Tage. An welchem Tag ihres Zyklus liegt der Eisprung nach der Regel der Seite?“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Auf der Seite steht, wie viele Tage vor dem Ende des Zyklus der Eisprung liegt.“
 - Lösungsweg:
@@ -165,7 +165,7 @@ Nr. | n | Lösung | F1 | F2
 - Aufgabe: Mias Zyklen dauerten 26, 33 und 29 Tage. Lenas dauerten 19, 47 und 24 Tage. Beide sind seit einem Jahr in der Pubertät. Wer von beiden hat Abstände, die zu dem passen, was über den Zyklus gesagt wird?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lena, denn ihre Abstände sind unterschiedlich und das gehört dazu. – Lenas Abstände liegen weit außerhalb von 25 bis 35 Tagen, sie sollte sich bei Sorgen beraten lassen.
+  - ✗ Lena, denn ihre Abstände sind unterschiedlich und das gehört dazu. – Lenas Abstände von 19 und 47 Tagen liegen weit außerhalb von 25 bis 35 Tagen, bei Sorgen lässt sie sich beraten.
   - ✓ Mia, denn ihre Abstände liegen alle im üblichen Bereich von 25 bis 35. – Richtig. Kleine Schwankungen sind normal. Bei Sorgen fragt man eine Ärztin oder einen Arzt.
   - ✗ Beide gleich, denn in der Pubertät ist jeder Abstand normal. – Unregelmäßig ist normal, sehr große Sprünge wie 19 und 47 Tage aber nicht ohne Weiteres.
   - ✗ Keine von beiden, denn nur ein Zyklus von genau 28 Tagen ist richtig. – Die 28 Tage sind nur ein Beispiel, die meisten liegen irgendwo zwischen 25 und 35.

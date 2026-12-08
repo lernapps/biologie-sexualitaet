@@ -72,7 +72,7 @@ Wie die drei Methoden wirken:
 - Kupferspirale | Spermien weniger beweglich, Einnistung schwerer | nein
 
 Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt und schützt so vor vielen Infektionen. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher, denn es kann verrutschen oder falsch angewendet werden.
-Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin erzählt in der Regel nichts weiter.
+Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin erzählt in der Regel nichts weiter. Ist ein Kind in Gefahr, darf sie Hilfe holen.
 
 ### Merke
 
@@ -117,7 +117,7 @@ Damit sind alle Zettel dieses Kapitels beantwortet.
 
 ### Aufgabe fall-erstes-mal
 
-- Aufgabe: Jana hat einen Zyklus von 28 Tagen, ihr Eisprung ist an Tag 14. An Tag 10 haben sie und ihr Freund Sex ohne Verhütung. Jana sagt, an Tag 10 sei die Eizelle noch im Eierstock, also sei nichts passiert. Was stimmt?
+- Aufgabe: Selins große Schwester Jana ist 22 und hat einen Zyklus von 28 Tagen, ihr Eisprung ist an Tag 14. An Tag 10 hat sie mit ihrem Freund Sex ohne Verhütung. Jana sagt, an Tag 10 sei die Eizelle noch im Eierstock, also sei nichts passiert. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Jana hat recht, denn Spermienzellen treffen nur eine Eizelle, die schon im Eileiter ist. – Spermienzellen können bis zu 5 Tage im Körper warten.
@@ -130,13 +130,13 @@ Damit sind alle Zettel dieses Kapitels beantwortet.
 
 ### Aufgabe beratung
 
-- Aufgabe: Selin ist 13 und überlegt, bei pro familia Fragen zu Verhütung zu stellen. Sie fürchtet, die Beraterin erzählt es ihren Eltern. Was stimmt?
+- Aufgabe: Selin ist 12 und überlegt, bei pro familia Fragen zu Verhütung zu stellen. Sie fürchtet, die Beraterin erzählt es ihren Eltern. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In der Regel gilt die Schweigepflicht, die Beraterin erzählt nichts weiter. – Richtig. Das Gespräch ist vertraulich, auch wenn Selin noch jung ist.
+  - ✓ In der Regel gilt die Schweigepflicht, die Beraterin erzählt nichts weiter. – Richtig. Das Gespräch ist vertraulich. Nur wenn ein Kind in Gefahr ist, darf die Beraterin Hilfe holen.
   - ✗ Die Beraterin erzählt es der Schule, damit alle Bescheid wissen. – Die Schule erfährt nichts von dem Gespräch.
   - ✗ Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten. – Beratung ohne Anruf bei den Eltern ist möglich.
   - ✗ Die Beraterin darf es nur der Ärztin sagen, aber nicht den Eltern. – Auch der Ärztin erzählt sie nichts ohne Erlaubnis.
 - Lösung: In der Regel gilt die Schweigepflicht, die Beraterin erzählt nichts weiter.
-- Erklärung: Beratung ist vertraulich. Die Beraterin erzählt in der Regel nichts weiter.
+- Erklärung: Beratung ist vertraulich. Ist ein Kind in Gefahr, darf die Beraterin Hilfe holen.
 - Link: [../?via=tutor#beratung](../?via=tutor#beratung)

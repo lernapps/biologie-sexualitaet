@@ -142,7 +142,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 
 ### Aufgabe tampon-wechsel
 
-- Aufgabe: „Selin setzt um {h} Uhr einen Tampon ein. Bis zu welcher vollen Uhrzeit sollte er spätestens gewechselt sein? Gib nur die Stunde an, zum Beispiel 17.“
+- Aufgabe: „Selin setzt um {h} Uhr einen Tampon ein. Bis zu welcher vollen Uhrzeit sollte er spätestens gewechselt sein? Gib nur die Stunde an, zum Beispiel 13.“
 - Antwortformat: eine Zahl eintippen
 - Tipp der App: „Auf der Seite steht, wie lange ein Tampon höchstens drin bleiben soll.“
 - Lösungsweg:

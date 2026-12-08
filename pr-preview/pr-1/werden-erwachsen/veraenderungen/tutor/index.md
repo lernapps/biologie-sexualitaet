@@ -53,7 +53,7 @@ Bild: Die Klasse 6b im Klassenzimmer. Von links nach rechts sind Jona, Selin, Mi
 
 ### Was in der Pubertät passiert
 
-In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt. Bei manchen beginnt sie auch später, bis etwa 16 Jahre ist noch normal.
+In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 8 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind Spannen, in denen es bei den meisten anfängt. Bei manchen beginnt sie später. Merkt jemand mit 14 oder 15 noch nichts, kann die Kinderärztin oder der Kinderarzt nachsehen, meist ist alles in Ordnung.
 
 - **Pubertät**: Die Zeit, in der der Körper erwachsen wird.
 
@@ -72,15 +72,15 @@ Körperliche Veränderungen:
 - Erster Samenerguss | nein | ja
 - Stimmbruch | kaum | stark
 
-**Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei vielen Jungen schwellen die Brüste für eine Weile an, das geht meist von allein wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Spermienzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das etwa alle 4 Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
+**Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei vielen Jungen schwellen die Brüste für eine Weile an, das geht meist von allein wieder weg, oft nach Monaten. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Spermienzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das etwa alle 4 Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
 
-Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Das gehört dazu, bei Mädchen und bei Jungen.
+Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freunde werden wichtiger. Das gehört dazu.
 
 ### Merke
 
 **Merke: Es gibt kein „richtiges“ Alter**
 
-Die Zahlen 9 bis 16 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch.
+Die Zahlen 8 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch.
 
 ### Übung
 
@@ -104,7 +104,7 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
   - ✗ Bei Jungen fängt es oft schon mit 10 an, Tim hat die Pubertät verpasst. – Pubertät lässt sich nicht verpassen, sie beginnt bei jedem Körper von selbst.
   - ✗ Mit 15 muss er von einem Arzt behandelt werden, damit es endlich beginnt. – Ohne weitere Gründe ist das nicht nötig, der Beginn streut weit.
   - ✗ Wenn er mehr Sport macht und mehr isst, holt er alles schnell nach. – Sport und Essen setzen die Pubertät nicht in Gang, das tun die Hormone.
-  - ✓ Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich. – Richtig. Der Beginn streut weit. Bei Sorgen kann Tim die Kinderärztin fragen.
+  - ✓ Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich. – Richtig. Der Beginn streut weit. Wenn lange nichts passiert, kann die Kinderärztin nachsehen, meist ist alles in Ordnung.
 - Lösung: Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich.
 - Erklärung: Die Spannen gelten für die meisten. Bei manchen beginnt die Pubertät später.
 - Link: [../?via=tutor#tim-spanne](../?via=tutor#tim-spanne)
