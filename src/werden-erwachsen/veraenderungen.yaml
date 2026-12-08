@@ -24,21 +24,21 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: single-choice
         id: groesse-sagt-nichts
-        text: "Zwei Kinder aus der 5b sind beide 11. Lena ist 1,55 m groß und merkt noch nichts von der Pubertät. Karim ist 1,40 m groß, schwitzt schon stärker und hat Pickel. Wer ist in der Pubertät schon weiter?"
+        text: "Lena und Karim sind beide 11. Lena ist 1,55 m groß und merkt noch nichts von der Pubertät. Karim ist 1,40 m groß, schwitzt stärker und hat Pickel. Wer ist in der Pubertät weiter?"
         options:
-          - text: Lena, weil sie größer ist.
+          - text: Lena, denn wer größer ist, ist meist weiter.
             correct: false
-            info: Die Größe verrät das nicht. Sie hängt auch von der Familie ab. Lena kann einfach schon als Kind groß sein.
-          - text: Beide gleich weit, weil sie gleich alt sind.
+            info: Die Größe sagt das nicht. Sie hängt auch von der Familie ab.
+          - text: Beide gleich weit, denn sie sind gleich alt.
             correct: false
-            info: Gleich alt heißt nicht gleich weit. Die Pubertät beginnt bei jedem zu einer anderen Zeit.
-          - text: Karim, weil bei ihm schon Zeichen der Pubertät zu sehen sind.
+            info: Gleich alt heißt nicht gleich weit.
+          - text: Karim, denn bei ihm sind Zeichen der Pubertät zu sehen.
             correct: true
-            info: Richtig. Mehr Schweiß und Pickel sind Zeichen der Pubertät. Wie groß jemand ist, sagt dagegen wenig.
-          - text: Das kann niemand sagen, weil es keine Zeichen gibt.
+            info: Richtig. Schweiß und Pickel sind Zeichen. Die Größe allein sagt wenig.
+          - text: Keiner, denn die Pubertät fängt erst mit 12 an.
             correct: false
-            info: Doch, die Zeichen der Pubertät kann man erkennen. Man muss nur wissen, welche es gibt. Das lernst du jetzt.
-        explanation: Wie weit jemand in der Pubertät ist, erkennt man an ihren Zeichen, nicht an Alter oder Größe allein.
+            info: Ein festes Alter gibt es nicht. Bei vielen fängt sie früher an.
+        explanation: Wie weit jemand in der Pubertät ist, zeigt sich an ihren Zeichen, nicht an Alter oder Größe allein.
   - type: section
     id: erklaerung
     title: Was in der Pubertät passiert
@@ -63,12 +63,14 @@ blocks:
           - ["Wachstum", "ja", "ja"]
           - ["Schweiß und Pickel", "ja", "ja"]
           - ["Mehr Haare am Körper", "ja", "ja"]
-          - ["Brüste wachsen", "ja", "meist nein"]
+          - ["Brüste wachsen", "ja", "manchmal, geht meist wieder weg"]
+          - ["Hoden und Penis wachsen", "nein", "ja"]
           - ["Regelblutung", "ja", "nein"]
+          - ["Erster Samenerguss", "nein", "ja"]
           - ["Stimmbruch", "kaum", "deutlich"]
       - type: text
         text: |
-          **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Sie zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
+          **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Samenzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
       - type: text
         text: |
           Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu, bei Mädchen und bei Jungen.
@@ -91,17 +93,17 @@ blocks:
         options:
           - text: Tarek und Jona sind beide 11 und gleich groß.
             correct: false
-            info: Das widerspricht Jona nicht. Zwei Kinder können gleich groß sein, auch wenn sich ihr Körper später verschieden entwickelt.
-          - text: Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er gerade an.
+            info: Das widerspricht Jona nicht. Gleich groß kann man trotzdem verschieden weit sein.
+          - text: Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er an.
             correct: true
-            info: Richtig. Gleich alt, aber nicht gleich weit. Der Zeitpunkt ist bei jedem anders.
+            info: Richtig. Gleich alt, aber nicht gleich weit.
           - text: Anna hat mit 10 schon Pickel, ihre Freundin Lisa mit 12 noch nicht.
             correct: true
             info: Richtig. Auch Pickel beginnen bei jedem zu einer anderen Zeit.
           - text: Mia wuchs zuerst und schwitzte später mehr. Bei Selin war es umgekehrt.
             correct: true
-            info: Richtig. Auch die Reihenfolge der Veränderungen ist nicht bei allen gleich.
-        explanation: Beginn, Reihenfolge und Tempo sind bei jedem anders. Gleich alt zu sein heißt nicht, gleich weit zu sein.
+            info: Richtig. Auch die Reihenfolge ist nicht bei allen gleich.
+        explanation: Beginn, Reihenfolge und Tempo sind bei jedem anders. Gleich alt heißt nicht gleich weit.
       - type: matching
         id: veraenderung-ursache
         text: Ordne jede Veränderung dem zu, was dahinter steckt.
@@ -115,37 +117,53 @@ blocks:
         distractors:
           - Man hat sich zu wenig gewaschen.
           - Man hat zu viel geschrien.
-        explanation: Jede Veränderung hat eine Ursache im Körper. Pickel sind kein Zeichen von Schmutz, und Schreien macht keinen Stimmbruch.
+          - Man hat zu wenig geschlafen.
+        explanation: Jede Veränderung hat eine Ursache im Körper. Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
+      - type: number
+        id: jungen-spanne
+        text: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre können zwischen dem frühesten und dem spätesten Beginn liegen?
+        answer: 4
+        tolerance: 0
+        unit: Jahre
+        mistakes:
+          - answer: 14
+            message: 14 ist das späteste Alter. Gefragt ist der Abstand zwischen frühestem und spätestem Beginn.
+          - answer: 24
+            message: Du hast die beiden Zahlen addiert. Gefragt ist der Abstand, also eine Differenz.
+        explanation: 14 minus 10 sind 4 Jahre. Der Beginn kann bei verschiedenen Jungen also um mehrere Jahre auseinanderliegen.
       - type: single-choice
         id: fall-frueh
-        text: Lara aus der 5b ist 10 und hat schon Brüste bekommen. Sie schämt sich und trägt immer ein weites Shirt. Was kann Frau Berg ihr sagen, das hilft?
+        text: Lara aus der 5b ist 10 und hat schon Brüste bekommen. Sie schämt sich und trägt immer ein weites Shirt. Was kann Frau Berg ihr sagen?
         options:
           - text: Das geht bald wieder weg, dann ist alles wie vorher.
             correct: false
-            info: Das stimmt nicht. Die Veränderung bleibt, denn sie gehört zum Erwachsenwerden.
-          - text: Bei manchen Mädchen beginnt die Pubertät früh. Das ist normal, und mit jemandem darüber zu reden hilft.
+            info: Die Veränderung bleibt, denn sie gehört zum Erwachsenwerden.
+          - text: Das kommt vom Essen. Sie sollte ein bisschen weniger essen.
+            correct: false
+            info: Essen steuert den Beginn der Pubertät nicht. Eine Diät hilft hier nicht.
+          - text: Das ist zu früh. Sie sollte sofort zur Ärztin gehen.
+            correct: false
+            info: Mit 10 ist es nicht ungewöhnlich früh. Zur Ärztin darf man bei Sorgen, nötig ist es hier nicht.
+          - text: Bei manchen beginnt es früh. Das ist normal, und Reden hilft.
             correct: true
-            info: Richtig. Zwischen 9 und 14 ist ein früher Beginn nicht ungewöhnlich. Reden mit Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111, kann helfen.
-          - text: Sie sollte sofort zum Arzt, weil sie viel zu früh dran ist.
-            correct: false
-            info: Mit 10 ist es nicht zu früh. Zur Ärztin kann man gehen, wenn man sich Sorgen macht, aber nötig ist es hier nicht.
-          - text: Sie soll warten, bis die anderen auch so weit sind.
-            correct: false
-            info: Dieses Warten kann Lara nicht beeinflussen. Hilfreich ist, dass sie sich nicht allein fühlt.
-        explanation: Ein früher Beginn ist normal. Wichtig ist, dass Lara sich nicht schämen muss und mit jemandem reden kann.
+            info: Richtig. Reden kannst du mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
+        explanation: Ein früher Beginn ist normal. Lara muss sich nicht schämen und kann mit jemandem reden.
       - type: single-choice
         id: fall-stimmung
         text: Tarek ist seit Wochen oft traurig oder gereizt und streitet mit seiner Mutter. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
         options:
-          - text: Er muss sich zusammenreißen, dann geht es weg.
+          - text: Das kommt vom vielen Handy, nicht von der Pubertät.
+            correct: false
+            info: Handy kann die Laune beeinflussen, aber die Pubertät ist ein eigener Grund.
+          - text: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
+            correct: true
+            info: Richtig. Stimmungswechsel kommen bei allen vor. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
+          - text: Das gibt es nur bei Mädchen, bei Jungen nicht.
+            correct: false
+            info: Auch bei Jungen ändern sich Hormone und Gefühle.
+          - text: Das geht weg, wenn er sich einfach zusammenreißt.
             correct: false
             info: Zusammenreißen löst es meist nicht. Reden hilft mehr.
-          - text: Stimmungsschwankungen gibt es nur bei Mädchen.
-            correct: false
-            info: Das ist ein Irrtum. Auch bei Jungen ändern sich Hormone und Gefühle.
-          - text: Das gehört bei vielen Jungen und Mädchen zur Pubertät. Wenn es ihn sehr belastet, kann er mit jemandem reden.
-            correct: true
-            info: Richtig. Stimmungswechsel kommen bei allen vor. Hilfe gibt es bei Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
         explanation: Die Pubertät verändert auch die Gefühle, bei Jungen genauso wie bei Mädchen.
   - type: section
     id: ausblick
