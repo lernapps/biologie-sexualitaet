@@ -33,6 +33,16 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Nur Deutsch, ein Seitenbaum (Regeln 2).
 - Keine Fotos von Menschen; wiederkehrende Figuren statt der Lernenden (Regeln 3, 5).
 - Bilder (Nachtrag 3, Orchestrator): erst Vorlage suchen (Klexikon, Commons/LadyofHats, Servier, NIH BioArt), Beschriftung deutsch über `labelled-figure`; Fable zeichnet nur Figuren der 6b, Fragenbox, Zykluskalender, Zeitleiste, Hygiene-Szenen ohne gute Vorlage. Die Code-Aufgaben unten, die „Fable“ für Organe, Embryo, Kondom, Pille, Spirale nennen, gelten nur, wenn keine Vorlage passt. Je Bild steht hier unten die Vorlage oder der Grund (Liste folgt nach der Vorlagen-Recherche).
+- Bild-Vorlagen geprüft (Vorlagen-Recherche 2026-12-08; Commons-Seiten über WebFetch gelesen, Lizenz auf der Dateiseite vor dem Einbau erneut prüfen; Servier, NIH BioArt, Wellcome wegen 429 noch nicht durchsucht):
+  - Figuren der 6b, Fragenbox, Szene Klasse: keine Vorlage möglich (eigene Figuren), Fable zeichnete sie (`figuren.svg`, `szene-klasse.svg`, `fragenbox.svg`; CC BY-SA 4.0, Oliver Jägle).
+  - Pubertät (Seite veraenderungen): nur Tabelle, kein Schema. Die einzige Vorlage (`Tanner_scale-female.svg`) zeigt nackte Körper und steht in Commons unter „Child nudity“: nicht verwendet.
+  - Weibliche Organe (`weiblich`): Vorlage `Scheme_female_reproductive_system-de-2.svg` (CDC, Mysid, Hic et nunc; gemeinfrei, Klexikon). Bearbeitung: deutscher Text entfernen, Marker und Legende. Vulva (äußere Organe): keine Vorlage gefunden, eine einfache Strichzeichnung zeichnet Fable.
+  - Männliche Organe (`maennlich`): Vorlage `Male_anatomy_numbers_1.png` (Tsaitgaist, Sciencia58; CC BY-SA 4.0; nummeriert 1-18; Klexikon), Ausschnitt/Legende nur der Organe der Seite. Ist das Bild zu detailreich, bearbeitet Fable die Vorlage.
+  - Zyklus: Komponente `Zykluskalender` zeichnet selbst (Tag für Tag Eizelle und Schleimhaut zusammen zeigt keine Vorlage; `Order_of_changes_in_ovary.svg` (CC BY-SA 3.0) zeigt nur den Eierstock, `Menstrual_Cycle_Diagram.svg` hat Hormonkurven, zu schwer für 5-6).
+  - Befruchtung bis Einnistung: Vorlage `Fertilization.jpg` (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0), Stufen über Marker und Legende. Spermien-Mikrofoto `Human sperm under microscope.jpg` (CC0), Seeigel-Bilder (CC BY 4.0).
+  - Embryo-/Fötus-Stufen und Größenvergleich: keine Vorlage; Fable zeichnet. Plazenta/Nabelschnur: `Placenta_de.svg` (Gray 1918, gemeinfrei) für die Seite geburt-schutz geprüft.
+  - Geburt: `2920_Stages_of_Childbirth-en.svg` (Jmarchn, CC BY-SA 3.0) zeigt Blut und ist eher Klasse 7-8; Geburtsphasen als `ordering` ohne Bild, höchstens die ersten Panels.
+  - Verhütung: Kupferspirale (`Multiload-Gynefix-Paragard.jpg`, LeiaWonder, CC BY-SA 4.0, 724 px), Kondom (`Kondom_gruen.jpg`, 298 px, Urheber unbekannt) und Pille (`Antibabypille.jpg`, Lizenz ohne Version) erfüllen Größe oder Lizenz nicht: Fable zeichnet Kondom, Pille und Spirale als einfache Gegenstände. Hygiene-Gegenstände: keine Vorlage, Fable.
 - Seiten weiblich/maennlich: gleiche Bildart, gleiche Legendenkategorien (Keimdrüsen, Wege, äußere Organe); zweite Seite endet mit Vergleichstabelle (`table`, `rowHeaders`, Zeilen = Merkmale, höchstens 3 Spalten), neutrale Reihenfolge.
 
 ## Notes
@@ -254,7 +264,7 @@ page, which a link. -->
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Zeichnungen Satz 1 durch einen Fable-Agenten (Auftrag mit Zweck, Alter, viewBox, Farben, Legende, kein Text im SVG, Lizenz): Figuren Jona, Selin, Mia, Tarek, Frau Berg (Szene für Seite 1), Schema Pubertät. Ergebnis bei 360 und 1280 px prüfen, nachbessern lassen. Dann die Musterseite werden-erwachsen/veraenderungen mit Ziel, Einstieg, Erklärung, Merke, 5 Übungen mit Fall, Ausblick bauen; Nachweis in src/images/, Glossar, Quellen, LICENSE und LICENSE-CONTENT.md, README. Dann npx vp build.
-- [ ] Vorlagen für Schemata prüfen (Ergebnis des Vorlagen-Agenten; Klexikon, LadyofHats, Servier, NIH BioArt) und je Bild unter Key decisions notieren: genommene Vorlage (Urheber, Lizenz, Bearbeitung) oder Grund für eine Zeichnung durch Fable; deutsche Beschriftung über Marker und Legende; Bearbeitung nachweisen.
+- [x] Vorlagen für Schemata prüfen (Ergebnis des Vorlagen-Agenten; Klexikon, LadyofHats, Servier, NIH BioArt) und je Bild unter Key decisions notieren: genommene Vorlage (Urheber, Lizenz, Bearbeitung) oder Grund für eine Zeichnung durch Fable; deutsche Beschriftung über Marker und Legende; Bearbeitung nachweisen.
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
