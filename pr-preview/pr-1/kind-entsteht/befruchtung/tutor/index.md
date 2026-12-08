@@ -63,13 +63,13 @@ Eizelle und Spermienzelle im Vergleich:
 - Merkmal | Eizelle | Spermium
 - Zahl | meist 1 pro Zyklus | viele Millionen
 - Bewegung | wird getragen | schwimmt selbst
-- Lebt | 12 bis 24 Stunden | bis 5 Tage
+- Zeit | 12 bis 24 Stunden | bis zu 5 Tage
 
 Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
 
 Bild: Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg. Bildunterschrift: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung). Beschriftungen: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zwei Zellen, 4 Vier Zellen, 5 Kleine Zellkugel, 6 Einnistung in der Gebärmutter
 
-Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. Etwa eine Woche nach der Befruchtung nistet sie sich in der dicken Schleimhaut der Gebärmutter ein. Dort wächst sie weiter, und die Frau ist schwanger.
+Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. In der ersten Woche nach der Befruchtung nistet sie sich in der dicken Schleimhaut der Gebärmutter ein. Dort wächst sie weiter, und die Frau ist schwanger.
 
 ### Merke
 
@@ -93,15 +93,15 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 
 ### Aufgabe wer-schwimmt
 
-- Aufgabe: Eine der beiden Zellen kann sich selbst bewegen, die andere nicht. Welche kann es, und woran siehst du das?
+- Aufgabe: Warum hat die Spermienzelle einen Schwanz, die Eizelle aber nicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Eizelle, denn sie ist rund und groß. – Rund und groß heißt nicht beweglich. Die Eizelle wird vom Eileiter weitertransportiert.
-  - ✓ Die Spermienzelle, sie hat einen Schwanz. – Richtig. Der Schwanz treibt sie an, die Eizelle hat keinen.
-  - ✗ Beide, denn beide liegen im Bild nebeneinander. – Dass sie nebeneinander gezeichnet sind, sagt nichts darüber. Die Eizelle hat keinen Antrieb.
-  - ✗ Keine von beiden, beide werden nur getragen. – Die Spermienzelle schwimmt selbst, deshalb hat sie einen Schwanz.
-- Lösung: Die Spermienzelle, sie hat einen Schwanz.
-- Erklärung: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle bewegt sich nicht selbst.
+  - ✗ Die Eizelle ist zu groß, um einen Schwanz zu tragen. – Es geht nicht um die Größe, sondern darum, wie sie sich bewegen.
+  - ✓ Die Spermienzelle schwimmt selbst, die Eizelle wird getragen. – Richtig. Der Schwanz treibt die Spermienzelle an.
+  - ✗ Die Spermienzelle bohrt sich mit dem Schwanz in die Eizelle. – Der Schwanz dient zum Schwimmen, nicht zum Bohren.
+  - ✗ Die Spermienzelle ist leichter, deshalb schwimmt sie. – Das Gewicht erklärt es nicht. Der Schwanz ist ihr Antrieb.
+- Lösung: Die Spermienzelle schwimmt selbst, die Eizelle wird getragen.
+- Erklärung: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle wird vom Eileiter getragen.
 - Link: [../?via=tutor#wer-schwimmt](../?via=tutor#wer-schwimmt)
 
 ### Aufgabe weg-bis-einnistung
@@ -125,7 +125,7 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 - Aufgabe: Sex war am Montag, der Eisprung ist am Samstag. Wie viele Tage liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Tage)
 - Lösung: 5 Tage
-- Erklärung: Montag bis Samstag sind 5 Tage. So lange können Spermienzellen im Körper einer Frau leben. Eine Befruchtung ist also noch möglich, wenn die Eizelle am Samstag springt.
+- Erklärung: Montag bis Samstag sind 5 Tage. So lange können Spermienzellen im Körper einer Frau höchstens leben, im Durchschnitt eher 2 bis 3 Tage. Eine Befruchtung ist also noch möglich, wenn die Eizelle am Samstag springt.
 - Typische Fehler und was die App sagt:
   - 4: Zähle von Montag bis Samstag Tag für Tag weiter, der Samstag zählt mit als der fünfte Tag nach dem Montag.
 - Link: [../?via=tutor#spermien-tage](../?via=tutor#spermien-tage)
@@ -136,9 +136,9 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, denn beim Küssen gelangen Spermienzellen in den Körper. – Beim Küssen gelangen keine Spermienzellen in die Scheide.
-  - ✓ Nein. Dafür müssen Spermienzellen in die Scheide gelangen. – Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
   - ✗ Nein, weil beim Küssen die Eizelle nicht reift. – Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
   - ✗ Das stimmt nur, wenn man sich sehr lange küsst. – Auch langes Küssen reicht nicht.
+  - ✓ Nein. Dafür müssen Spermienzellen in die Scheide gelangen. – Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
 - Lösung: Nein. Dafür müssen Spermienzellen in die Scheide gelangen.
 - Erklärung: Zur Befruchtung muss eine Spermienzelle zur Eizelle gelangen. Das geschieht beim Küssen nicht.
 - Link: [../?via=tutor#kuessen](../?via=tutor#kuessen)

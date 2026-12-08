@@ -126,8 +126,8 @@ Auf der nächsten Seite, „Der Menstruationszyklus“, geht es um den nächsten
 - Aufgabe: Mia hört, jemand sagt, die Scheide sei das, was man außen sieht. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Außen sieht man die Vulva. Die Scheide liegt innen. – Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
   - ✗ Das stimmt. Scheide und Vulva sind dasselbe. – Die beiden sind nicht dasselbe. Die Scheide ist ein Gang im Inneren.
+  - ✓ Außen sieht man die Vulva. Die Scheide liegt innen. – Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
   - ✗ Außen sieht man die Gebärmutter, innen die Scheide. – Die Gebärmutter liegt tief im Bauch und ist von außen nicht zu sehen.
   - ✗ Außen sieht man die Eileiter, innen die Eierstöcke. – Beide liegen innen im Bauch.
 - Lösung: Außen sieht man die Vulva. Die Scheide liegt innen.
@@ -140,9 +140,9 @@ Auf der nächsten Seite, „Der Menstruationszyklus“, geht es um den nächsten
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie werden jeden Monat in den Eierstöcken neu gebildet. – Das ist ein Irrtum. Die Eizellen werden nicht jeden Monat neu gebildet.
-  - ✓ Sie waren schon vor der Pubertät unreif im Eierstock angelegt. – Richtig. Aus diesem Vorrat reift ab der Pubertät meist eine pro Zyklus heran.
   - ✗ Sie wachsen aus der Gebärmutterschleimhaut nach. – Die Schleimhaut hat mit der Bildung von Eizellen nichts zu tun.
-  - ✗ Sie kommen mit dem Blut aus den Eileitern. – Die Eileiter fangen die Eizelle nur auf, sie bilden sie nicht.
-- Lösung: Sie waren schon vor der Pubertät unreif im Eierstock angelegt.
+  - ✗ Sie kommen mit dem Blut aus den Eileitern dorthin. – Die Eileiter fangen die Eizelle nur auf, sie bilden sie nicht.
+  - ✓ Sie waren schon vor der Pubertät im Eierstock angelegt. – Richtig. Aus diesem Vorrat reift ab der Pubertät meist eine pro Zyklus heran.
+- Lösung: Sie waren schon vor der Pubertät im Eierstock angelegt.
 - Erklärung: Die Eizellen sind schon vor der Pubertät unreif im Eierstock angelegt. Nur eine reift pro Zyklus.
 - Link: [../?via=tutor#eizellen-vierzig](../?via=tutor#eizellen-vierzig)

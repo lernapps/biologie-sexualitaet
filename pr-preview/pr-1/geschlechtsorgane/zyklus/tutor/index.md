@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=schleimhaut-verlauf`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=schleimhaut-grund`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/geschlechtsorgane/zyklus/?via=tutor#schleimhaut-verlauf`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/geschlechtsorgane/zyklus/?via=tutor#schleimhaut-grund`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -53,8 +53,6 @@ Selin trägt in einen Kalender einen Monat ein. Ziehe den Regler von Tag 1 bis T
 
 Interaktiv: Ein Kalender mit 28 Tagen. Tag 1 bis 5: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen, das ist die Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung, die Eizelle springt in den Eileiter. Tag 15 bis 28: Die Schleimhaut ist dick. Wird die Eizelle nicht befruchtet, löst sie sich auf, und am Ende wird die Schleimhaut abgestoßen.
 
-- Aufgabe `schleimhaut-verlauf` (unten)
-
 ### Was im Zyklus geschieht
 
 - **Menstruationszyklus**: Der Ablauf, der sich im Körper etwa alle 4 Wochen wiederholt. Er beginnt am ersten Tag der Blutung.
@@ -74,7 +72,7 @@ Die vier Phasen im Beispielzyklus:
 
 Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen.
 
-Die Eizelle lebt nach dem Eisprung etwa 12 bis 24 Stunden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
+Die Eizelle kann nach dem Eisprung nur etwa 12 bis 24 Stunden befruchtet werden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
 
 ### Merke
 
@@ -83,6 +81,8 @@ Die Eizelle lebt nach dem Eisprung etwa 12 bis 24 Stunden. Wird sie nicht befruc
 Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen weiter. Wie lang der Zyklus ist, ist bei jedem Mädchen anders, und die Tage im Bild sind nur ein Beispiel. Bei sehr starken Schmerzen fragt man eine Ärztin oder einen Arzt.
 
 ### Übung
+
+- Aufgabe `schleimhaut-grund` (unten)
 
 - Aufgabe `phasen-ordnen` (unten)
 
@@ -96,17 +96,18 @@ Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen 
 
 Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der Eizelle zum Kind“ mit dem nächsten Zettel.
 
-### Aufgabe schleimhaut-verlauf
+### Aufgabe schleimhaut-grund
 
-- Aufgabe: Du ziehst den Regler von Tag 6 bis Tag 13. Was passiert mit der Gebärmutterschleimhaut?
+- Aufgabe: Mia sagt, die Schleimhaut werde dicker, damit sie bluten kann. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie wird dicker. – Richtig. Nach der Blutung baut sich die Schleimhaut wieder auf.
-  - ✗ Sie wird dünner. – Dünn ist sie am Anfang des Zyklus, nach der Blutung.
-  - ✗ Sie bleibt gleich dick. – Sie wächst in dieser Zeit, das zeigt das Bild.
-- Lösung: Sie wird dicker.
-- Erklärung: Zwischen Tag 6 und Tag 13 wächst die Schleimhaut und bereitet sich auf eine mögliche Eizelle vor.
-- Link: [../?via=tutor#schleimhaut-verlauf](../?via=tutor#schleimhaut-verlauf)
+  - ✓ Sie wird dicker, damit sich eine Eizelle einnisten kann. – Richtig. Gibt es keine Befruchtung, wird die Schleimhaut abgestoßen.
+  - ✗ Sie wird dicker, damit die Eizelle besser schwimmen kann. – Die Eizelle schwimmt nicht, sie wird vom Eileiter weitertransportiert.
+  - ✗ Sie wird dicker, damit sich dort Blut sammeln kann. – Das Blut ist ein Nebenprodukt beim Abstoßen, nicht der Zweck.
+  - ✗ Sie wird dicker, damit der Eisprung stattfinden kann. – Der Eisprung findet im Eierstock statt und hat mit der Schleimhaut nichts zu tun.
+- Lösung: Sie wird dicker, damit sich eine Eizelle einnisten kann.
+- Erklärung: Die Schleimhaut bereitet sich auf eine mögliche befruchtete Eizelle vor. Ohne sie wird sie abgestoßen.
+- Link: [../?via=tutor#schleimhaut-grund](../?via=tutor#schleimhaut-grund)
 
 ### Aufgabe phasen-ordnen
 
@@ -133,8 +134,8 @@ Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Zyklus muss immer genau 28 Tage dauern. – Das stimmt nicht. Die Dauer ist bei jedem Menschen anders.
-  - ✓ Das ist am Anfang oft so und normal. – Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
   - ✗ Dann stimmt etwas mit Mias Körper nicht. – Am Anfang sind schwankende Abstände normal.
+  - ✓ Das ist am Anfang oft so und normal. – Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
   - ✗ Mia hat sicher etwas falsch gemacht. – Mia kann daran nichts falsch machen. Der Körper stellt sich erst ein.
 - Lösung: Das ist am Anfang oft so und normal.
 - Erklärung: In den ersten Jahren ist der Zyklus oft unregelmäßig. Das ist normal.

@@ -98,15 +98,15 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 ### Aufgabe tante-umarmung
 
-- Aufgabe: Mias Tante möchte sie umarmen, Mia möchte das nicht. Was darf Mia?
+- Aufgabe: Mia hat ihre Tante gestern gern umarmt. Heute sagt sie "Lass das". Was gilt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Nein sagen. Die Tante muss das akzeptieren. – Richtig. Mia entscheidet, wer sie berühren darf, auch bei netten Verwandten.
-  - ✗ Nein sagen, aber nur, wenn die Tante nicht traurig wird. – Mia muss nicht auf die Gefühle der Tante achten, wenn es um ihren eigenen Körper geht.
-  - ✗ Nur bei Fremden darf sie Nein sagen, bei Verwandten nicht. – Das gilt für alle, auch für Verwandte, Freunde und Lehrkräfte.
-  - ✗ Nein sagen, aber erst, wenn sie älter ist. – Das Recht gilt in jedem Alter.
-- Lösung: Nein sagen. Die Tante muss das akzeptieren.
-- Erklärung: Dein Körper gehört dir. Du entscheidest, wer dich anfassen darf.
+  - ✗ Die Tante darf weitermachen, denn gestern war es ja in Ordnung. – Ein Ja von gestern gilt heute nicht automatisch. Jeder darf es sich anders überlegen.
+  - ✗ Mia muss erklären, warum sie es sich anders überlegt hat. – Mia muss sich nicht erklären. Ein Nein reicht.
+  - ✗ Die Tante darf weitermachen, weil sie Mia lieb hat. – Lieb haben ist kein Grund, ein Nein zu übergehen.
+  - ✓ Die Tante muss aufhören, denn Mia darf ihre Meinung ändern. – Richtig. Grenzen können sich ändern, und ein Nein gilt auch bei Verwandten.
+- Lösung: Die Tante muss aufhören, denn Mia darf ihre Meinung ändern.
+- Erklärung: Grenzen sind nicht für immer festgelegt. Ein Nein gilt, wann immer es kommt.
 - Link: [../?via=tutor#tante-umarmung](../?via=tutor#tante-umarmung)
 
 ### Aufgabe uebergriff-erkennen
@@ -117,9 +117,9 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
   - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe. Selin will sie, und es fühlt sich gut an.
   - ✓ Ein Onkel will Mia küssen, obwohl sie Nein sagt. – Richtig. Er achtet ihr Nein nicht.
   - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe. Beide wollen es.
-  - ✓ Ein älterer Junge hält Selin fest, obwohl sie wegwill. – Richtig. Er übergeht Tareks Willen.
-- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein älterer Junge hält Selin fest, obwohl sie wegwill.
-- Erklärung: Entscheidend ist, ob alle es wollen.
+  - ✓ Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro. – Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
+- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
+- Erklärung: Entscheidend ist, ob alle es wollen und ob niemand Druck macht.
 - Link: [../?via=tutor#uebergriff-erkennen](../?via=tutor#uebergriff-erkennen)
 
 ### Aufgabe geheimnisse

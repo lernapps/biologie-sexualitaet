@@ -79,6 +79,8 @@ Wovon sich das Kind ernährt, kommt über die Nabelschnur aus dem Blut der Mutte
 
 - Aufgabe `gewicht-faktor` (unten)
 
+- Aufgabe `halbes-gewicht` (unten)
+
 - Aufgabe `versorgung` (unten)
 
 - Aufgabe `woche-vergleich` (unten)
@@ -95,9 +97,9 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Nach drei Monaten ist es so groß wie eine Honigmelone. – Eine Honigmelone ist es erst in der 20. Woche, also nach rund fünf Monaten.
-  - ✓ Nach drei Monaten ist es erst so groß wie eine Aprikose. – Richtig. Drei Monate sind etwa 12 Wochen. Dann ist das Kind rund 20 Gramm schwer.
   - ✗ Nach drei Monaten ist es kaum größer als ein Mohnsamen. – Das Mohnsamen-Stadium ist viel früher, etwa in der 4. Woche.
   - ✗ Nach drei Monaten ist es so groß wie ein Blumenkohl. – Der Blumenkohl kommt erst in der 28. Woche.
+  - ✓ Nach drei Monaten ist es erst so groß wie eine Aprikose. – Richtig. Drei Monate sind etwa 12 Wochen. Dann ist das Kind rund 20 Gramm schwer.
 - Lösung: Nach drei Monaten ist es erst so groß wie eine Aprikose.
 - Erklärung: Drei Monate sind etwa 12 Wochen. In der 12. Woche ist das Kind so groß wie eine Aprikose.
 - Link: [../?via=tutor#drei-monate](../?via=tutor#drei-monate)
@@ -111,6 +113,19 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 - Typische Fehler und was die App sagt:
   - 380: 380 Gramm ist der Unterschied. Gefragt ist, wie oft 20 Gramm in 400 Gramm passen.
 - Link: [../?via=tutor#gewicht-faktor](../?via=tutor#gewicht-faktor)
+
+### Aufgabe halbes-gewicht
+
+- Aufgabe: Mia sagt, in der 28. Woche wiege das Kind schon mehr als die Hälfte seines Geburtsgewichts. Stimmt das?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Nein, mit 1200 Gramm wiegt es noch nicht die Hälfte. – Richtig. Bis zur Geburt nimmt das Kind noch viel zu.
+  - ✗ Ja, in der 28. Woche ist das Kind schon fast fertig. – Es ist noch lange nicht fertig. Das Gewicht steigt danach stark.
+  - ✗ Ja, denn 1200 Gramm sind mehr als die Hälfte von 2000. – Das Geburtsgewicht liegt bei 3000 bis 4000 Gramm, nicht bei 2000.
+  - ✗ Nein, denn das Kind wiegt erst nach der Geburt etwas. – Auch im Bauch hat das Kind schon ein Gewicht.
+- Lösung: Nein, mit 1200 Gramm wiegt es noch nicht die Hälfte.
+- Erklärung: Das Kind wiegt in der 28. Woche rund 1200 Gramm, bei der Geburt meist 3000 bis 4000 Gramm.
+- Link: [../?via=tutor#halbes-gewicht](../?via=tutor#halbes-gewicht)
 
 ### Aufgabe versorgung
 

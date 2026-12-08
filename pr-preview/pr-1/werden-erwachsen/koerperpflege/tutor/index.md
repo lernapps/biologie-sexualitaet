@@ -74,7 +74,7 @@ Was dafür gebraucht wird:
 
 **Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst, dort braucht es weder Seife noch Spülung. Bei Jungen wird die Vorhaut vorsichtig zurückgezogen und die Eichel mit Wasser gewaschen.
 
-**Regelblutung:** Einen Tampon wechselt man alle 4 bis 6 Stunden, spätestens nach 8 Stunden. Eine Binde wechselt man, wenn sie voll ist.
+**Regelblutung:** Einen Tampon wechselt man alle 4 bis 6 Stunden und lässt ihn möglichst nicht länger als 8 Stunden drin. Eine Binde wechselt man, wenn sie voll ist.
 
 ### Merke
 
@@ -90,6 +90,8 @@ Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut
 
 - Aufgabe `fall-deo` (unten)
 
+- Aufgabe `pickel-waschen` (unten)
+
 - Aufgabe `fall-scheide` (unten)
 
 - Aufgabe `tampon-wechsel` (unten)
@@ -103,8 +105,8 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Frischer Schweiß riecht kaum. Nach einiger Zeit riecht er aber. Woran liegt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Bakterien auf der Haut zersetzen den Schweiß. – Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
   - ✗ Der Schweiß wird in der Luft schnell sauer. – Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
+  - ✓ Bakterien auf der Haut zersetzen den Schweiß. – Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
   - ✗ Der Körper scheidet dabei Giftstoffe aus. – Schweiß ist kein Gift. Er kühlt den Körper.
   - ✗ Der Schweiß vermischt sich mit Staub und Dreck. – Staub macht keinen Geruch. Es sind die Bakterien.
 - Lösung: Bakterien auf der Haut zersetzen den Schweiß.
@@ -132,13 +134,26 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Tarek duscht jeden Tag und benutzt Deo. Nach dem Sport riecht er nach einigen Stunden trotzdem wieder nach Schweiß. Was kann der Grund sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er hat sein verschwitztes T-Shirt nicht gewechselt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
   - ✗ Er duscht zu selten, einmal am Tag reicht nicht. – Einmal am Tag reicht normalerweise aus. Der Geruch kommt aus der Kleidung.
+  - ✓ Er hat sein verschwitztes T-Shirt nicht gewechselt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
   - ✗ Sein Deo wirkt bei Jungen nicht richtig. – Deo wirkt bei allen. Das Problem liegt an anderer Stelle.
   - ✗ Schweiß riecht nur bei Kranken stark. – Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
 - Lösung: Er hat sein verschwitztes T-Shirt nicht gewechselt.
 - Erklärung: Auch die Kleidung muss gewechselt werden, besonders nach dem Sport.
 - Link: [../?via=tutor#fall-deo](../?via=tutor#fall-deo)
+
+### Aufgabe pickel-waschen
+
+- Aufgabe: Mia hat seit zwei Wochen Pickel am Kinn und wäscht sich fünfmal am Tag mit Seife das Gesicht. Was ist das Problem?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Zu häufiges Waschen reizt die Haut, zweimal reicht. – Richtig. Gesicht morgens und abends sanft reinigen reicht. Bei Akne fragt man die Ärztin.
+  - ✗ Sie wäscht zu selten, deshalb kommen die Pickel immer wieder. – Pickel kommen von der Talgproduktion, nicht von zu wenig Waschen.
+  - ✗ Seife darf man im Gesicht gar nicht benutzen. – Man darf Seife benutzen, aber nicht zu oft und nicht zu fest.
+  - ✗ Pickel gehen nur weg, wenn man sie ausdrückt. – Ausdrücken macht es meist schlimmer und kann Narben geben.
+- Lösung: Zu häufiges Waschen reizt die Haut, zweimal reicht.
+- Erklärung: Sanft reinigen reicht. Zu viel Waschen reizt die Haut.
+- Link: [../?via=tutor#pickel-waschen](../?via=tutor#pickel-waschen)
 
 ### Aufgabe fall-scheide
 
@@ -155,7 +170,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 
 ### Aufgabe tampon-wechsel
 
-- Aufgabe: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon darf höchstens 8 Stunden drin bleiben. Um wie viel Uhr morgens muss er spätestens raus?
+- Aufgabe: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon soll möglichst nicht länger als 8 Stunden drin bleiben. Um wie viel Uhr morgens soll er spätestens raus?
 - Antwortformat: eine Zahl eintippen (Uhr)
 - Lösung: 6 Uhr
 - Erklärung: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen. Besser wechselt man schon früher, zum Beispiel vor dem Schlafen.

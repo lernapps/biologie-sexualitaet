@@ -102,15 +102,15 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 
 ### Aufgabe groesse-sagt-nichts
 
-- Aufgabe: Lena und Karim sind beide 11. Lena ist 1,55 m groß und merkt nichts. Karim ist 1,40 m groß, schwitzt stärker und hat Pickel. Wer ist weiter in der Pubertät?
+- Aufgabe: Lena und Karim sind beide 11. Frau Berg fragt, welche Beobachtung am wenigsten darüber sagt, wie weit jemand in der Pubertät ist. Was antwortest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lena, denn wer größer ist, ist meist weiter in der Pubertät. – Die Größe sagt das nicht. Sie hängt auch von der Familie ab.
-  - ✗ Beide gleich weit, denn sie sind beide genau gleich alt. – Gleich alt heißt nicht gleich weit.
-  - ✓ Karim, denn bei ihm sind Zeichen der Pubertät zu sehen. – Richtig. Schweiß und Pickel sind Zeichen. Die Größe allein sagt wenig.
-  - ✗ Keiner, denn die Pubertät fängt erst mit 12 Jahren an. – Ein festes Alter gibt es nicht.
-- Lösung: Karim, denn bei ihm sind Zeichen der Pubertät zu sehen.
-- Erklärung: Man erkennt es an den Zeichen, nicht an Alter oder Größe.
+  - ✓ Die Körpergröße. – Richtig. Die Größe hängt auch von der Familie ab und verrät wenig.
+  - ✗ Haare unter den Achseln. – Achselhaare sind ein Zeichen der Pubertät und zeigen, dass sie begonnen hat.
+  - ✗ Starkes Schwitzen. – Mehr Schweiß ist ein Zeichen der Pubertät und zeigt, dass sie begonnen hat.
+  - ✗ Der Stimmbruch. – Der Stimmbruch ist ein deutliches Zeichen der Pubertät bei Jungen.
+- Lösung: Die Körpergröße.
+- Erklärung: Wie weit jemand in der Pubertät ist, erkennt man an ihren Zeichen, die Größe sagt wenig darüber.
 - Link: [../?via=tutor#groesse-sagt-nichts](../?via=tutor#groesse-sagt-nichts)
 
 ### Aufgabe jona-berichtigen
@@ -128,10 +128,10 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 
 ### Aufgabe veraenderung-ursache
 
-- Aufgabe: Ordne jede Veränderung dem zu, was dahinter steckt.
+- Aufgabe: Ordne jeder Beobachtung die passende Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Stimmbruch – Der Kehlkopf wächst, die Stimmbänder werden länger.; Mehr Schweiß – Die Schweißdrüsen arbeiten mehr.; Pickel – Die Haut bildet mehr Fett.
-- Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
+- Lösung: Jan wäscht sich dreimal am Tag und hat trotzdem Pickel. – Die Haut bildet mehr Fett, das liegt an den Hormonen.; Bens Stimme quietscht plötzlich beim Sprechen. – Der Kehlkopf wächst, und die Stimme muss sich erst einstellen.; Anna schwitzt viel stärker als früher. – Die Schweißdrüsen arbeiten durch die Hormone mehr.
+- Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch. Die Ursachen liegen im Körper.
 - Link: [../?via=tutor#veraenderung-ursache](../?via=tutor#veraenderung-ursache)
 
 ### Aufgabe jungen-spanne
@@ -147,15 +147,15 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 
 ### Aufgabe fall-frueh
 
-- Aufgabe: Lara aus der 5b ist 10 und hat schon Brüste bekommen. Sie schämt sich und trägt immer ein weites Shirt. Was kann Frau Berg ihr sagen?
+- Aufgabe: Lara und Eva sind beide 12. Lara hat seit einem Jahr Brüste und ihre erste Regelblutung. Bei Eva hat sich noch nichts verändert. Was ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das geht bald wieder weg, dann ist alles wie vorher. – Die Veränderung bleibt, denn sie gehört zum Erwachsenwerden.
-  - ✗ Das kommt vom Essen. Sie sollte ein bisschen weniger essen. – Essen steuert den Beginn der Pubertät nicht. Eine Diät hilft hier nicht.
-  - ✗ Das ist zu früh. Sie sollte sofort zur Ärztin gehen. – Mit 10 ist es nicht ungewöhnlich früh.
-  - ✓ Bei manchen beginnt es früh. Das ist normal, und Reden hilft. – Richtig. Reden kannst du mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
-- Lösung: Bei manchen beginnt es früh. Das ist normal, und Reden hilft.
-- Erklärung: Ein früher Beginn ist normal. Reden hilft.
+  - ✗ Lara ist gesünder, weil sie schon viel weiter ist. – Weiter zu sein heißt nicht gesünder zu sein.
+  - ✗ Eva ist gesünder, weil sie noch ganz ein Kind ist. – Auch Eva ist nicht gesünder. Sie ist nur noch nicht so weit.
+  - ✓ Bei beiden kann alles gut sein, früh und spät sind normal. – Richtig. Reden mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111, hilft bei Sorgen.
+  - ✗ Bei einer von beiden stimmt bestimmt etwas nicht. – Das stimmt nicht. Der Beginn der Pubertät liegt bei vielen Kindern in dieser Zeit.
+- Lösung: Bei beiden kann alles gut sein, früh und spät sind normal.
+- Erklärung: Früh und spät sind beide normal. Wer sich Sorgen macht, kann mit jemandem reden.
 - Link: [../?via=tutor#fall-frueh](../?via=tutor#fall-frueh)
 
 ### Aufgabe fall-stimmung
@@ -164,8 +164,8 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das kommt nur vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist der Grund.
-  - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
   - ✗ Das gibt es nur bei Mädchen, aber nicht bei Jungen. – Auch bei Jungen ändern sich die Gefühle.
+  - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
   - ✗ Das geht von allein weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es nicht.
 - Lösung: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
 - Erklärung: Gefühle ändern sich bei Jungen wie bei Mädchen.

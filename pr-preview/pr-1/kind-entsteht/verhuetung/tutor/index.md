@@ -108,8 +108,8 @@ Damit sind alle Zettel dieses Kapitels beantwortet.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Pille wirkt im Blut, das Kondom bleibt an der Haut. – Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
-  - ✓ Es verhindert den Kontakt mit Körperflüssigkeiten. – Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
   - ✗ Das Kondom tötet alle Krankheitserreger sofort ab. – Es tötet keine Erreger. Es hält sie nur zurück.
+  - ✓ Es verhindert den Kontakt mit Körperflüssigkeiten. – Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
   - ✗ Die Pille ist zu schwach, um Erreger zu stoppen. – Es geht nicht um Stärke. Die Pille wirkt auf den Eisprung, nicht auf Erreger.
 - Lösung: Es verhindert den Kontakt mit Körperflüssigkeiten.
 - Erklärung: Das Kondom verhindert den Kontakt, über den Erreger übertragen werden. Die Pille wirkt nur auf den Eisprung.

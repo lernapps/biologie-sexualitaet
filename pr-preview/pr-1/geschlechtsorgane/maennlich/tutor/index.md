@@ -102,8 +102,8 @@ Auf der nächsten Seite, „Die weiblichen Geschlechtsorgane“, geht es weiter.
 - Aufgabe: Tarek fragt, warum die Hoden bei Jungen außen am Körper hängen und nicht innen im Bauch. Was vermutest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil Spermienzellen es etwas kühler brauchen. – Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
   - ✗ Weil die Hoden im Bauch zu wenig Platz hätten. – Platz im Bauch gäbe es. Der Grund ist die Wärme.
+  - ✓ Weil Spermienzellen es etwas kühler brauchen. – Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
   - ✗ Weil die Hoden dort besser vor Kälte geschützt sind. – Es ist genau umgekehrt. Sie brauchen es etwas kühler.
   - ✗ Weil sie dort mehr Platz zum Wachsen haben. – Das Wachsen hängt nicht vom Platz ab. Entscheidend ist die Temperatur.
 - Lösung: Weil Spermienzellen es etwas kühler brauchen.
@@ -128,26 +128,26 @@ Auf der nächsten Seite, „Die weiblichen Geschlechtsorgane“, geht es weiter.
 
 ### Aufgabe fall-hoden-tiefer
 
-- Aufgabe: Tarek hat bemerkt, dass bei ihm ein Hoden etwas tiefer hängt als der andere. Er macht sich Sorgen. Was stimmt?
+- Aufgabe: Tarek behauptet, sein linker Hoden hänge tiefer, also sei er kleiner und bilde weniger Spermienzellen. Stimmt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das ist bei den meisten Jungen so und ganz normal. – Richtig. Oft hängt ein Hoden tiefer. Wenn Tarek unsicher ist, kann er eine Ärztin oder einen Arzt fragen.
-  - ✗ Das ist ein Zeichen für eine Krankheit. – Das stimmt nicht. Unterschiede in der Höhe sind normal.
-  - ✗ Das gleicht sich in den nächsten Wochen aus. – Das muss sich nicht ausgleichen. Es ist normal, dass es bleibt.
-  - ✗ Dann bildet dieser Hoden keine Spermienzellen. – Auch der tiefer hängende Hoden bildet Spermienzellen.
-- Lösung: Das ist bei den meisten Jungen so und ganz normal.
-- Erklärung: Die Hoden sind selten gleich hoch. Das ist normal.
+  - ✓ Nein, oft hängt ein Hoden tiefer, das ist normal. – Richtig. Wenn Tarek unsicher ist, kann er eine Ärztin oder einen Arzt fragen.
+  - ✗ Ja, ein tiefer hängender Hoden bildet weniger. – Die Höhe sagt nichts über die Bildung der Spermienzellen.
+  - ✗ Ja, aber nur, solange er noch im Wachsen ist. – Auch in der Pubertät bilden beide Hoden Spermienzellen.
+  - ✗ Nein, denn Hoden bilden gar keine Spermienzellen. – Doch, die Hoden sind die Keimdrüsen, in denen Spermienzellen entstehen.
+- Lösung: Nein, oft hängt ein Hoden tiefer, das ist normal.
+- Erklärung: Dass ein Hoden tiefer hängt, ist normal und sagt nichts über die Spermienzellen.
 - Link: [../?via=tutor#fall-hoden-tiefer](../?via=tutor#fall-hoden-tiefer)
 
 ### Aufgabe fall-aufgebraucht
 
-- Aufgabe: Jona sagt, ein Mann habe nur eine bestimmte Zahl Spermienzellen, die irgendwann aufgebraucht ist. Was antwortet Frau Berg?
+- Aufgabe: Ein Mann ist 20 Jahre nach der Pubertät. Was ist mit seinem Vorrat an Spermienzellen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das stimmt, nach vielen Spermienzellen ist der Vorrat leer. – Das ist ein Irrtum. Der Vorrat wird nicht aufgebraucht.
-  - ✓ Nein, die Hoden bilden ab der Pubertät ständig neue. – Richtig. Im Nebenhoden warten sie, und im Hoden entstehen laufend neue.
-  - ✗ Das stimmt nicht, denn die Prostata füllt sie wieder auf. – Die Prostata bildet nur Flüssigkeit. Die Spermienzellen kommen aus den Hoden.
-  - ✗ Das stimmt nur, solange ein Junge noch wächst. – Das hat nichts mit dem Wachsen zu tun.
-- Lösung: Nein, die Hoden bilden ab der Pubertät ständig neue.
+  - ✗ Er ist aufgebraucht, denn jede Zelle wird nur einmal gebildet. – Das ist ein Irrtum. Der Vorrat wird nicht aufgebraucht.
+  - ✗ Er wird von der Prostata aus ihrer Flüssigkeit aufgefüllt. – Die Prostata bildet nur Flüssigkeit, die Spermienzellen kommen aus den Hoden.
+  - ✓ Er wird laufend durch neue Spermienzellen aus den Hoden aufgefüllt. – Richtig. Die Hoden bilden ab der Pubertät ständig neue.
+  - ✗ Er bleibt gleich, denn Spermienzellen leben ewig. – Spermienzellen leben nur begrenzt lange und werden durch neue ersetzt.
+- Lösung: Er wird laufend durch neue Spermienzellen aus den Hoden aufgefüllt.
 - Erklärung: Spermienzellen werden ab der Pubertät laufend neu gebildet.
 - Link: [../?via=tutor#fall-aufgebraucht](../?via=tutor#fall-aufgebraucht)
