@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: plan
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -128,9 +128,10 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter so. 1) Zyklus 'meist etwa 4 Wochen, oft 25 bis 35 Tage; in der Pubertät oft unregelmäßig, das ist normal'; Pubertät nur als Spanne. 2) Verhütung ohne Pearl-Index, nur 'sehr sicher/weniger sicher', nur Kondom schützt auch vor Infektionen; keine Rezept-/Altersregeln, nur Beratung mit Schweigepflicht; kein Sexting. 3) Nur belegte Größenvergleiche, Erdbeere fällt weg. 4) Vielfalt selbstverständlich in Figuren und Sprache, keine eigene Seite. a) Mikrofotos von Zellen erlaubt; Seeigel mit Bildtext 'Seeigel, bei Menschen läuft es ähnlich ab'. b) Kein Ultraschall, keine Fötusfotos, nur Zeichnungen. c) 'Hormone' einmal als 'Botenstoffe im Blut', keine Kurven. Zeichnungen im Stil des Körperumrisses (neutral, ohne Gesichter/Kleidung); Hygiene-Gegenstände, Kondom, Spirale als Zeichnung (Fable); kein Körpergewicht, BMI, Diät, keine Aussagen über normale Körper. Wikimedia mit eigenem User-Agent, eine Anfrage nach der anderen, Special:FilePath?width=1200; Klexikon prüfen (Pubertät, Menstruation, Schwangerschaft). Ungeprüftes prüft der Fachprüfer vor Veröffentlichen; Hilfenummern und Zeiten direkt vor dem PR beim Anbieter prüfen. Schutzbotschaft mit Fachstelle belegen (BIÖG, pro familia, Nummer gegen Kummer).
 
 ### Answers
 
@@ -158,15 +159,15 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
@@ -175,8 +176,53 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
+<!-- Der Inhalt unten wird in Code zum Inhaltsführer `.agents/skills/app-content/SKILL.md`. -->
+
+**Geschichte und Figuren.** Klasse 6b hat eine **Fragenbox**. Frau Berg (Biologielehrerin) zieht pro Stunde eine Frage; jede Seite beantwortet eine Frage und endet mit der nächsten („Ausblick“). Figuren, einmal festgelegt und auf jeder Seite gleich: **Jona** (12, kurze dunkle Haare), **Selin** (11, lange Haare mit Haarband), **Mia** (12, Zöpfe), **Tarek** (11, Brille), **Frau Berg** (Lehrerin, graue Haare). Unterschiedliche Herkunft ist im Namen und in den Hauttönen sichtbar, nie Thema. Zeichenstil nach `story-characters.svg`, neutral, ohne Kleidung, die Körper zeigt. Keine Foto-Menschen. Eine Szene je Seite; Pubertät und Organe zeigen eigene Schema-Bilder (nicht die Figuren nackt, nicht den gemeinsamen Umriss). Jede Übung nennt die Figuren, nie „du“ mit eigenem Körper: Fragen wie „Was kann Selin tun?“ statt „Was machst du?“. Vielfalt ist selbstverständlich in Figuren und Sprache (Familien, Formen und Zeitpunkte der Pubertät, inter*/trans* nur nebenbei, ohne Wertung).
+
+**Seiten (10).** Aufbau jeder Seite nach der Musterseite von #410: Ziel mit einer Frage (aus der Fragenbox), Einstieg zum Beobachten, Erklärung mit Bild, Legende, Definition, Tabelle; **Merke** (Fehlvorstellung benennen); 4 bis 6 Übungen mit einem Fall als letzter Anwendung; Ausblick als Brücke. Höchstens 350 Wörter Lesetext. Hohe Bilder höchstens 70vh. Abschnitts-ids überall gleich: `ziel`, `einstieg`, `erklaerung`, `merke`, `uebung`, `ausblick`.
+
+| Kap. | Seite (Datei) | Baustein | Frage der Box · Einstieg | Übungen (Muster) |
+|---|---|---|---|---|
+| 1 | `werden-erwachsen/veraenderungen` | pubertaet | „Warum bin ich plötzlich so müde und gereizt?“ · Gruppenbild: wer ist wie weit? | `matching` Veränderung ↔ Mädchen/Jungen/beide; `true-false` „13 ist normal“-Fehlvorstellung (Spanne); `single-choice` seelische Veränderung; `multiple-choice` Fall Tarek wächst später; `ordering` nein (Reihenfolge ist individuell) |
+| 1 | `werden-erwachsen/koerperpflege` | hygiene | „Muss ich jetzt jeden Tag duschen?“ · Gegenstände-Tafel | `matching` Gegenstand ↔ Zweck; `single-choice` Händewaschen (20 s, Seife); `true-false` „in die Scheide gehört Seife“ (Falschvorstellung); `ordering` Händewaschen in 4 Schritten (ordering+); Fall Selin: Tampon-Wechsel nach 4-6 h |
+| 1 | `werden-erwachsen/nein-sagen` | sexuelle-selbstbestimmung | „Darf ich Nein sagen, auch zu Verwandten?“ · Szene: Mia mag eine Umarmung nicht | `single-choice` Situationen (erwünscht/Übergriff); `true-false` „gute/schlechte Geheimnisse“; `multiple-choice` „Was kann Tarek tun?“ (Nein sagen, weggehen, erzählen, Hilfe 116 111); Fall; kein Aufsatz, keine Frage zu eigenen Erlebnissen |
+| 2 | `geschlechtsorgane/weiblich` | geschlechtsorgane | „Wie sieht es in mir drinnen aus?“ (Frau Berg zeigt das Schema) | `matching` pairsFrom material (Marker ↔ Name, `legend: false`); Organ ↔ Aufgabe; `single-choice` Vulva/Scheide; `true-false` Eizellen entstehen nicht jeden Monat neu; Fall |
+| 2 | `geschlechtsorgane/maennlich` | geschlechtsorgane | „Warum hängen die Hoden außen?“ | `matching` pairsFrom material; `ordering` Weg der Spermien (Hoden, Nebenhoden, Samenleiter, Harn-Samen-Röhre; ordering+); `single-choice` Hoden kühl (Temperatur); `true-false` „Penisgröße“ nur als „es gibt keine Norm“ |
+| 2 | `geschlechtsorgane/zyklus` | menstruationszyklus | „Was ist die Periode, und ist Bluten schlimm?“ · Zykluskalender (Komponente, Tagesregler) | `ordering` vier Phasen (ordering+, Kreislauf); `number` Tage bis zum Eisprung (Toleranz); `true-false` „alle gleichzeitig“, „Zyklus Tag 14“; `single-choice` ablesen am Kalender (Schleimhaut dick/dünn); Fall Mia: unregelmäßig (normal, ärztlicher Rat wann) |
+| 3 | `kind-entsteht/befruchtung` | befruchtung | „Wie kommt das Baby in den Bauch?“ · Mikrofotos Spermien und Seeigel-Eizelle | `matching` Eizelle ↔ Spermium (Größe, Zahl, Beweglichkeit); `ordering` Weg: Eisprung, Eileiter, Befruchtung, Einnistung (ordering+); `true-false` „Küssen macht schwanger“; `single-choice` wo geschieht es (Eileiter); Zwillinge |
+| 3 | `kind-entsteht/schwangerschaft` | schwangerschaft-und-geburt | „Wie groß ist das Baby nach 3 Monaten?“ · Zeitleiste (Komponente, Monatsregler; Mohnsamen, Weintraube, Aprikose, Melone, Blumenkohl) | `number` Größenvergleich/Monate; `matching` Monat ↔ Vergleich; `single-choice` Versorgung (Plazenta, Nabelschnur); `true-false` „das Kind isst mit dem Mund“ |
+| 3 | `kind-entsteht/geburt-schutz` | schwangerschaft-und-geburt | „Warum darf Selins Tante keinen Alkohol trinken?“ | `ordering` Geburt: Wehen, Eröffnung, Austreibung, Nachgeburt (ordering+); `multiple-choice` Schutz (kein Alkohol, kein Rauch, Vorsorge, Medikamente nur nach Rücksprache); Fall begründen: Fakt oder Wertung; kein Fötus-Foto |
+| 3 | `kind-entsteht/verhuetung` | verhuetung | „Wie verhindert man, dass ein Kind entsteht?“ · Zykluskalender und Zeitleiste | `matching` Methode ↔ Wirkort (Eisprung, Treffen, Einnistung); `single-choice` „nur das Kondom schützt auch vor Infektionen“ (begründet am Weg der Keime); `true-false` „beim ersten Mal nicht“, „Pille schützt vor Infektionen“; Fall; Hinweis Beratung (pro familia, Schweigepflicht); keine Pearl-Zahlen |
+
+Zwei kleine Brückenfragen im `ausblick` (nicht in den Karten): Seite 1 → 2 → … in der Reihenfolge der Tabelle. Chapter 1 endet mit einem Rückblick (`summary`).
+
+**Engagement je Seite (Öffnung · Wechsel · Belohnung · Geschichte).**
+- `veraenderungen`: Öffnung: Gruppenbild, Lernende sortieren drei Veränderungen („wer ist schon wie weit?“) mit Begründung · Wechsel: schauen, sortieren, lesen, Fall · Belohnung: „Ich kann erklären, warum alle in einer Klasse verschieden weit sind“ · Geschichte: Jona zieht die erste Frage aus der Fragenbox.
+- `koerperpflege`: Öffnung: Tafel mit Gegenständen, was gehört zu welcher Stelle? · Wechsel: zuordnen, Reihenfolge, Fall · Belohnung: eigene Pflege-Liste für Selin (Figur) · Geschichte: Tarek fragt nach dem Duschen, Frau Berg zeigt Händewaschen.
+- `nein-sagen`: Öffnung: Szene Mia, drei Reaktionen zur Wahl · Wechsel: lesen, urteilen, Fall · Belohnung: Satzbausteine „Nein“, „Stopp“, „Ich hole Hilfe“ · Geschichte: Mia hat die Frage gestellt, die sich niemand traut.
+- `weiblich`: Öffnung: Schema mit Markern, rate welcher Marker ein Organ ist (nur zum Hinschauen, nicht bewertet) · Wechsel: Legende, Tabelle, beschriften · Belohnung: alle Marker richtig benannt · Geschichte: Frau Berg hängt das Schema an die Tafel.
+- `maennlich`: Öffnung: Schema, Weg der Spermien als Pfeile · Wechsel: Pfeile folgen, ordnen, Fall · Belohnung: Weg beschreibbar · Geschichte: Tareks Frage zu den Hoden.
+- `zyklus`: Öffnung: Zykluskalender, Regler ziehen und beobachten · Wechsel: Regler, Phasen, ordnen, ablesen · Belohnung: Kalender eines Monats lesen · Geschichte: Mias Frage zur Periode, Selin trägt einen Monat ein.
+- `befruchtung`: Öffnung: Mikrofoto, was ist größer? · Wechsel: schauen, vergleichen, ordnen · Belohnung: Weg vom Eisprung bis zur Einnistung · Geschichte: die Frage „Wie kommt das Baby in den Bauch?“.
+- `schwangerschaft`: Öffnung: Größenvergleich schätzen (Mohnsamen oder Melone?) · Wechsel: Regler, Tabelle, zuordnen · Belohnung: Zeitleiste ausgefüllt · Geschichte: Selins Tante ist schwanger.
+- `geburt-schutz`: Öffnung: Fall Selins Tante: Was darf sie nicht? · Wechsel: lesen, urteilen, ordnen · Belohnung: begründetes Urteil (Fakt oder Wertung) · Geschichte: Selin erzählt, wie sie sich schützt.
+- `verhuetung`: Öffnung: Zeitleiste und Kalender: Wo greift was ein? · Wechsel: zuordnen, urteilen, Fall · Belohnung: Kapitelrückblick, Ausblick auf Welle 2 · Geschichte: letzte Frage der Box, Beratung als Hilfe.
+
+**Muster (Typen) und Rückmeldung.** Jede falsche Option hat ein eigenes `info`, jede Frage `explanation` (Gründe, nicht „Falsch“). Typische Fehlvorstellungen siehe Notes. `ordering+`: auf allen Seiten mit `ordering` markiert (Zyklus, Spermienweg, Befruchtungsweg, Händewaschen, Geburt); bis zur Version nutzen wir das heutige `ordering`. Prüfen über Eigenschaften: ein Skript probiert pro Übung alle Antworten, jede aus der richtigen abgeleitete falsche muss scheitern; Beispiele `accepted`/`rejected`.
+
+**Daten.** `src/data/organe.yaml` (Organ, Aufgabe, Lage; je Geschlechtsorgan einmal), `src/data/verhuetung.yaml` (Methode, Wirkort, Schutz vor Infektionen ja/nein, Anwendung), `src/data/schwangerschaft.yaml` (Monat/Woche, Größenvergleich, Länge, Gewicht, mit Quelle).
+
+**Komponenten (nur wo kein Block passt; `prefer-built-in-block`):**
+1. `Zykluskalender` (Seite Zyklus, wiederverwendet bei Verhütung): Regler 1-28; zeigt Eizelle im Eierstock und Dicke der Gebärmutterschleimhaut (Schema, Text als Props); Tage mit Blutung und Eisprung markiert nicht nur durch Farbe. Zeigt, was `labelled-figure` (statisch) nicht zeigt: den Verlauf. Nojs: Tabelle der vier Phasen. Kann nicht: Hormone, Prognosen für eigene Zyklen.
+2. `Zeitleiste` für Schwangerschaft (Monatsregler 1-9, Größenvergleich als Zeichnung, `timeline` kennt nur Jahreszahlen). Nojs: Tabelle. Kann nicht: Fötus als Foto, 3D (nicht nötig, siehe unten).
+Beide ≤ 20 kB gzip, nur `vue` und Runtime, Test je Komponente, Dark Mode, 360 px.
+
+**Bilder.** Selbst gezeichnet (Fable-Agent, CC BY-SA 4.0, Oliver Jägle, kein Text im SVG, 35 Einheiten frei unten rechts): Szenen mit den Figuren (je Seite), Schema Pubertät (zwei neutrale Figuren, Markierungen), Gegenstände Hygiene, Organe weiblich/männlich (Seitenschnitt, Marker), Phasen des Zyklus, Embryo/Fötus (Zeichnung, 6 Stufen), Befruchtungsweg, Kondom, Pille, Spirale (Gegenstand). Gemeinsamer Körperumriss (#410) bleibt neutral und wird nur als Bezug gebraucht. Fremde Bilder (Commons, Klexikon) nach Recherche, Nachweis in `src/images/` und `medien/`. Seeigel-Bilder im Bildtext: „Seeigel, bei Menschen läuft es ähnlich ab“. Kein Ultraschall, kein Fötusfoto, kein Foto eines Menschen. 3D: nicht nötig (keine Seite braucht echten Raum); keine Meldung an den Orchestrator.
+
+**Zahlen und Sprache.** Zyklus „meist etwa 4 Wochen, oft 25 bis 35 Tage; in der Pubertät oft unregelmäßig, das ist normal“; Pubertät nur als Spanne; Einheiten mit Leerzeichen (0,1 mm), Dezimalkomma; „Hormone“ einmal als „Botenstoffe im Blut“; kein Gewicht, BMI, keine Diät, keine Aussagen über „normale“ Körper. Hilfe: Nummer gegen Kummer 116 111 (Zeiten vor PR beim Anbieter prüfen), Hilfe-Telefon Sexueller Missbrauch 0800 22 55 530. Schutzbotschaft („Mein Körper gehört mir“, Nein sagen, Hilfe holen, Geheimnisse, die schlecht fühlen, darf man erzählen) mit Fachstelle belegen (BIÖG, pro familia, Nummer gegen Kummer).
+
+**Später (Welle 2):** Kapitel 4 und 5 (Hormonkurven im Zykluskalender, Vergleichstabelle, Infektionen, Vielfalt, Schwangerschaftsabbruch) als `increment/7-8`; der Inhaltsführer sagt, wo Zykluskalender und Daten liegen.
 <!-- An explainer: per figure, model and component its learning action in two to four sentences
 (`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
 page, which a link. -->
@@ -204,11 +250,19 @@ page, which a link. -->
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Zeichnungen Satz 1 durch einen Fable-Agenten (Auftrag mit Zweck, Alter, viewBox, Farben, Legende, kein Text im SVG, Lizenz): Figuren Jona, Selin, Mia, Tarek, Frau Berg (Szene für Seite 1), Schema Pubertät. Ergebnis bei 360 und 1280 px prüfen, nachbessern lassen. Dann die Musterseite werden-erwachsen/veraenderungen mit Ziel, Einstieg, Erklärung, Merke, 5 Übungen mit Fall, Ausblick bauen; Nachweis in src/images/, Glossar, Quellen, LICENSE und LICENSE-CONTENT.md, README. Dann npx vp build.
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Kapitel 1 fertig: Seiten koerperpflege und nein-sagen (Zeichnungen Hygiene-Gegenstände und Szenen durch Fable-Agent); Schutzbotschaft mit Fachstelle belegen; Kapitelrückblick.
+- [ ] Kapitel 2: Daten organe.yaml; Zeichnungen Organe weiblich und männlich (Fable, Seitenschnitt, Marker); Seiten weiblich und maennlich mit labelled-figure (legend false in Übungen), ordering Weg der Spermien (ordering+).
+- [ ] Komponente Zykluskalender (Test, nojs, Zeichnung im Komponente-Code, 20 kB) und Seite zyklus mit ordering der Phasen (ordering+); Prüfskript aller Antworten.
+- [ ] Kapitel 3: Daten schwangerschaft.yaml und verhuetung.yaml; Bilder Befruchtung (Mikrofotos Commons mit Nachweis, Seeigel-Bildtext), Seite befruchtung (ordering+); Embryo-Zeichnungen (Fable).
+- [ ] Komponente Schwangerschafts-Zeitleiste (Monatsregler, Test, nojs) und Seiten schwangerschaft und geburt-schutz (ordering+ bei Geburt); Kondom, Pille, Spirale als Zeichnung (Fable) und Seite verhuetung.
+- [ ] Medienübersicht, Glossar, Quellenliste in app.yaml, Hilfenummern bei Nummer gegen Kummer und Hilfe-Telefon auf den Seiten der Anbieter prüfen, Klexikon (Pubertät, Menstruation, Schwangerschaft) gegenlesen; Prüfen über Eigenschaften per Skript für alle Übungen.
+- [ ] Zwei Prüfer starten (Lernende 11 Jahre; Fachprüfer Biologie), beide über die Musterseite und die ganze App; Funde und Änderungen im PR; ungeprüfte Fakten mit Quelle klären.
+<!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
