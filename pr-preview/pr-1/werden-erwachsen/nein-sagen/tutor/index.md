@@ -166,7 +166,7 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Aufgabe: Ordne jeder Situation die passende Reaktion zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Freund sagt beim Kitzeln Stopp. – Sofort aufhören.; Jemand übergeht dein Nein. – Weggehen und es einer Vertrauensperson erzählen.; Ein Geheimnis macht dir Angst. – Es trotz des Versprechens erzählen.
-- Erklärung: Bei Stopp hört man auf. Bei Übergriffen und Geheimnissen, die Angst machen, holt man Hilfe.
+- Erklärung: Bei Stopp hört man auf, sonst holt man Hilfe.
 - Link: [../?via=tutor#situation-reaktion](../?via=tutor#situation-reaktion)
 
 ### Aufgabe hilfe-wofuer
