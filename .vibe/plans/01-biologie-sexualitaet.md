@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: plan
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -32,6 +32,8 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 - Archetyp `explainer`: Der Auftrag verlangt einen Explainer im Format 2 (`strand: biologie/mensch`). Lernende lesen Seiten mit Abbildungen und üben dazwischen. `quiz` und `interactive` passen nicht (Erklären vor Üben, kein Spiel). Der Explainer kann Text, Abbildungen, Tabellen, Zeitleiste, Übungen mit Rückmeldung und eigene Vue-Komponenten; er kann kein Spiel, keinen Zeitmesser, keine eigenen Farben und keine Sprachausgabe (hier nicht gewünscht).
 - Nur Deutsch, ein Seitenbaum (Regeln 2).
 - Keine Fotos von Menschen; wiederkehrende Figuren statt der Lernenden (Regeln 3, 5).
+- Bilder (Nachtrag 3, Orchestrator): erst Vorlage suchen (Klexikon, Commons/LadyofHats, Servier, NIH BioArt), Beschriftung deutsch über `labelled-figure`; Fable zeichnet nur Figuren der 6b, Fragenbox, Zykluskalender, Zeitleiste, Hygiene-Szenen ohne gute Vorlage. Die Code-Aufgaben unten, die „Fable“ für Organe, Embryo, Kondom, Pille, Spirale nennen, gelten nur, wenn keine Vorlage passt. Je Bild steht hier unten die Vorlage oder der Grund (Liste folgt nach der Vorlagen-Recherche).
+- Seiten weiblich/maennlich: gleiche Bildart, gleiche Legendenkategorien (Keimdrüsen, Wege, äußere Organe); zweite Seite endet mit Vergleichstabelle (`table`, `rowHeaders`, Zeilen = Merkmale, höchstens 3 Spalten), neutrale Reihenfolge.
 
 ## Notes
 
@@ -171,8 +173,9 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
       learners see after each. Keep the files in `.vibe/sketches/`.
 - [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Orchestrator: Ja, mit einer Änderung bei den Bildern (Nachtrag 3): Für Geschlechtsorgane, Befruchtung, Embryo-Stufen, Kondom, Pille und Spirale zuerst fertige, sachliche, frei lizenzierte Schemata suchen (Klexikon, Commons/LadyofHats, Servier); deutsche Beschriftung über labelled-figure. Fable zeichnet nur, was es nicht gibt: Figuren der 6b, Fragenbox, Zykluskalender, Zeitleiste, Hygiene-Szenen ohne gute Vorlage. Bild-Aufgaben im Plan mit plan add nachtragen; unter Key decisions je Bild Vorlage oder Grund für die Zeichnung. 1) Musterseite ist veraenderungen, danach der Zykluskalender als erste Komponente. 2) Zwei Seiten weiblich und maennlich mit gleichem Aufbau, gleicher Bildart und gleichen Legendenkategorien (Keimdrüsen, Wege, äußere Organe); zweite Seite endet mit kurzer Vergleichstabelle (table, rowHeaders, Zeilen = Merkmale, höchstens 3 Spalten), neutrale Reihenfolge. Sonst wie geplant.
 
 ### Content method
 
@@ -251,7 +254,8 @@ page, which a link. -->
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [ ] Zeichnungen Satz 1 durch einen Fable-Agenten (Auftrag mit Zweck, Alter, viewBox, Farben, Legende, kein Text im SVG, Lizenz): Figuren Jona, Selin, Mia, Tarek, Frau Berg (Szene für Seite 1), Schema Pubertät. Ergebnis bei 360 und 1280 px prüfen, nachbessern lassen. Dann die Musterseite werden-erwachsen/veraenderungen mit Ziel, Einstieg, Erklärung, Merke, 5 Übungen mit Fall, Ausblick bauen; Nachweis in src/images/, Glossar, Quellen, LICENSE und LICENSE-CONTENT.md, README. Dann npx vp build.
-<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
+- [ ] Vorlagen für Schemata prüfen (Ergebnis des Vorlagen-Agenten; Klexikon, LadyofHats, Servier, NIH BioArt) und je Bild unter Key decisions notieren: genommene Vorlage (Urheber, Lizenz, Bearbeitung) oder Grund für eine Zeichnung durch Fable; deutsche Beschriftung über Marker und Legende; Bearbeitung nachweisen.
+<!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
