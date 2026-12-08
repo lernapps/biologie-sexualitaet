@@ -72,7 +72,7 @@ blocks:
           - { marker: "3", x: 14.8, y: 14.6, text: Zwei Zellen }
           - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
           - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
-          - { marker: "6", x: 73.9, y: 77.2, text: Einnistung in der Gebärmutter }
+          - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
       - type: text
         text: |
           Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. Etwa eine Woche nach der Befruchtung nistet sie sich in der dicken Schleimhaut der Gebärmutter ein. Dort wächst sie weiter, und die Frau ist schwanger.
@@ -116,7 +116,7 @@ blocks:
               - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
               - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
               - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
-              - { marker: "6", x: 73.9, y: 77.2, text: Einnistung in der Gebärmutter }
+              - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
         explanation: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
       - type: number
         id: spermien-tage
