@@ -154,17 +154,17 @@ blocks:
         options:
           - text: Das kommt nur vom vielen Handy, nicht von der Pubertät.
             correct: false
-            info: Die Pubertät ist ein eigener Grund.
+            info: Die Pubertät ist der Grund.
           - text: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
             correct: true
             info: Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
           - text: Das gibt es nur bei Mädchen, aber nicht bei Jungen.
             correct: false
-            info: Auch bei Jungen ändern sich Hormone und Gefühle.
+            info: Auch bei Jungen ändern sich die Gefühle.
           - text: Das geht von allein weg, wenn er sich einfach zusammenreißt.
             correct: false
-            info: Zusammenreißen löst es meist nicht. Reden hilft mehr.
-        explanation: Die Pubertät verändert die Gefühle bei Jungen wie bei Mädchen.
+            info: Zusammenreißen löst es nicht.
+        explanation: Gefühle ändern sich bei Jungen wie bei Mädchen.
   - type: section
     id: ausblick
     title: Und jetzt?

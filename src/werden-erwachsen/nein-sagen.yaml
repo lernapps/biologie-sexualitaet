@@ -95,7 +95,7 @@ blocks:
           - text: Ein älterer Junge hält Selin fest, obwohl sie wegwill.
             correct: true
             info: Richtig. Er übergeht Tareks Willen.
-        explanation: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
+        explanation: Entscheidend ist, ob alle es wollen.
       - type: multiple-choice
         id: geheimnisse
         text: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
@@ -173,7 +173,7 @@ blocks:
             right: Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
         distractors:
           - Nur für Erwachsene mit einem Anliegen.
-        explanation: Es gibt Hilfe in der Nähe und anonym am Telefon.
+        explanation: Es gibt Hilfe in der Nähe und am Telefon.
   - type: section
     id: ausblick
     title: Und jetzt?
