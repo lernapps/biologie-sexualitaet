@@ -118,16 +118,23 @@ blocks:
               - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
               - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
         explanation: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
-      - type: number
+      - type: single-choice
         id: spermien-tage
-        text: Sex war am Montag, der Eisprung ist am Samstag. Wie viele Tage liegen dazwischen?
-        answer: 5
-        tolerance: 0
-        unit: Tage
-        mistakes:
-          - answer: 4
-            message: Zähle von Montag bis Samstag Tag für Tag weiter, der Samstag zählt mit als der fünfte Tag nach dem Montag.
-        explanation: Montag bis Samstag sind 5 Tage. So lange können Spermienzellen im Körper einer Frau höchstens leben, im Durchschnitt eher 2 bis 3 Tage. Eine Befruchtung ist also noch möglich, wenn die Eizelle am Samstag springt.
+        text: Selin fragt, ob eine Befruchtung klappen kann, wenn zwei Erwachsene am Montag Sex haben und der Eisprung erst am Donnerstag ist. Was antwortet Frau Berg?
+        options:
+          - text: Nein, die Spermienzellen sterben schon nach einem Tag.
+            correct: false
+            info: Spermienzellen leben im Körper einer Frau bis zu 5 Tage.
+          - text: Nein, die Eizelle ist dann noch nicht da, also treffen sie sich nie.
+            correct: false
+            info: Die Spermienzellen können warten, bis die Eizelle kommt.
+          - text: Ja, die Spermienzellen können bis zu 5 Tage auf die Eizelle warten.
+            correct: true
+            info: Richtig. Von Montag bis Donnerstag sind es 3 Tage, das reicht.
+          - text: Ja, aber nur, wenn die Eizelle den Spermienzellen entgegenschwimmt.
+            correct: false
+            info: Die Eizelle schwimmt nicht, die Spermienzellen schwimmen zu ihr.
+        explanation: Spermienzellen leben bis zu 5 Tage, die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
       - type: single-choice
         id: kuessen
         text: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?

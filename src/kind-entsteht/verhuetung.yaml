@@ -116,38 +116,38 @@ blocks:
         explanation: Das Kondom verhindert den Kontakt, über den Erreger übertragen werden. Die Pille wirkt nur auf den Eisprung.
       - type: single-choice
         id: fall-erstes-mal
-        text: Mia hört von einer Freundin, beim ersten Mal könne man nicht schwanger werden. Was stimmt?
+        text: Mia hört von einer Freundin etwas über das erste Mal. Welche Aussage stimmt?
         options:
-          - text: Das stimmt, denn der Körper ist noch nicht so weit.
+          - text: Beim ersten Mal ist der Körper noch geschützt.
             correct: false
-            info: Man weiß nicht, wann der erste Eisprung kommt. Er kann schon da sein.
-          - text: Das stimmt nur, wenn es vor der ersten Regelblutung ist.
+            info: Einen solchen Schutz gibt es nicht.
+          - text: Schwanger werden geht erst nach der ersten Regelblutung.
             correct: false
-            info: Der erste Eisprung kommt oft vor der ersten Regelblutung. Dann ist man schon fruchtbar.
-          - text: Nein, auch beim ersten Mal kann man schwanger werden.
+            info: Der erste Eisprung kommt oft vor der ersten Regelblutung.
+          - text: Schwanger werden geht nur in den Tagen mit Blutung.
+            correct: false
+            info: In den Tagen mit Blutung ist es unwahrscheinlicher, aber Spermienzellen leben bis zu 5 Tage.
+          - text: Auch beim ersten Mal kann eine Eizelle befruchtet werden.
             correct: true
-            info: Richtig. Sobald der erste Eisprung da war, kann eine Eizelle befruchtet werden.
-          - text: Das stimmt nur an den Tagen mit Regelblutung.
-            correct: false
-            info: Spermienzellen leben bis zu 5 Tage. Auch dann kann eine Schwangerschaft entstehen.
+            info: Richtig. Niemand weiß, wann der erste Eisprung kommt.
         explanation: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
-      - type: multiple-choice
+      - type: single-choice
         id: beratung
-        text: Wohin kann sich eine Jugendliche wenden, wenn sie Fragen zu Verhütung hat?
+        text: Selin ist 13 und will bei pro familia Fragen zu Verhütung stellen. Sie fürchtet, ihre Eltern erfahren davon. Was gilt?
         options:
-          - text: Zu einer Frauenärztin oder einem Frauenarzt.
-            correct: true
-            info: Richtig. Die Beratung ist vertraulich.
-          - text: Zu pro familia, einer Beratungsstelle.
-            correct: true
-            info: Richtig. Dort wird kostenlos beraten, und alles bleibt vertraulich.
-          - text: Zu einer Freundin, die schon Erfahrung damit hat.
+          - text: Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten.
             correct: false
-            info: Eine Freundin kann zuhören, hat aber kein Fachwissen und weiß nicht alles.
-          - text: Nur zu den Eltern, sonst darf niemand beraten.
+            info: Beratung ohne Anruf bei den Eltern ist möglich.
+          - text: Die Beraterin darf nichts weitererzählen, das ist die Schweigepflicht.
+            correct: true
+            info: Richtig. Auch wenn Selin noch jung ist, bleibt das Gespräch vertraulich.
+          - text: Die Beraterin erzählt es der Schule, damit alle Bescheid wissen.
             correct: false
-            info: Beratungsstellen dürfen beraten und müssen schweigen. Die Eltern sind eine Möglichkeit, aber nicht die einzige.
-        explanation: Fachleute beraten vertraulich. Eltern sind eine gute Wahl, aber nicht die einzige.
+            info: Die Schule erfährt nichts von dem Gespräch.
+          - text: Die Beraterin darf es nur der Ärztin sagen, aber nicht den Eltern.
+            correct: false
+            info: Auch der Ärztin erzählt sie nichts ohne Erlaubnis.
+        explanation: Beratung ist vertraulich. Die Beraterin darf nichts weitererzählen.
   - type: section
     id: ausblick
     title: Und jetzt?

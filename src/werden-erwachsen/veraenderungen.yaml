@@ -24,21 +24,21 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: single-choice
         id: groesse-sagt-nichts
-        text: Lena und Karim sind beide 11. Frau Berg fragt, welche Beobachtung am wenigsten darüber sagt, wie weit jemand in der Pubertät ist. Was antwortest du?
+        text: In der 5b sind Lena (11, 1,55 m, merkt noch nichts), Karim (11, 1,40 m, Pickel und stärkeres Schwitzen) und Anna (10, 1,30 m, Schweiß, Achselhaare und die erste Regelblutung). Wer ist in der Pubertät am weitesten?
         options:
-          - text: Die Körpergröße.
+          - text: Lena, denn sie ist von den dreien die größte.
+            correct: false
+            info: Die Größe verrät das nicht, sie hängt auch von der Familie ab.
+          - text: Karim, denn Pickel sind das deutlichste Zeichen.
+            correct: false
+            info: Pickel sind ein Zeichen, aber Anna hat mehr Zeichen als Karim.
+          - text: Anna, denn bei ihr zeigen sich die meisten Zeichen.
             correct: true
-            info: Richtig. Die Größe hängt auch von der Familie ab und verrät wenig.
-          - text: Haare unter den Achseln.
+            info: Richtig. Alter und Größe sagen wenig, die Zeichen zeigen den Stand.
+          - text: Alle drei gleich, denn sie sind fast gleich alt.
             correct: false
-            info: Achselhaare sind ein Zeichen der Pubertät und zeigen, dass sie begonnen hat.
-          - text: Starkes Schwitzen.
-            correct: false
-            info: Mehr Schweiß ist ein Zeichen der Pubertät und zeigt, dass sie begonnen hat.
-          - text: Der Stimmbruch.
-            correct: false
-            info: Der Stimmbruch ist ein deutliches Zeichen der Pubertät bei Jungen.
-        explanation: Wie weit jemand in der Pubertät ist, erkennt man an ihren Zeichen, die Größe sagt wenig darüber.
+            info: Gleich alt heißt nicht gleich weit.
+        explanation: Man erkennt den Stand an den Zeichen, nicht an Alter oder Größe.
   - type: section
     id: erklaerung
     title: Was in der Pubertät passiert
@@ -118,52 +118,36 @@ blocks:
           - Jan hat sich zu wenig gewaschen.
           - Ben hat zu viel geschrien.
         explanation: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
-      - type: number
-        id: jungen-spanne
-        text: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre umfasst die Spanne, in der die Pubertät bei den meisten Jungen beginnt?
-        answer: 4
-        tolerance: 0
-        unit: Jahre
-        mistakes:
-          - answer: 14
-            message: 14 ist das obere Ende der Spanne. Gefragt ist ihre Länge, also der Abstand zwischen 10 und 14.
-          - answer: 24
-            message: Du hast die beiden Zahlen addiert. Gefragt ist der Abstand, also eine Differenz.
-        explanation: 14 minus 10 sind 4 Jahre.
-      - type: single-choice
-        id: fall-frueh
-        text: Lara und Eva sind beide 12. Lara hat seit einem Jahr Brüste und ihre erste Regelblutung. Bei Eva hat sich noch nichts verändert. Was ist richtig?
-        options:
-          - text: Lara ist gesünder, weil sie schon viel weiter ist.
-            correct: false
-            info: Weiter zu sein heißt nicht gesünder zu sein.
-          - text: Eva ist gesünder, weil sie noch ganz ein Kind ist.
-            correct: false
-            info: Auch Eva ist nicht gesünder.
-          - text: Bei beiden kann alles gut sein, früh und spät sind normal.
-            correct: true
-            info: Richtig. Reden mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111, hilft bei Sorgen.
-          - text: Bei einer von beiden stimmt bestimmt etwas nicht.
-            correct: false
-            info: Das stimmt nicht.
-        explanation: Früh und spät sind beide normal.
+      - type: matching
+        id: zeichen-wer
+        text: Ordne jedem Zeichen zu, bei wem es vorkommt.
+        pairs:
+          - left: Erste Regelblutung
+            right: Nur bei Mädchen.
+          - left: Deutlicher Stimmbruch
+            right: Vor allem bei Jungen.
+          - left: Schweiß und Pickel
+            right: Bei Mädchen und Jungen.
+        distractors:
+          - Nur bei Jungen, nie bei Mädchen.
+        explanation: Manche Zeichen gibt es bei beiden, manche eher bei einem Geschlecht.
       - type: single-choice
         id: fall-stimmung
-        text: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
+        text: Tarek ist seit Wochen oft traurig, isst kaum noch und will nicht mehr mit Freunden spielen. Jona sagt, das gehöre eben zur Pubertät. Was ist die beste Antwort?
         options:
-          - text: Das kommt nur vom vielen Handy, nicht von der Pubertät.
+          - text: Jona hat recht, da muss Tarek jetzt einfach durch.
             correct: false
-            info: Die Pubertät ist der Grund.
-          - text: Das gibt es nur bei Mädchen, aber nicht bei Jungen.
-            correct: false
-            info: Auch bei Jungen ändern sich die Gefühle.
-          - text: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
+            info: Stimmungswechsel gehören dazu, Dauertraurigkeit aber nicht einfach.
+          - text: Das ist normal, aber so lange Traurigkeit gehört besprochen.
             correct: true
-            info: Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
-          - text: Das geht von allein weg, wenn er sich einfach zusammenreißt.
+            info: Richtig. Eltern, Lehrkräfte oder die Nummer gegen Kummer, 116 111, helfen.
+          - text: Mia soll Tarek aufmuntern, dann ist es bald vorbei.
             correct: false
-            info: Zusammenreißen löst es nicht.
-        explanation: Gefühle ändern sich bei Jungen wie bei Mädchen.
+            info: Aufmuntern allein reicht nicht, wenn es lange anhält.
+          - text: Tarek soll es für sich behalten, bis es vergeht, und nichts sagen.
+            correct: false
+            info: Für sich behalten macht es oft schwerer.
+        explanation: Stimmungswechsel sind normal. Hält die Traurigkeit lange an, redet man mit einer Vertrauensperson.
   - type: section
     id: ausblick
     title: Und jetzt?

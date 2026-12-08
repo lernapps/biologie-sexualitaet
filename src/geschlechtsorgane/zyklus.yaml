@@ -122,26 +122,31 @@ blocks:
         explanation: 32 minus 14 sind 18. Bei einem längeren Zyklus liegt der Eisprung später. Der Tag 14 im Kalender ist nur ein Beispiel.
       - type: single-choice
         id: fall-unregelmaessig
-        text: Mias Zyklus dauert einmal 26 Tage, dann 33 Tage. Sie hat erst seit einem Jahr ihre Regelblutung. Was stimmt?
+        text: Mia hat seit einem Jahr ihre Regelblutung. Ihre letzten Zyklen dauerten 26, 33 und 29 Tage. Was stimmt?
         options:
-          - text: Ein Zyklus muss immer genau 28 Tage dauern.
+          - text: Ein Zyklus muss immer genau 28 Tage dauern, sonst ist es ein Fehler.
             correct: false
-            info: Das stimmt nicht. Die Dauer ist bei jedem Menschen anders.
-          - text: Dann stimmt etwas mit Mias Körper nicht.
+            info: Die Dauer ist bei jedem Menschen anders.
+          - text: Mia sollte sofort zur Ärztin, weil die Zahlen verschieden sind.
             correct: false
-            info: Am Anfang sind schwankende Abstände normal.
-          - text: Das ist am Anfang oft so und normal.
+            info: Schwankende Zahlen im ersten Jahr sind normal.
+          - text: Die Abstände schwanken, weil sich der Rhythmus erst einpendelt.
             correct: true
-            info: Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
-          - text: Mia hat sicher etwas falsch gemacht.
+            info: Richtig. Auch ein später Eisprung verschiebt die nächste Blutung.
+          - text: Die Zahlen zeigen, dass Mia ihre Tage falsch zählt.
             correct: false
-            info: Mia kann daran nichts falsch machen. Der Körper stellt sich erst ein.
-        explanation: In den ersten Jahren ist der Zyklus oft unregelmäßig. Das ist normal.
-      - type: true-false
-        id: alle-gleichzeitig
-        text: Selin sagt, in einer Klasse hätten alle Mädchen ihre Periode zur gleichen Zeit. Selin hat recht.
-        answer: false
-        explanation: Jeder Zyklus läuft für sich. Dass Freundinnen zur selben Zeit ihre Periode haben, ist Zufall.
+            info: Es liegt nicht am Zählen, sondern am noch unregelmäßigen Rhythmus.
+        explanation: In den ersten Jahren schwanken die Zyklen oft. Das ist normal.
+      - type: number
+        id: naechste-blutung
+        text: Selins Blutung beginnt am 3. März. Ihr Zyklus dauert 28 Tage. An welchem Tag im März beginnt die nächste Blutung?
+        answer: 31
+        tolerance: 0
+        unit: März
+        mistakes:
+          - answer: 30
+            message: Der Zyklus zählt den ersten Tag der Blutung mit. Dann ist der 28. Tag der 30. März und die nächste Blutung beginnt einen Tag später.
+        explanation: Der Zyklus reicht vom 3. März bis zum 30. März, 28 Tage. Am 31. März beginnt der nächste.
   - type: section
     id: ausblick
     title: Und jetzt?

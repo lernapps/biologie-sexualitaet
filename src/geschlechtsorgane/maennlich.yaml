@@ -152,7 +152,7 @@ blocks:
           - text: Er wird von der Prostata aus ihrer Flüssigkeit aufgefüllt.
             correct: false
             info: Die Prostata bildet nur Flüssigkeit, die Spermienzellen kommen aus den Hoden.
-          - text: Er wird laufend durch neue Spermienzellen aus den Hoden aufgefüllt.
+          - text: Er wird laufend durch neue Spermienzellen aufgefüllt.
             correct: true
             info: Richtig. Die Hoden bilden ab der Pubertät ständig neue.
           - text: Er bleibt gleich, denn Spermienzellen leben ewig.

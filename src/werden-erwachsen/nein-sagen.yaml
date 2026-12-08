@@ -63,7 +63,7 @@ blocks:
           - ["Schweigen", "nicht verlangt", "verlangt"]
       - type: text
         text: |
-          **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
+          **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
           Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist.
   - type: section
@@ -85,13 +85,13 @@ blocks:
         options:
           - text: Selin freut sich über eine Umarmung ihrer Oma.
             correct: false
-            info: Das ist gewollte Nähe.
+            info: Das ist gewollte Nähe, Selin will sie.
           - text: Ein Onkel will Mia küssen, obwohl sie Nein sagt.
             correct: true
             info: Richtig. Er achtet ihr Nein nicht.
           - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
             correct: false
-            info: Das ist gewollte Nähe.
+            info: Das ist gewollte Nähe, beide wollen es.
           - text: Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
             correct: true
             info: Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
@@ -102,13 +102,13 @@ blocks:
         options:
           - text: Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia.
             correct: false
-            info: Das ist ein gutes Geheimnis.
+            info: Das ist ein gutes Geheimnis, es macht Freude.
           - text: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.
             correct: true
             info: Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
           - text: Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten.
             correct: false
-            info: Das ist ein gutes Geheimnis.
+            info: Das ist ein gutes Geheimnis, es soll eine Überraschung bleiben.
           - text: Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
             correct: true
             info: Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
@@ -132,21 +132,21 @@ blocks:
         explanation: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
       - type: single-choice
         id: grenze-achten
-        text: Mia kitzelt Selin. Selin ruft Stopp, Mia lacht und macht weiter. Was ist richtig?
+        text: Selin sagt Nein zu einer Umarmung von Jona und lacht dabei verlegen. Jona sagt, wer lacht, meint es nicht ernst. Was gilt?
         options:
-          - text: Mia darf weitermachen, weil es nur ein Spiel ist.
+          - text: Jona darf umarmen, denn das Lachen zeigt, dass sie es eigentlich will.
             correct: false
-            info: Wenn einer Stopp sagt, ist es kein Spiel mehr.
-          - text: Mia darf weitermachen, wenn Selin dabei lacht.
+            info: Lachen kann auch Unsicherheit sein. Das Nein zählt.
+          - text: Jona darf einmal nachfassen, ob sie es wirklich so meint.
             correct: false
-            info: Lachen kann auch Unwohlsein sein.
-          - text: Mia soll noch einmal fragen, ob Selin das wirklich meint.
-            correct: false
-            info: Das Stopp war deutlich.
-          - text: Mia muss sofort aufhören, auch wenn sie es lustig meint.
+            info: Das Nein war deutlich und braucht keine Wiederholung.
+          - text: Das Nein gilt, auch wenn Selin dabei lacht.
             correct: true
-            info: Richtig. Ein Stopp gilt immer, auch bei Freunden.
-        explanation: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
+            info: Richtig. Auf das Nein kommt es an, nicht auf das Gesicht.
+          - text: Jona darf umarmen, wenn er es freundlich meint.
+            correct: false
+            info: Freundlich gemeint ist kein Grund, ein Nein zu übergehen.
+        explanation: Ein Nein gilt, auch wenn jemand dabei lacht.
       - type: matching
         id: situation-reaktion
         text: Ordne jeder Situation die passende Reaktion zu.
