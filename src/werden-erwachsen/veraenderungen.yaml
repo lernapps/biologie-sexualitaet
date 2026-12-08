@@ -1,0 +1,152 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was sich in der Pubertät verändert
+description: Körperliche und seelische Veränderungen in der Pubertät bei Mädchen und Jungen beschreiben.
+competencies: [pubertaet]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Frau Berg zieht den ersten Zettel aus der Fragenbox: „Warum sind manche in unserer Klasse schon so groß und andere nicht?“
+
+          Am Ende dieser Seite kannst du die **Veränderungen der Pubertät** bei Mädchen und Jungen beschreiben. Du weißt dann auch, warum alle in ihrem eigenen Tempo wachsen.
+  - type: section
+    id: einstieg
+    title: Genau hinsehen
+    blocks:
+      - type: figure
+        image: images/szene-klasse.svg
+        alt: Die Klasse 6b im Klassenzimmer. Frau Berg hält einen Zettel aus der Fragenbox. Jona, Selin, Mia und Tarek stehen bei der Tafel. Sie sind alle ungefähr gleich alt, aber unterschiedlich groß.
+        caption: Jona, Selin, Mia und Tarek sind alle 11 oder 12 Jahre alt. Schau, wie unterschiedlich groß sie sind.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: single-choice
+        id: warum-unterschiedlich
+        text: Die vier Kinder sind fast gleich alt, aber nicht gleich groß. Was ist die beste Erklärung?
+        options:
+          - text: Jedes Kind wächst in seinem eigenen Tempo.
+            correct: true
+            info: Richtig. Der Körper entscheidet selbst, wann er mit der Pubertät beginnt. Das ist bei jedem Kind etwas anders.
+          - text: Die größeren Kinder sind sicher älter.
+            correct: false
+            info: Das stimmt hier nicht. Kinder im gleichen Alter können ein bis zwei Köpfe verschieden groß sein.
+          - text: Die kleineren Kinder essen zu wenig.
+            correct: false
+            info: Das ist keine Erklärung. Wann der Körper wächst, steuert er selbst. Essen allein entscheidet das nicht.
+        explanation: Wann das Wachsen und die anderen Veränderungen beginnen, ist bei jedem Menschen anders. Früh oder spät ist beides normal.
+  - type: section
+    id: erklaerung
+    title: Was in der Pubertät passiert
+    blocks:
+      - type: text
+        text: |
+          Die **Pubertät** ist die Zeit, in der aus einem Kind ein erwachsener Mensch wird. Sie dauert mehrere Jahre. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Manche fangen früher an, manche später. Das ist normal.
+      - type: definition
+        term: Pubertät
+        explanation: Die Zeit, in der der Körper erwachsen wird und sich verändert. Sie dauert mehrere Jahre.
+      - type: definition
+        term: Hormone
+        explanation: Botenstoffe im Blut. Sie sagen dem Körper zum Beispiel, wann er wachsen soll.
+      - type: text
+        text: |
+          Gesteuert wird die Pubertät von **Hormonen**. Das sind Botenstoffe im Blut. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
+      - type: table
+        caption: Körperliche Veränderungen in der Pubertät
+        header: ["Veränderung", "Mädchen", "Jungen"]
+        rowHeaders: true
+        rows:
+          - ["Wachstumsschub", "ja", "ja"]
+          - ["Mehr Schweiß, Pickel, fettigere Haare", "ja", "ja"]
+          - ["Haare unter den Achseln und im Intimbereich", "ja", "ja"]
+          - ["Brüste wachsen", "ja", "nur manchmal ein kleiner Knoten"]
+          - ["Erste Regelblutung (Menstruation)", "ja", "nein"]
+          - ["Erster Samenerguss, Stimmbruch", "nein", "ja"]
+      - type: text
+        text: |
+          Auch im Kopf und in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und manchmal wechselt die Stimmung schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Es gibt kein „richtiges“ Alter
+        blocks:
+          - type: text
+            text: Ein Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch oder krank.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: veraenderungen-sammeln
+        text: Jona, Selin, Mia und Tarek sammeln Veränderungen der Pubertät. Welche gehören dazu?
+        options:
+          - text: Der Körper wächst schneller.
+            correct: true
+            info: Der Wachstumsschub gehört zur Pubertät, bei Mädchen und bei Jungen.
+          - text: Es gibt mehr Schweiß.
+            correct: true
+            info: Die Schweißdrüsen arbeiten mehr. Darum wäscht man sich jetzt öfter.
+          - text: Die Stimmung wechselt öfter.
+            correct: true
+            info: Das ist eine seelische Veränderung. Sie kommt bei vielen vor.
+          - text: Man wird von einem Tag auf den anderen erwachsen.
+            correct: false
+            info: Die Pubertät dauert mehrere Jahre. Der Körper verändert sich Schritt für Schritt.
+        explanation: Zur Pubertät gehören körperliche und seelische Veränderungen. Sie kommen langsam und in jedem Tempo.
+      - type: true-false
+        id: alter-dreizehn
+        text: Die Pubertät beginnt bei allen Kindern mit 13 Jahren.
+        answer: false
+        explanation: Bei Mädchen beginnt sie meist zwischen 9 und 14, bei Jungen meist zwischen 10 und 14. Ein festes Alter gibt es nicht.
+      - type: matching
+        id: veraenderung-ursache
+        text: Ordne jede Veränderung dem zu, was dahinter steckt.
+        pairs:
+          - left: Stimmbruch
+            right: Der Kehlkopf wächst und die Stimmbänder werden länger.
+          - left: Mehr Schweiß
+            right: Die Schweißdrüsen arbeiten mehr.
+          - left: Pickel
+            right: Die Haut bildet mehr Fett.
+          - left: Erste Regelblutung
+            right: Der Körper bereitet sich auf eine mögliche Schwangerschaft vor.
+        distractors:
+          - Die Knochen werden weich.
+        explanation: Jede Veränderung hat eine Ursache im Körper. Hormone setzen sie in Gang.
+      - type: single-choice
+        id: fall-tarek
+        text: Tarek ist 12 und noch kleiner als die meisten aus der 6b. Er macht sich Sorgen. Was stimmt?
+        options:
+          - text: Bei manchen beginnt die Pubertät später. Das ist normal.
+            correct: true
+            info: Richtig. Er wächst später, aber nicht weniger. Wenn er sich trotzdem Sorgen macht, kann er mit einer Ärztin oder einem Arzt sprechen.
+          - text: Mit Tarek stimmt etwas nicht.
+            correct: false
+            info: Das stimmt nicht. Früh und spät sind beide normal.
+          - text: Er wird nie so groß wie die anderen.
+            correct: false
+            info: Wer später anfängt, holt meist auf. Wie groß jemand am Ende wird, hängt vor allem von der Familie ab.
+        explanation: Die Pubertät hat keinen festen Start. Wer sich Sorgen macht, darf fragen, zum Beispiel Eltern, Lehrkräfte oder die Nummer gegen Kummer, 116 111.
+      - type: single-choice
+        id: fall-selin
+        text: Selin ist öfter gereizt und streitet mit ihrer Mutter. Was passt dazu?
+        options:
+          - text: Das gehört zu den seelischen Veränderungen der Pubertät.
+            correct: true
+            info: Richtig. Die Hormone und der Umbau im Gehirn machen die Stimmung unruhiger. Darüber reden hilft.
+          - text: Selin ist einfach unfreundlich.
+            correct: false
+            info: Das ist keine gute Erklärung. In der Pubertät ändern sich die Gefühle, ohne dass jemand etwas dafür kann.
+          - text: Das kommt nur bei Mädchen vor.
+            correct: false
+            info: Stimmungswechsel gibt es bei Jungen genauso.
+        explanation: Die Pubertät betrifft Körper und Gefühle. Beides ist normal.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?“ Das klären wir auf der nächsten Seite."
