@@ -166,7 +166,7 @@ blocks:
         text: Ordne jeder Person oder Stelle zu, wofür sie da ist.
         pairs:
           - left: Eltern, Lehrkräfte, Schulsozialarbeit
-            right: Erwachsene, denen du vertraust und die du kennst.
+            right: Erwachsene, denen du vertraust.
           - left: Nummer gegen Kummer, 116 111
             right: Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.
           - left: Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530
