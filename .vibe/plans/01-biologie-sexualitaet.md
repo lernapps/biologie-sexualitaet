@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks. Never change a key or a value by hand.
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
-archetype: null
+archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
 phase: explore
 # prePushFailures: failed pre-push runs, written by the hook.
@@ -29,11 +29,28 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: Der Auftrag verlangt einen Explainer im Format 2 (`strand: biologie/mensch`). Lernende lesen Seiten mit Abbildungen und üben dazwischen. `quiz` und `interactive` passen nicht (Erklären vor Üben, kein Spiel). Der Explainer kann Text, Abbildungen, Tabellen, Zeitleiste, Übungen mit Rückmeldung und eigene Vue-Komponenten; er kann kein Spiel, keinen Zeitmesser, keine eigenen Farben und keine Sprachausgabe (hier nicht gewünscht).
+- Nur Deutsch, ein Seitenbaum (Regeln 2).
+- Keine Fotos von Menschen; wiederkehrende Figuren statt der Lernenden (Regeln 3, 5).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+Strang `biologie/mensch` (Karte: https://lernapps.net/apps/map/biologie.json, gelesen am 2026-12-08). Welle 1 = Stufe 5-6, 8 Bausteine, alle bisher von keiner App geübt (`practisedBy` leer). Alle Voraussetzungen liegen im Explainer selbst; keine Sammel-Wiederholung nötig.
+
+| Kapitel | Baustein (id) · Karte (Schritt, öffnet) | „Ich kann …“ (Karte) |
+|---|---|---|
+| 1 Ich werde erwachsen | `pubertaet` (5-6, Schritt 1, öffnet 26) | körperliche und seelische Veränderungen in der Pubertät bei Mädchen und Jungen beschreiben |
+| 1 | `hygiene` (Schritt 2, öffnet 6; verlangt pubertaet) | erklären, warum Körperpflege und Hygiene im Alltag und in der Pubertät wichtig sind und wie sie vor Ansteckung schützen |
+| 1 | `sexuelle-selbstbestimmung` (Schritt 2, öffnet 0; verlangt pubertaet) | eigene Grenzen benennen, die Grenzen anderer achten und erwünschte Nähe von Übergriffen unterscheiden |
+| 2 Geschlechtsorgane und Menstruationszyklus | `geschlechtsorgane` (Schritt 2, öffnet 16; verlangt pubertaet) | Bau und Aufgaben der weiblichen und männlichen Geschlechtsorgane beschreiben |
+| 2 | `menstruationszyklus` (Schritt 3, öffnet 2; verlangt geschlechtsorgane) | in Grundzügen erklären, was während eines Menstruationszyklus mit Eizelle und Gebärmutterschleimhaut geschieht |
+| 3 Wie ein Kind entsteht | `befruchtung` (Schritt 3, öffnet 13; verlangt geschlechtsorgane) | Eizelle und Spermienzelle vergleichen und beschreiben, wie es zur Befruchtung kommt |
+| 3 | `schwangerschaft-und-geburt` (Schritt 4, öffnet 1; verlangt befruchtung) | Entwicklung vom Embryo zum Fötus und die Geburt beschreiben und begründen, wie eine Schwangere ihr Kind vor Gesundheitsrisiken schützt |
+| 3 | `verhuetung` (Schritt 4, öffnet 2; verlangt befruchtung) | Methoden der Empfängnisverhütung beschreiben und erklären, warum Kondome auch vor Infektionen schützen |
+
+Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
+
+**Wie die Lernenden üben (Muster aus `lernapps-exercise-patterns`, Biologie):** benennen/zuordnen mit `labelled-figure` und `matching` (Organe, Verhütungsmethode ↔ Wirkung); Reihenfolge mit `ordering` (Zyklustage, Weg der Spermien, Geburtsphasen; „ordering+“ bei Seiten, die vom Ausbau profitieren); Urteilen mit `true-false` und Begründung in der Rückmeldung (Fehlvorstellungen); Ablesen am Zykluskalender und an der Zeitleiste (Größen, Monate); Fälle der Figuren mit `single-choice` (Ja, Nein, Hilfe holen: erwünschte Nähe oder Übergriff); `number` für Zyklus- und Schwangerschaftsrechnungen (Tage, Wochen). Keine Übung fragt nach dem eigenen Körper, eigenen Erfahrungen oder Gefühlen; immer die Figuren.
 
 ## Explore
 
@@ -44,30 +61,32 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-<!-- archetype: explore -->
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+      archetype" under the topic "Look and feel" of "Answers".
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
 - [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-<!-- archetype: explore-structure -->
+- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+      skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
 - [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
 - [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
@@ -80,17 +99,18 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+<!-- Die Antworten kommen aus dem Auftrag (.epic/auftrag.md = Issue lernapps/apps#413) und den Regeln (.epic/regeln.md). Der Orchestrator ist hier der Auftraggeber. -->
+
+- Goal: Orchestrator (Auftrag): „Ich verstehe, wie sich mein Körper in der Pubertät verändert, wie ein Kind entsteht und wie Verhütung und Schutz vor Infektionen funktionieren, und ich weiß, dass ich über meinen Körper selbst bestimme und dass sexuelle Vielfalt zum Leben gehört.“ Welle 1 (Klasse 5-6): Kapitel 1 bis 3.
+- Learners: Orchestrator (Auftrag): Biologie, Klasse 5-6 (Welle 1); Welle 2 (Klasse 7-8) kommt später als Inkrement.
+- Model and focus: Orchestrator (Regeln): Explainer im Format 2, Strang `biologie/mensch`; Schwerpunkt Beobachten, schematische Bilder, Bewerten am Fall; Folgekapitel greifen die Bilder auf (Zykluskalender, Zeitleiste).
+- Hurdles: Orchestrator (Regeln 3, 4): Rückmeldung nennt typische Fehlvorstellungen; Fragenbox mit Fragen, die Kinder nicht laut stellen.
+- Content: Orchestrator (Regeln 5): aus Lernlandkarte, KMK 2024 und zuverlässigen Quellen (BZgA/BIÖG, RKI …) mit Link; keine eigenen Materialien des Auftraggebers.
+- Amount: Orchestrator (Auftrag): Kapitel 1-3, 8 Bausteine (pubertaet, hygiene, sexuelle-selbstbestimmung, geschlechtsorgane, menstruationszyklus, befruchtung, schwangerschaft-und-geburt, verhuetung).
+- Languages: Orchestrator (Regeln 2): nur Deutsch, ein Seitenbaum, einfache Sprache (ISO 24495), „du“.
+- Look and feel: fixed by the archetype (Runtime-Aussehen). Orchestrator (Regeln 3): sachlich und behutsam, ruhig wie ein Arbeitsblatt, schematische Abbildungen, wiederkehrende Figuren statt der Lernenden; Hellmodus und Dunkelmodus der Runtime.
+- Terms: Orchestrator (Regeln 2, Auftrag): Fachbegriffe wie KMK 2024; Fragenbox, Zykluskalender, Zeitleiste; Vermutung, Variable, Kontrolle, Ergebnis.
+- Finding the app: Orchestrator (Auftrag, ungeprüft; für den Eintrag später): Pubertät, Aufklärung, Menstruation, Verhütung, Schwangerschaft, Biologie Klasse 5, 6.
 
 ## Plan
 
@@ -101,10 +121,11 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-<archetype>-design` says, and write the result under
+- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
 - [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-<!-- archetype: plan -->
+- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+      opening task, the change of activity, the reward, the story.
 - [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
@@ -119,7 +140,9 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 <!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
 checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- archetype: content-method -->
+<!-- An explainer: per figure, model and component its learning action in two to four sentences
+(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
+page, which a link. -->
 
 ## Code
 
@@ -134,11 +157,16 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 ### Tasks
 
 - [ ] Load skill `lernapps-cli`. Create the app as its section "Create" says:
-      `npx --no -- lernapps create --archetype <archetype>`.
+      `npx --no -- lernapps create --archetype explainer`.
 - [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-<archetype>`.
-<!-- archetype: code-start -->
+- [ ] Load skill `lernapps-explainer`.
+- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+      `.agents/skills/lernapps-explainer/references/blocks.md` and
+      `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
+      `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
+- [ ] Decide whether the app needs `scope`, as "`scope`" in
+      `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 <!-- tasks: pattern: the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
@@ -161,7 +189,8 @@ checks and what it cannot; how a later agent adds a chapter. It becomes the cont
 
 ### Tasks
 
-<!-- archetype: commit-start -->
+- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+      decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
