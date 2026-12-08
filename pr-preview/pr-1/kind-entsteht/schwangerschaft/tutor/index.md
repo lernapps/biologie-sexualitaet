@@ -122,7 +122,7 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Nein, mit rund 1000 Gramm wiegt es noch nicht die Hälfte. – Richtig. Bis zur Geburt nimmt das Kind noch viel zu.
   - ✗ Ja, in der 28. Woche ist das Kind schon fast fertig. – Es ist noch lange nicht fertig. Das Gewicht steigt danach stark.
-  - ✗ Ja, denn 1000 Gramm sind mehr als die Hälfte von 1500. – Das Geburtsgewicht liegt bei 3000 bis 4000 Gramm, nicht bei 2000.
+  - ✗ Ja, denn 1000 Gramm sind mehr als die Hälfte von 1500. – Die Rechnung stimmt nur mit einem falschen Geburtsgewicht. Es liegt bei 3000 bis 4000 Gramm.
   - ✗ Nein, denn das Kind wiegt erst nach der Geburt etwas. – Auch im Bauch hat das Kind schon ein Gewicht.
 - Lösung: Nein, mit rund 1000 Gramm wiegt es noch nicht die Hälfte.
 - Erklärung: Das Kind wiegt in der 28. Woche rund 1000 Gramm, bei der Geburt meist 3000 bis 4000 Gramm.

@@ -71,7 +71,7 @@ Wie die drei Methoden wirken:
 - Pille | kein Eisprung | nein
 - Kupferspirale | Spermien weniger beweglich, Einnistung schwerer | nein
 
-Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher, denn es kann verrutschen oder falsch angewendet werden.
+Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt und schützt so vor vielen Infektionen. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher, denn es kann verrutschen oder falsch angewendet werden.
 Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin darf nichts weitererzählen.
 
 ### Merke
@@ -121,7 +121,7 @@ Damit sind alle Zettel dieses Kapitels beantwortet.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Beim ersten Mal ist der Körper noch geschützt. – Einen solchen Schutz gibt es nicht.
-  - ✗ Schwanger werden geht erst nach der ersten Regelblutung. – Der erste Eisprung kommt oft vor der ersten Regelblutung.
+  - ✗ Schwanger werden geht erst nach der ersten Regelblutung. – Der erste Eisprung kann schon vor der ersten Regelblutung kommen.
   - ✗ Schwanger werden geht nur in den Tagen mit Blutung. – In den Tagen mit Blutung ist es unwahrscheinlicher, aber Spermienzellen leben bis zu 5 Tage.
   - ✓ Auch beim ersten Mal kann eine Eizelle befruchtet werden. – Richtig. Niemand weiß, wann der erste Eisprung kommt.
 - Lösung: Auch beim ersten Mal kann eine Eizelle befruchtet werden.

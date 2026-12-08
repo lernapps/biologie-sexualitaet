@@ -69,7 +69,7 @@ Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dab
 
 Bild: Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg. Bildunterschrift: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung). Beschriftungen: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zwei Zellen, 4 Vier Zellen, 5 Kleine Zellkugel, 6 Einnistung in der Gebärmutter
 
-Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. In der ersten Woche nach der Befruchtung nistet sie sich in der dicken Schleimhaut der Gebärmutter ein. Dort wächst sie weiter, und die Frau ist schwanger.
+Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. Etwa eine Woche nach der Befruchtung beginnt sie, sich in der dicken Schleimhaut der Gebärmutter einzunisten. Dort wächst sie weiter, und die Frau ist schwanger.
 
 ### Merke
 
