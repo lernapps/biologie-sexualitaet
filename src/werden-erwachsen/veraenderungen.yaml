@@ -18,13 +18,13 @@ blocks:
     blocks:
       - type: figure
         image: images/szene-klasse.svg
-        alt: Die Klasse 6b im Klassenzimmer. Frau Berg hält einen Zettel aus der Fragenbox. Jona, Selin, Mia und Tarek stehen bei der Tafel. Sie sind alle ungefähr gleich alt, aber unterschiedlich groß.
-        caption: Jona, Selin, Mia und Tarek sind alle 11 oder 12 Jahre alt. Schau, wie unterschiedlich groß sie sind.
+        alt: Die Klasse 6b im Klassenzimmer. Frau Berg hält einen Zettel aus der Fragenbox. Jona und Selin stehen neben der Tafel, Mia und Tarek sitzen am Tisch.
+        caption: Die Klasse 6b mit Frau Berg und der Fragenbox. Jona, Selin, Mia und Tarek sind 11 oder 12 Jahre alt.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
       - type: single-choice
         id: groesse-sagt-nichts
-        text: Mia ist deutlich größer als Tarek. Jona sagt, deshalb sei Mia in der Pubertät schon viel weiter. Was stimmt?
+        text: Mia ist 12 und deutlich größer als Tarek, der 11 ist. Jona sagt, deshalb sei Mia in der Pubertät schon viel weiter. Was stimmt?
         options:
           - text: Das lässt sich daraus nicht sagen. Wie groß jemand ist, zeigt nicht, wie weit die Pubertät ist.
             correct: true
