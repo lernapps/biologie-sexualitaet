@@ -65,14 +65,14 @@ Interaktiv: Ein Kalender mit 28 Tagen. Tag 1 bis 5: Die Gebärmutterschleimhaut 
 
 - **Menstruation**: Die Blutung am Anfang des Zyklus. Man sagt auch Regelblutung oder Periode dazu.
 
-Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen.
-
 Die vier Phasen im Beispielzyklus:
 - Phase | Tage | Was geschieht
 - Blutung | 1 bis 5 | Schleimhaut wird abgestoßen
 - Aufbau | 6 bis 13 | Eizelle reift, Schleimhaut wächst
 - Eisprung | 14 | Eizelle springt in den Eileiter
 - Danach | 15 bis 28 | Schleimhaut ist dick und bereit
+
+Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen.
 
 Die Eizelle lebt nach dem Eisprung etwa 12 bis 24 Stunden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
 

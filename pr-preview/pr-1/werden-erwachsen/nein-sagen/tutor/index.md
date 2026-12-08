@@ -119,7 +119,7 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
   - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe. Beide wollen es.
   - ✓ Ein älterer Junge hält Selin fest, obwohl sie wegwill. – Richtig. Er übergeht Tareks Willen.
 - Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein älterer Junge hält Selin fest, obwohl sie wegwill.
-- Erklärung: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
+- Erklärung: Entscheidend ist, ob alle es wollen.
 - Link: [../?via=tutor#uebergriff-erkennen](../?via=tutor#uebergriff-erkennen)
 
 ### Aufgabe geheimnisse
@@ -173,6 +173,6 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 - Aufgabe: Ordne jeder Person oder Stelle zu, wofür sie da ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust und die du kennst.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.; Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530 – Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
-- Erklärung: Es gibt Hilfe in der Nähe und anonym am Telefon.
+- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.; Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530 – Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
+- Erklärung: Es gibt Hilfe in der Nähe und am Telefon.
 - Link: [../?via=tutor#hilfe-wofuer](../?via=tutor#hilfe-wofuer)

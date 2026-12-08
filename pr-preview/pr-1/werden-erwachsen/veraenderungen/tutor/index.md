@@ -163,10 +163,10 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 - Aufgabe: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das kommt nur vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist ein eigener Grund.
+  - ✗ Das kommt nur vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist der Grund.
   - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
-  - ✗ Das gibt es nur bei Mädchen, aber nicht bei Jungen. – Auch bei Jungen ändern sich Hormone und Gefühle.
-  - ✗ Das geht von allein weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es meist nicht. Reden hilft mehr.
+  - ✗ Das gibt es nur bei Mädchen, aber nicht bei Jungen. – Auch bei Jungen ändern sich die Gefühle.
+  - ✗ Das geht von allein weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es nicht.
 - Lösung: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
-- Erklärung: Die Pubertät verändert die Gefühle bei Jungen wie bei Mädchen.
+- Erklärung: Gefühle ändern sich bei Jungen wie bei Mädchen.
 - Link: [../?via=tutor#fall-stimmung](../?via=tutor#fall-stimmung)
