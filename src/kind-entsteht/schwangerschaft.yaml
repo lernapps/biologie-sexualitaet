@@ -78,7 +78,7 @@ blocks:
           - { marker: "6", x: 91.7, y: 10, text: 40. Woche }
       - type: text
         text: |
-          Das Kind liegt in der **Gebärmutter** in der Fruchtblase, die sich nach und nach mit Fruchtwasser füllt. Es isst und atmet nicht selbst. Über die **Plazenta** und die **Nabelschnur** bekommt es Sauerstoff und Nährstoffe aus dem Blut der Mutter.
+          Das Kind liegt in der **Gebärmutter** in der Fruchtblase, die sich nach und nach mit Fruchtwasser füllt. Das Fruchtwasser federt Stöße ab und hält es warm, wie ein weiches Wasserbett. Es isst und atmet nicht selbst. Über die **Plazenta** und die **Nabelschnur** bekommt es Sauerstoff und Nährstoffe aus dem Blut der Mutter. Die Plazenta liegt dicht an der Gebärmutterwand. Dort geben die Blutgefäße der Mutter Stoffe ab, ohne dass sich das Blut mischt, und die Nabelschnur bringt sie zum Kind und Abfall zurück.
   - type: section
     id: merke
     title: Merke

@@ -16,7 +16,80 @@ blocks:
           Am Ende dieser Seite kannst du Bau und Aufgaben der männlichen **Geschlechtsorgane** beschreiben.
   - type: section
     id: einstieg
-    title: Eine Vermutung
+    title: Eine Frage
+    blocks:
+      - type: text
+        text: "Tarek fragt: „Warum hängen die Hoden bei Jungen außen am Körper und nicht innen im Bauch?“ Die Antwort steht gleich in der Erklärung."
+      - type: labelled-figure
+        image: images/maennlich-seitenschnitt.svg
+        alt: "Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack."
+        caption: Die männlichen Geschlechtsorgane von der Seite.
+        source: "Vereinfachte Neuzeichnung nach Male anatomy numbers 1.png (Tsaitgaist, Sciencia58; CC BY-SA 4.0; Wikimedia Commons), Bearbeitung Oliver Jägle"
+        licence: CC-BY-SA-4.0
+        labels:
+          - { marker: "1", x: 38.3, y: 78.7, text: Hoden }
+          - { marker: "2", x: 48, y: 71, text: Nebenhoden }
+          - { marker: "3", x: 47.9, y: 18.7, text: Samenleiter }
+          - { marker: "4", x: 67.1, y: 48.0, text: Bläschendrüse }
+          - { marker: "5", x: 54.6, y: 50.7, text: Prostata }
+          - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
+          - { marker: "7", x: 40, y: 55.5, text: Penis }
+          - { marker: "8", x: 40.6, y: 91, text: Hodensack }
+  - type: section
+    id: erklaerung
+    title: Aufbau und Aufgaben
+    blocks:
+      - type: definition
+        term: Geschlechtsorgane
+        explanation: Die Organe, mit denen Menschen Kinder zeugen oder bekommen können.
+      - type: definition
+        term: Spermienzelle
+        explanation: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
+      - type: text
+        text: |
+          Die Abbildung oben zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
+      - type: definition
+        term: Keimdrüse
+        explanation: Eine Drüse bildet einen Stoff, zum Beispiel eine Flüssigkeit. Eine Keimdrüse bildet Keimzellen. Bei Jungen sind es die Hoden.
+      - type: table
+        caption: Was jedes Organ tut
+        header: ["Organ", "Aufgabe"]
+        rowHeaders: true
+        rows:
+          - ["Hoden", "bilden ab der Pubertät laufend Spermienzellen"]
+          - ["Nebenhoden", "ein langer, eng gewundener Schlauch am Hoden, in dem die Spermienzellen reifen und warten"]
+          - ["Samenleiter", "dünne Röhren mit Muskeln, die die Spermienzellen weiterschieben"]
+          - [
+              "Prostata und Bläschendrüse",
+              "bilden Flüssigkeit, in der die Spermienzellen schwimmen und Energie bekommen",
+            ]
+          - [
+              "Harn-Samen-Röhre",
+              "führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich, weil sich beim Samenerguss der Weg aus der Blase verschließt",
+            ]
+          - [
+              "Penis",
+              "bringt Urin und Samenflüssigkeit nach außen, beim Sex wird er mit Blut gefüllt und steif, so kann er in die Scheide",
+            ]
+          - [
+              "Hodensack",
+              "hängt außen, denn bei Körperwärme entstehen weniger gute Spermienzellen, etwa 2 Grad kühler ist besser. Bei Kälte zieht er sich zusammen, bei Wärme hängt er lockerer",
+            ]
+      - type: text
+        text: |
+          Bei einem Samenerguss kommen etwa 2 bis 6 Milliliter Samenflüssigkeit heraus, also ungefähr ein Teelöffel. Darin schwimmen viele Millionen Spermienzellen. Zum Zeugen eines Kindes braucht es nur eine einzige.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Jeder Körper ist anders
+        blocks:
+          - type: text
+            text: Hoden und Penis sehen bei jedem Jungen anders aus. Es gibt keine Norm. Oft hängt ein Hoden etwas tiefer als der andere. Das ist normal. Spermienzellen werden ab der Pubertät ständig neu gebildet, sie gehen nicht aus.
+  - type: section
+    id: uebung
+    title: Übung
     blocks:
       - type: single-choice
         id: hoden-aussen
@@ -35,68 +108,6 @@ blocks:
             correct: false
             info: Der Hodensack passt die Lage der Hoden der Wärme an, das hat mit den Spermienzellen zu tun.
         explanation: Der Hodensack hält die Hoden etwas kühler als den Körper.
-  - type: section
-    id: erklaerung
-    title: Aufbau und Aufgaben
-    blocks:
-      - type: definition
-        term: Geschlechtsorgane
-        explanation: Die Organe, mit denen Menschen Kinder zeugen oder bekommen können.
-      - type: definition
-        term: Spermienzelle
-        explanation: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
-      - type: text
-        text: |
-          Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
-      - type: labelled-figure
-        image: images/maennlich-seitenschnitt.svg
-        alt: "Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack."
-        caption: Die männlichen Geschlechtsorgane von der Seite.
-        source: "Vereinfachte Neuzeichnung nach Male anatomy numbers 1.png (Tsaitgaist, Sciencia58; CC BY-SA 4.0; Wikimedia Commons), Bearbeitung Oliver Jägle"
-        licence: CC-BY-SA-4.0
-        labels:
-          - { marker: "1", x: 38.3, y: 78.7, text: Hoden }
-          - { marker: "2", x: 48, y: 71, text: Nebenhoden }
-          - { marker: "3", x: 47.9, y: 18.7, text: Samenleiter }
-          - { marker: "4", x: 67.1, y: 48.0, text: Bläschendrüse }
-          - { marker: "5", x: 54.6, y: 50.7, text: Prostata }
-          - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
-          - { marker: "7", x: 40, y: 55.5, text: Penis }
-          - { marker: "8", x: 40.6, y: 91, text: Hodensack }
-      - type: definition
-        term: Drüse
-        explanation: Ein Organ, das einen Stoff bildet, zum Beispiel eine Flüssigkeit.
-      - type: definition
-        term: Keimdrüse
-        explanation: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
-      - type: table
-        caption: Was jedes Organ tut
-        header: ["Organ", "Aufgabe"]
-        rowHeaders: true
-        rows:
-          - ["Hoden", "bilden ab der Pubertät laufend Spermienzellen"]
-          - ["Nebenhoden", "hier reifen die Spermienzellen und warten"]
-          - ["Samenleiter", "leiten die Spermienzellen weiter"]
-          - ["Prostata und Bläschendrüse", "bilden Flüssigkeit, in der die Spermienzellen schwimmen"]
-          - ["Harn-Samen-Röhre", "führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich"]
-          - ["Penis", "bringt Urin und Samenflüssigkeit nach außen"]
-          - ["Hodensack", "hält die Hoden etwas kühler, er zieht sich bei Kälte zusammen und hängt bei Wärme lockerer"]
-      - type: text
-        text: |
-          Bei einem Samenerguss kommen etwa 2 bis 6 Milliliter Samenflüssigkeit heraus, also ungefähr ein Teelöffel. Darin schwimmen viele Millionen Spermienzellen. Zum Zeugen eines Kindes braucht es nur eine einzige.
-  - type: section
-    id: merke
-    title: Merke
-    blocks:
-      - type: note
-        title: Jeder Körper ist anders
-        blocks:
-          - type: text
-            text: Hoden und Penis sehen bei jedem Jungen anders aus. Es gibt keine Norm. Oft hängt ein Hoden etwas tiefer als der andere. Das ist normal. Spermienzellen werden ab der Pubertät ständig neu gebildet, sie gehen nicht aus.
-  - type: section
-    id: uebung
-    title: Übung
-    blocks:
       - type: matching
         id: marker-benennen
         text: Benenne die Organe auf der Abbildung.

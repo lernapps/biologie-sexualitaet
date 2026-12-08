@@ -42,7 +42,7 @@ blocks:
           - ["Zeit", "12 bis 24 Stunden", "bis zu 5 Tage"]
       - type: text
         text: |
-          Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
+          Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Es sind viele Millionen, weil auf dem langen Weg die meisten verloren gehen. Sie schwimmen mit ihrem Schwanz durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Im Kopf der Spermienzelle liegt der Bauplan des Vaters, in der Eizelle der der Mutter. Danach schließt sich die Hülle der Eizelle, darum nimmt sie keine weitere auf. Die Eizelle selbst ist groß, denn sie hat den Vorrat für den Start. Feine Härchen im Eileiter schieben sie weiter, denn sie kann nicht schwimmen.
       - type: labelled-figure
         image: images/befruchtung-weg.jpg
         alt: "Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg."
@@ -118,6 +118,23 @@ blocks:
             correct: false
             info: Sex und Eisprung müssen nicht am selben Tag liegen, weil Spermienzellen länger warten.
         explanation: Spermienzellen leben bis zu 5 Tage, die Eizelle nur 12 bis 24 Stunden.
+      - type: single-choice
+        id: eileiter-haerchen
+        text: Bei einer Frau sind die feinen Härchen im Eileiter durch eine Krankheit kaum noch beweglich. Welche Folge ist wahrscheinlich?
+        options:
+          - text: Die Spermienzellen können nicht mehr schwimmen, weil die Härchen sie antreiben.
+            correct: false
+            info: Spermienzellen schwimmen mit ihrem eigenen Schwanz, die Härchen schieben die Eizelle.
+          - text: Die Eizelle wird nur schlecht zur Gebärmutter geschoben, weil sie nicht selbst schwimmt.
+            correct: true
+            info: Richtig. Die Eizelle bleibt dann leicht im Eileiter hängen.
+          - text: Die Schleimhaut der Gebärmutter baut sich nicht mehr auf, weil die Härchen fehlen.
+            correct: false
+            info: Die Schleimhaut baut sich im Zyklus auf, das geschieht unabhängig von den Härchen.
+          - text: Die Eizelle reift im Eierstock nicht mehr, weil der Eileiter sie nicht holt.
+            correct: false
+            info: Die Eizelle reift im Eierstock, der Eileiter fängt sie danach auf.
+        explanation: Die Härchen schieben die Eizelle, weil sie sich nicht selbst bewegen kann.
       - type: multiple-choice
         id: befruchtung-aussagen
         text: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig? Mehrere Antworten sind richtig.

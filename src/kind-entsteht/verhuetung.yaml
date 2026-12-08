@@ -46,13 +46,13 @@ blocks:
         explanation: Alles, was eine Schwangerschaft verhindert.
       - type: definition
         term: Pille
-        explanation: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Sie verhindert den Eisprung.
+        explanation: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Ohne Eisprung gibt es keine Eizelle, die befruchtet werden kann.
       - type: definition
         term: Kupferspirale
-        explanation: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein.
+        explanation: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein. Das Kupfer macht die Spermienzellen langsamer und erschwert die Einnistung.
       - type: definition
         term: Kondom
-        explanation: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Samenflüssigkeit bleibt darin.
+        explanation: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Die Hülle lässt weder Spermienzellen noch Krankheitserreger hindurch.
       - type: figure
         image: images/verhuetung-mittel.svg
         alt: "Drei Karten nebeneinander. Links ein Kondom in blauer Verpackung, in der Mitte eine Pillenpackung mit Tabletten, rechts eine Spirale in T-Form mit zwei Fäden."

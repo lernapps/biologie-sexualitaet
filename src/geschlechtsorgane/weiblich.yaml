@@ -30,7 +30,7 @@ blocks:
     blocks:
       - type: definition
         term: Eizelle
-        explanation: Die weibliche Keimzelle. Aus ihr kann ein Kind entstehen, wenn sie befruchtet wird.
+        explanation: Die weibliche Keimzelle. Sie ist viel größer als eine Spermienzelle, denn sie trägt den Vorrat für den ersten Anfang eines Kindes. Wird sie befruchtet, kann ein Kind entstehen.
       - type: definition
         term: Vulva
         explanation: Die äußeren weiblichen Geschlechtsorgane. Man sieht sie von außen.
@@ -55,11 +55,23 @@ blocks:
         rowHeaders: true
         rows:
           - ["Eierstock", "enthält Eizellen, von denen meist eine pro Zyklus reift"]
-          - ["Eileiter", "fängt die Eizelle auf und leitet sie weiter"]
-          - ["Gebärmutter", "hier wächst ein Kind, wenn eine Frau schwanger ist"]
-          - ["Gebärmutterhals", "verbindet Gebärmutter und Scheide"]
-          - ["Scheide", "dehnbarer Gang zwischen Gebärmutter und außen"]
-          - ["Vulva", "die äußeren Teile mit Schamlippen und Klitoris"]
+          - [
+              "Eileiter",
+              "dünner Schlauch mit feinen Härchen innen, sie schieben die Eizelle zur Gebärmutter, denn sie kann nicht selbst schwimmen",
+            ]
+          - [
+              "Gebärmutter",
+              "ein dehnbarer Hohlmuskel, hier wächst ein Kind. Er dehnt sich mit und schiebt das Kind bei der Geburt hinaus",
+            ]
+          - [
+              "Gebärmutterhals",
+              "verbindet Gebärmutter und Scheide, in der Schwangerschaft bleibt er geschlossen und schützt das Kind",
+            ]
+          - [
+              "Scheide",
+              "dehnbarer Gang zwischen Gebärmutter und außen, dehnbar, damit bei der Geburt das Kind hindurch passt",
+            ]
+          - ["Vulva", "die äußeren Teile, die Schamlippen schützen den Eingang"]
       - type: text
         text: |
           Zur **Vulva** gehören Venushügel, äußere und innere Schamlippen, Klitoris, Harnröhrenöffnung und Scheideneingang. Aus der Harnröhre fließt der Urin. Schon zu Beginn der Pubertät liegen in den Eierstöcken etwa 400 000 unreife Eizellen. Es werden also nicht jeden Monat neue Eizellen gebildet. Pro Zyklus reift meist eine. Der Zyklus ist der Ablauf, der sich etwa alle 4 Wochen wiederholt. Genaueres folgt auf der nächsten Seite.
