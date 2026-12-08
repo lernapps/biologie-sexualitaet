@@ -120,7 +120,7 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 
 ### Aufgabe befruchtung-aussagen
 
-- Aufgabe: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig?
+- Aufgabe: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig? Mehrere Antworten sind richtig.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die befruchtete Eizelle nistet sich noch im Eileiter ein. – Sie wandert weiter und nistet sich erst in der Gebärmutterschleimhaut ein.

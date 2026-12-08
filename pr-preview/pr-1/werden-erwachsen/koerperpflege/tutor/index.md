@@ -116,7 +116,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 
 ### Aufgabe fall-deo
 
-- Aufgabe: Jona hat nach dem Fußball Deo benutzt, riecht aber nach einer Stunde wieder nach Schweiß. Was kann der Grund sein?
+- Aufgabe: Jona hat nach dem Fußball Deo benutzt, riecht aber nach einer Stunde wieder nach Schweiß. Was kann der Grund sein? Mehrere Antworten sind richtig.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sein Körper bildet nach dem Duschen sofort neuen Schweißgeruch. – Schweiß selbst riecht kaum, erst Bakterien auf Haut und Stoff machen den Geruch.

@@ -111,7 +111,7 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
 
 ### Aufgabe fakten-erkennen
 
-- Aufgabe: Welche Aussagen sind Fakten und keine Wertungen?
+- Aufgabe: Welche Aussagen sind Fakten und keine Wertungen? Mehrere Antworten sind richtig.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Alkohol gelangt über die Plazenta zum Kind. – Richtig. Das lässt sich nachprüfen und gilt für alle Schwangeren.

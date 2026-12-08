@@ -94,7 +94,7 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 ### Aufgabe uebergriff-erkennen
 
-- Aufgabe: Welche Situationen sind Übergriffe?
+- Aufgabe: Welche Situationen sind Übergriffe? Mehrere Antworten sind richtig.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mia lässt sich von ihrer Freundin umarmen, sagt später „heute nicht mehr“, und die Freundin hört auf. – Die Freundin achtet Mias Nein, das ist kein Übergriff.
@@ -136,7 +136,7 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 ### Aufgabe erster-hilft-nicht
 
-- Aufgabe: Mia erzählt ihrer Lehrerin, dass ihr Cousin sie gegen ihren Willen festgehalten hat. Die Lehrerin sagt, das sei bestimmt nur Spaß gewesen. Mia fühlt sich weiter unwohl. Was kann sie als Nächstes tun?
+- Aufgabe: Mia erzählt ihrer Lehrerin, dass ihr Cousin sie gegen ihren Willen festgehalten hat. Die Lehrerin sagt, das sei bestimmt nur Spaß gewesen. Mia fühlt sich weiter unwohl. Was kann sie als Nächstes tun? Mehrere Antworten sind richtig.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Sie erzählt es einer anderen Person, der sie vertraut, zum Beispiel ihren Eltern. – Richtig. Wenn die erste Person nicht hilft, sucht man weiter.
