@@ -59,7 +59,7 @@ Interaktiv: Ein Kalender mit 28 Tagen. Tag 1 bis 5: Regelblutung. Tag 6 bis 13: 
 
 - **Pille**: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Ohne Eisprung gibt es keine Eizelle, die befruchtet werden kann.
 
-- **Kupferspirale**: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein. Das Kupfer macht die Spermienzellen langsamer und erschwert die Einnistung.
+- **Kupferspirale**: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein. Das Kupfer macht die Spermienzellen weniger beweglich und weniger befruchtungsfähig. Außerdem verändert es die Schleimhaut, sodass sich eine befruchtete Eizelle kaum einnisten kann.
 
 - **Kondom**: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Die Hülle lässt weder Spermienzellen noch Krankheitserreger hindurch.
 

@@ -70,7 +70,7 @@ Was jedes Organ tut:
 - Hoden | bilden ab der Pubertät laufend Spermienzellen
 - Nebenhoden | ein langer, eng gewundener Schlauch am Hoden, in dem die Spermienzellen reifen und warten
 - Samenleiter | dünne Röhren mit Muskeln, die die Spermienzellen weiterschieben
-- Prostata und Bläschendrüse | bilden Flüssigkeit, in der die Spermienzellen schwimmen und Energie bekommen
+- Prostata und Bläschendrüse | bilden Flüssigkeit, in der die Spermienzellen schwimmen. Die Bläschendrüsen liefern Energie, die Prostata macht sie beweglich
 - Harn-Samen-Röhre | führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich, weil sich beim Samenerguss der Weg aus der Blase verschließt
 - Penis | bringt Urin und Samenflüssigkeit nach außen, beim Sex wird er mit Blut gefüllt und steif, so kann er in die Scheide
 - Hodensack | hängt außen, denn bei Körperwärme entstehen weniger gute Spermienzellen, etwa 2 Grad kühler ist besser. Bei Kälte zieht er sich zusammen, bei Wärme hängt er lockerer
