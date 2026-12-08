@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Mein Körper gehört mir
+description: Eigene Grenzen benennen, die Grenzen anderer achten und erwünschte Nähe von Übergriffen unterscheiden.
+competencies: [sexuelle-selbstbestimmung]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der dritte Zettel aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Verwandten?“
+
+          Am Ende dieser Seite kannst du eigene **Grenzen** benennen, die Grenzen anderer achten und gewollte Nähe von einem **Übergriff** unterscheiden.
+  - type: section
+    id: einstieg
+    title: Mia sagt Nein
+    blocks:
+      - type: figure
+        image: images/szene-nein.svg
+        alt: Im Wohnzimmer breitet Mias Tante die Arme zu einer Umarmung aus und lächelt. Mia hebt eine Hand mit der flachen Hand nach vorn und schüttelt den Kopf. Die beiden berühren sich nicht.
+        caption: Mias Tante möchte Mia umarmen. Mia hat keine Lust darauf.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: single-choice
+        id: tante-umarmung
+        text: Mias Tante möchte sie umarmen, Mia möchte das nicht. Was darf Mia?
+        options:
+          - text: Nein sagen. Die Tante muss das akzeptieren.
+            correct: true
+            info: Richtig. Mia entscheidet, wer sie berühren darf, auch bei netten Verwandten.
+          - text: Nein sagen, aber nur, wenn die Tante nicht traurig wird.
+            correct: false
+            info: Mia muss nicht auf die Gefühle der Tante achten, wenn es um ihren eigenen Körper geht.
+          - text: Nur bei Fremden darf sie Nein sagen, bei Verwandten nicht.
+            correct: false
+            info: Das gilt für alle, auch für Verwandte, Freunde und Lehrkräfte.
+          - text: Nein sagen, aber erst, wenn sie älter ist.
+            correct: false
+            info: Das Recht gilt in jedem Alter.
+        explanation: Dein Körper gehört dir. Du entscheidest, wer dich anfassen darf.
+  - type: section
+    id: erklaerung
+    title: Grenzen und Nähe
+    blocks:
+      - type: definition
+        term: Grenze
+        explanation: Das, was du nicht möchtest. Du entscheidest, wo deine Grenze liegt.
+      - type: definition
+        term: Übergriff
+        explanation: Wenn jemand deine Grenze nicht achtet, zum Beispiel dich berührt, obwohl du Nein oder Stopp sagst.
+      - type: text
+        text: |
+          Jeder Mensch hat Grenzen. Sie sind bei allen verschieden, und sie können sich ändern. Nähe ist schön, wenn beide sie wollen. Sie ist ein Übergriff, wenn eine Person sie nicht will.
+      - type: table
+        caption: Erwünschte Nähe oder Übergriff?
+        header: ["Merkmal", "Erwünschte Nähe", "Übergriff"]
+        rowHeaders: true
+        rows:
+          - ["Wer will?", "alle", "nicht alle"]
+          - ["Nein oder Stopp", "wird geachtet", "wird übergangen"]
+          - ["Gefühl danach", "gut", "schlecht oder Angst"]
+          - ["Geheimnis", "darf erzählt werden", "soll verschwiegen werden"]
+      - type: text
+        text: |
+          **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
+
+          Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Auch Grenzen anderer zählen
+        blocks:
+          - type: text
+            text: Wenn jemand Stopp sagt, hörst du sofort auf, auch wenn es nur Spaß sein sollte. Nein heißt Nein, bei dir und bei allen anderen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: uebergriff-erkennen
+        text: Welche Situationen sind Übergriffe?
+        options:
+          - text: Selin freut sich über eine Umarmung ihrer Oma.
+            correct: false
+            info: Das ist erwünschte Nähe. Selin will sie, und es fühlt sich gut an.
+          - text: Ein Onkel will Mia küssen, obwohl sie Nein sagt.
+            correct: true
+            info: Richtig. Er achtet ihr Nein nicht.
+          - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
+            correct: false
+            info: Das ist erwünschte Nähe. Beide wollen es.
+          - text: Ein älterer Junge hält Tarek fest und sagt, das sei ihr Geheimnis.
+            correct: true
+            info: Richtig. Er übergeht Tareks Willen und verlangt Schweigen.
+        explanation: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
+      - type: single-choice
+        id: geheimnis
+        text: Tarek hat ein Geheimnis. Er bekommt davon Bauchschmerzen und hat Angst. Er hat versprochen, es nicht zu verraten. Was gilt?
+        options:
+          - text: Ein Versprechen muss man immer halten.
+            correct: false
+            info: Wenn ein Geheimnis Angst macht, darfst du es trotz Versprechen erzählen.
+          - text: Er soll abwarten, bis es von allein vorbeigeht.
+            correct: false
+            info: Warten hilft meist nicht. Besser sucht er Hilfe.
+          - text: Er darf es jemandem erzählen, dem er vertraut.
+            correct: true
+            info: Richtig. Ein Geheimnis, das schlecht fühlt, darfst du immer erzählen.
+          - text: Er soll es nur anderen Kindern erzählen.
+            correct: false
+            info: Kinder können oft nicht helfen. Erwachsene, denen er vertraut, können das.
+        explanation: Gute Geheimnisse machen Freude. Schlechte Geheimnisse darf man erzählen.
+      - type: single-choice
+        id: grenze-achten
+        text: Jona kitzelt Tarek. Tarek ruft Stopp, Jona lacht und macht weiter. Was ist richtig?
+        options:
+          - text: Jona darf weitermachen, weil es doch nur ein Spiel ist.
+            correct: false
+            info: Wenn einer Stopp sagt, ist es kein Spiel mehr.
+          - text: Jona muss sofort aufhören, auch wenn er es lustig meint.
+            correct: true
+            info: Richtig. Ein Stopp gilt immer, auch bei Freunden.
+          - text: Jona darf weitermachen, wenn Tarek dabei lacht.
+            correct: false
+            info: Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
+          - text: Jona soll noch einmal fragen, ob Tarek das wirklich meint.
+            correct: false
+            info: Das Stopp war deutlich. Er muss nicht mehr nachfragen.
+        explanation: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
+      - type: matching
+        id: hilfe-wofuer
+        text: Ordne jeder Person oder Stelle zu, wofür sie da ist.
+        pairs:
+          - left: Eltern, Lehrkräfte, Schulsozialarbeit
+            right: Erwachsene, denen du vertraust und die du kennst.
+          - left: Nummer gegen Kummer, 116 111
+            right: Kostenlose, anonyme Beratung für Kinder und Jugendliche.
+        distractors:
+          - Nur für Erwachsene mit einem Anliegen.
+        explanation: Es gibt Hilfe in der Nähe und anonym am Telefon.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sieht es in mir drinnen aus?“"

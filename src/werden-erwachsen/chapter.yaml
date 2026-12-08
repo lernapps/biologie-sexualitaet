@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Ich werde erwachsen
 summary: Du lernst, was sich in der Pubertät verändert, wie du deinen Körper pflegst und dass du über deinen Körper selbst bestimmst.
-pages: [veraenderungen]
+pages: [veraenderungen, koerperpflege, nein-sagen]
