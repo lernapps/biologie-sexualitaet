@@ -82,9 +82,13 @@ Wenn jemand Stopp sagt, hörst du sofort auf, auch wenn es nur Spaß sein sollte
 
 - Aufgabe `uebergriff-erkennen` (unten)
 
-- Aufgabe `geheimnis` (unten)
+- Aufgabe `geheimnisse` (unten)
+
+- Aufgabe `foto-weiterschicken` (unten)
 
 - Aufgabe `grenze-achten` (unten)
+
+- Aufgabe `situation-reaktion` (unten)
 
 - Aufgabe `hilfe-wofuer` (unten)
 
@@ -110,44 +114,65 @@ Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwo
 - Aufgabe: Welche Situationen sind Übergriffe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist erwünschte Nähe. Selin will sie, und es fühlt sich gut an.
+  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe. Selin will sie, und es fühlt sich gut an.
   - ✓ Ein Onkel will Mia küssen, obwohl sie Nein sagt. – Richtig. Er achtet ihr Nein nicht.
-  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist erwünschte Nähe. Beide wollen es.
-  - ✓ Ein älterer Junge hält Tarek fest und sagt, das sei ihr Geheimnis. – Richtig. Er übergeht Tareks Willen und verlangt Schweigen.
-- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein älterer Junge hält Tarek fest und sagt, das sei ihr Geheimnis.
+  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe. Beide wollen es.
+  - ✓ Ein älterer Junge hält Tarek fest, obwohl der wegwill. – Richtig. Er übergeht Tareks Willen.
+- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein älterer Junge hält Tarek fest, obwohl der wegwill.
 - Erklärung: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
 - Link: [../?via=tutor#uebergriff-erkennen](../?via=tutor#uebergriff-erkennen)
 
-### Aufgabe geheimnis
+### Aufgabe geheimnisse
 
-- Aufgabe: Tarek hat ein Geheimnis. Er bekommt davon Bauchschmerzen und hat Angst. Er hat versprochen, es nicht zu verraten. Was gilt?
+- Aufgabe: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis. Es macht Freude und bleibt nur kurz geheim.
+  - ✓ Jonas Cousin verlangt, dass Jona verschweigt, wie er ihn gegen seinen Willen festgehalten hat. – Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
+  - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis. Es soll eine Überraschung bleiben.
+  - ✓ Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt. – Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
+- Lösung: Jonas Cousin verlangt, dass Jona verschweigt, wie er ihn gegen seinen Willen festgehalten hat.; Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
+- Erklärung: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
+- Link: [../?via=tutor#geheimnisse](../?via=tutor#geheimnisse)
+
+### Aufgabe foto-weiterschicken
+
+- Aufgabe: Jona hat ein peinliches Foto von Tarek. Darf er es in den Klassenchat schicken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Versprechen muss man immer halten. – Wenn ein Geheimnis Angst macht, darfst du es trotz Versprechen erzählen.
-  - ✗ Er soll abwarten, bis es von allein vorbeigeht. – Warten hilft meist nicht. Besser sucht er Hilfe.
-  - ✓ Er darf es jemandem erzählen, dem er vertraut. – Richtig. Ein Geheimnis, das schlecht fühlt, darfst du immer erzählen.
-  - ✗ Er soll es nur anderen Kindern erzählen. – Kinder können oft nicht helfen. Erwachsene, denen er vertraut, können das.
-- Lösung: Er darf es jemandem erzählen, dem er vertraut.
-- Erklärung: Gute Geheimnisse machen Freude. Schlechte Geheimnisse darf man erzählen.
-- Link: [../?via=tutor#geheimnis](../?via=tutor#geheimnis)
+  - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Tarek es nicht will.
+  - ✗ Ja, weil Jona das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Tarek.
+  - ✓ Nein, nur Tarek entscheidet, ob andere das Foto sehen dürfen. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
+  - ✗ Ja, wenn er Tarek vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht. Tarek muss ausdrücklich Ja sagen dürfen.
+- Lösung: Nein, nur Tarek entscheidet, ob andere das Foto sehen dürfen.
+- Erklärung: Jeder entscheidet selbst, ob Bilder von ihm weitergeschickt werden.
+- Link: [../?via=tutor#foto-weiterschicken](../?via=tutor#foto-weiterschicken)
 
 ### Aufgabe grenze-achten
 
 - Aufgabe: Jona kitzelt Tarek. Tarek ruft Stopp, Jona lacht und macht weiter. Was ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jona darf weitermachen, weil es doch nur ein Spiel ist. – Wenn einer Stopp sagt, ist es kein Spiel mehr.
-  - ✓ Jona muss sofort aufhören, auch wenn er es lustig meint. – Richtig. Ein Stopp gilt immer, auch bei Freunden.
+  - ✗ Jona darf weitermachen, weil es nur ein Spiel ist. – Wenn einer Stopp sagt, ist es kein Spiel mehr.
   - ✗ Jona darf weitermachen, wenn Tarek dabei lacht. – Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
-  - ✗ Jona soll noch einmal fragen, ob Tarek das wirklich meint. – Das Stopp war deutlich. Er muss nicht mehr nachfragen.
+  - ✗ Jona soll noch einmal fragen, ob Tarek das wirklich meint. – Das Stopp war deutlich. Nachfragen ist nicht nötig.
+  - ✓ Jona muss sofort aufhören, auch wenn er es lustig meint. – Richtig. Ein Stopp gilt immer, auch bei Freunden.
 - Lösung: Jona muss sofort aufhören, auch wenn er es lustig meint.
 - Erklärung: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
 - Link: [../?via=tutor#grenze-achten](../?via=tutor#grenze-achten)
+
+### Aufgabe situation-reaktion
+
+- Aufgabe: Ordne jeder Situation die passende Reaktion zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Ein Freund sagt beim Kitzeln Stopp. – Sofort aufhören.; Jemand übergeht dein Nein. – Weggehen und es einer Vertrauensperson erzählen.; Ein Geheimnis macht dir Angst. – Es trotz des Versprechens erzählen.
+- Erklärung: Bei Stopp hört man auf. Bei Übergriffen und Geheimnissen, die Angst machen, holt man Hilfe.
+- Link: [../?via=tutor#situation-reaktion](../?via=tutor#situation-reaktion)
 
 ### Aufgabe hilfe-wofuer
 
 - Aufgabe: Ordne jeder Person oder Stelle zu, wofür sie da ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust und die du kennst.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Beratung für Kinder und Jugendliche.
+- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust und die du kennst.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Beratung für Kinder und Jugendliche.; Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530 – Anonyme Beratung nach Übergriffen, kostenlos.
 - Erklärung: Es gibt Hilfe in der Nähe und anonym am Telefon.
 - Link: [../?via=tutor#hilfe-wofuer](../?via=tutor#hilfe-wofuer)

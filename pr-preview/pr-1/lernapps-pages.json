@@ -44,6 +44,34 @@
       "competencies": [
         "menstruationszyklus"
       ]
+    },
+    {
+      "path": "kind-entsteht/befruchtung/",
+      "title": "Von der Eizelle zum Kind",
+      "competencies": [
+        "befruchtung"
+      ]
+    },
+    {
+      "path": "kind-entsteht/schwangerschaft/",
+      "title": "Wie das Kind im Bauch wächst",
+      "competencies": [
+        "schwangerschaft-und-geburt"
+      ]
+    },
+    {
+      "path": "kind-entsteht/geburt-schutz/",
+      "title": "Geburt und Schutz in der Schwangerschaft",
+      "competencies": [
+        "schwangerschaft-und-geburt"
+      ]
+    },
+    {
+      "path": "kind-entsteht/verhuetung/",
+      "title": "Verhütung",
+      "competencies": [
+        "verhuetung"
+      ]
     }
   ]
 }
