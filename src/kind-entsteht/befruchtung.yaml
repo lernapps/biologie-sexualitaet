@@ -75,7 +75,7 @@ blocks:
           - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
       - type: text
         text: |
-          Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. In der ersten Woche nach der Befruchtung nistet sie sich in der dicken Schleimhaut der Gebärmutter ein. Dort wächst sie weiter, und die Frau ist schwanger.
+          Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. Etwa eine Woche nach der Befruchtung beginnt sie, sich in der dicken Schleimhaut der Gebärmutter einzunisten. Dort wächst sie weiter, und die Frau ist schwanger.
   - type: section
     id: merke
     title: Merke

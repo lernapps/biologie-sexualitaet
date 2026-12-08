@@ -121,7 +121,7 @@ blocks:
             info: Es ist noch lange nicht fertig. Das Gewicht steigt danach stark.
           - text: Ja, denn 1000 Gramm sind mehr als die Hälfte von 1500.
             correct: false
-            info: Das Geburtsgewicht liegt bei 3000 bis 4000 Gramm, nicht bei 2000.
+            info: Die Rechnung stimmt nur mit einem falschen Geburtsgewicht. Es liegt bei 3000 bis 4000 Gramm.
           - text: Nein, denn das Kind wiegt erst nach der Geburt etwas.
             correct: false
             info: Auch im Bauch hat das Kind schon ein Gewicht.
