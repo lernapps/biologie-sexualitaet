@@ -56,6 +56,37 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
 
 **Ungeprüft:** Eizellgröße und Spermienlänge (keine Quelle gelesen), Einnistungstag, Folsäure/Impfungen, Fruchtwasser, Erdbeere als Größenvergleich (Quelle nennt Weintraube, Aprikose, Honigmelone, Blumenkohl, Mohnsamen), Kaiserschnitt, Sexting, Präventionsbotschaften „Mein Körper gehört mir“, Median 28.
 
+**Bilderliste (Recherche, Metadaten der Dateiseiten laut Wikimedia-API; Bilder noch NICHT gesichtet, Lizenz auf der Dateiseite vor dem Einbau erneut prüfen):**
+
+| Seite | Datei (commons.wikimedia.org/wiki/File:…) | Urheber · Lizenz | Hinweis |
+|---|---|---|---|
+| befruchtung | Human sperm under microscope.jpg | Prof. Ideal · CC0 | Spermien (Mikrofoto), 8000×6000; Maßstab fehlt, Eignung offen |
+| befruchtung | Sea urchin fertilization.jpg | Chiara.gambardella · CC BY 4.0 | Seeigel-Eier befruchtet; nur Ersatz für menschliche Eizelle (Tier, sagen wir im Bildtext) |
+| befruchtung | Paracentrotus lividus cleavage stadia.jpg | Laurent Formery u. a. · CC BY 4.0 | Eizelle, 2, 4, 8 Zellen (Seeigel), 1282 px |
+| befruchtung | Human Blastocyst (NIH BioArt 209 - 630577).png | NIAID/Ryan Kissinger · gemeinfrei | Schema der Blastozyste |
+| schwangerschaft | Poppyseed macro.jpg | Theeprion · CC BY 4.0 | Mohnsamen (Größenvergleich) |
+| schwangerschaft | Raspberries (251456599).jpeg | Paul Zucker · CC BY 3.0 | Himbeere |
+| schwangerschaft | Lemon Grey 2252546.jpg | ulleo · CC0 | Zitrone |
+| schwangerschaft | Cantaloupe cut and whole.jpg | Atomicbre · CC BY 3.0 | Melone (zwei Motive) |
+| verhuetung | Plaquettes de pilule.jpg | Ceridwen · CC BY-SA 2.0 fr | Pillenpackungen |
+| verhuetung | Condom pack 2 1000pxw.jpg | Anka Grzywacz · CC BY 2.5 pl | nur 1000 px (unter 1200): wahrscheinlich nicht |
+
+**Lücken:** Mikrofoto Eizelle mit Spermien (Säuger/Mensch), Zygote bis Blastozyste als Foto, Embryo/Fötus-Zeichnung, Erdbeere/Orange/Wassermelone als Einzelmotiv, ungeöffnete Kondompackung ≥ 1200 px, Spirale, Hygiene-Gegenstände (Seife, Zahnbürste, Handtuch, Binde, Tampon, Tasse), Hautbakterien (REM), Pubertät (Haar, Haut), Geschlechtsorgane. Wikimedia drosselte (429); Wellcome, CDC, NIH BioArt, Servier, BHL, Klexikon-Bilder sind noch nicht abgefragt. Verworfen: Bilder von Menschen/Körperteilen, „Spermium.png“ (unklare Lizenz), Videos.
+
+**Selbst zeichnen (Fable-Agent, CC BY-SA 4.0, Urheber Oliver Jägle):** Figuren (Gruppe von Jugendlichen), Pubertätsveränderungen als Schema, weibliche und männliche Geschlechtsorgane (Seitenschnitt, schematisch), Zykluskalender mit wachsender Schleimhaut, Zeitleiste Befruchtung bis Geburt, Weg der Spermien/Befruchtung, Verhütungsmethoden am Kalender/an der Zeitleiste, Hygiene-Gegenstände als einfache Icons. Der gemeinsame Körperumriss (#410) bleibt neutral und wird hier höchstens als Bezug genutzt.
+
+**Weg zu jeder Kompetenz und Fehlvorstellung, die die Rückmeldung fängt:**
+- `pubertaet`: Figuren zeigen Veränderungen; Lernende ordnen sie Mädchen, Jungen oder beiden zu (Spannen statt feste Zahl). Fängt: „Pubertät beginnt mit 13“, „früh oder spät ist ein Fehler“, „nur Mädchen haben Stimmungsschwankungen“.
+- `hygiene`: Was brauche ich wofür? Zuordnen Gegenstand ↔ Zweck; Händewaschen als Weg der Keime. Fängt: „Seife in die Scheide gehört zur Pflege“, „Deo ersetzt Waschen“.
+- `sexuelle-selbstbestimmung`: Situationen der Figuren; Lernende entscheiden, ob Nähe erwünscht ist, und wählen Ja, Nein, Hilfe holen. Fängt: „Nein ist unhöflich“, „Verwandte dürfen alles“, „schlechte Geheimnisse muss man behalten“. Hilfe: 116 111.
+- `geschlechtsorgane`: beschriften am Schema, Organ ↔ Aufgabe, Weg der Spermien ordnen. Fängt: Vulva/Scheide verwechseln, „Eizellen entstehen jeden Monat neu“.
+- `menstruationszyklus`: am Zykluskalender ablesen, Phasen ordnen, Tage bestimmen. Fängt: „Alle haben den Zyklus gleichzeitig“, „Blutung = Verletzung“, „Eisprung genau am Tag 14“.
+- `befruchtung`: Eizelle und Spermium vergleichen (Größe, Zahl, Beweglichkeit), Weg ordnen. Fängt: „Küssen macht schwanger“, „viele Spermien befruchten“.
+- `schwangerschaft-und-geburt`: Zeitleiste lesen (Größen, Monate), Geburtsphasen ordnen, Schutzmaßnahmen begründen. Fängt: „Das Kind isst mit dem Mund“, „Alkohol in kleinen Mengen ist harmlos“.
+- `verhuetung`: Methode ↔ Wirkort am Kalender (Eisprung, Treffen, Einnistung), nur das Kondom schützt auch vor Infektionen. Fängt: „beim ersten Mal nicht“, „die Pille schützt vor Infektionen“, „nur in der Zyklusmitte“.
+
+**Umfang:** drin: 8 Bausteine in 3 Kapiteln, nur Deutsch, Wortgleichungen nicht nötig, Hormone nur als Wort („Botenstoffe“, kein System, #412), kein Zyklus mit Hormonkurven, keine Verhütungsmethoden im Vergleich, keine Infektionen im Einzelnen, keine Vielfalt-Seite (Kapitel 4, 5 = Welle 2); Vielfalt kommt in Welle 1 als Normalität in Figuren und Sprache vor (inter*, trans* nur nebenbei, ohne Wertung). Zahlen: Zyklus 25-35 Tage, Eizelle etwa 0,1-0,2 mm (ungeprüft). Draußen: Meiose/Chromosomen (#404), Immunsystem (#414). Versuche zum Mitmachen: keiner nötig; Händewaschen als Alltagsversuch (Seife, 20 Sekunden) ohne Sicherheitsrisiko.
+
 **Wie die Lernenden üben (Muster aus `lernapps-exercise-patterns`, Biologie):** benennen/zuordnen mit `labelled-figure` und `matching` (Organe, Verhütungsmethode ↔ Wirkung); Reihenfolge mit `ordering` (Zyklustage, Weg der Spermien, Geburtsphasen; „ordering+“ bei Seiten, die vom Ausbau profitieren); Urteilen mit `true-false` und Begründung in der Rückmeldung (Fehlvorstellungen); Ablesen am Zykluskalender und an der Zeitleiste (Größen, Monate); Fälle der Figuren mit `single-choice` (Ja, Nein, Hilfe holen: erwünschte Nähe oder Übergriff); `number` für Zyklus- und Schwangerschaftsrechnungen (Tage, Wochen). Keine Übung fragt nach dem eigenen Körper, eigenen Erfahrungen oder Gefühlen; immer die Figuren.
 
 ## Explore
@@ -89,13 +120,13 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
