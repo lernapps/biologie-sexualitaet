@@ -23,19 +23,22 @@ blocks:
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
       - type: single-choice
-        id: warum-unterschiedlich
-        text: Die vier Kinder sind fast gleich alt, aber nicht gleich groß. Was ist die beste Erklärung?
+        id: groesse-sagt-nichts
+        text: Mia ist deutlich größer als Tarek. Jona sagt, deshalb sei Mia in der Pubertät schon viel weiter. Was stimmt?
         options:
-          - text: Jedes Kind wächst in seinem eigenen Tempo.
+          - text: Das lässt sich daraus nicht sagen. Wie groß jemand ist, zeigt nicht, wie weit die Pubertät ist.
             correct: true
-            info: Richtig. Der Körper entscheidet selbst, wann er mit der Pubertät beginnt. Das ist bei jedem Kind etwas anders.
-          - text: Die größeren Kinder sind sicher älter.
+            info: Richtig. Die Größe hängt auch von der Familie ab. Die Pubertät hat viele Zeichen, und kein einzelnes verrät, wie weit jemand ist.
+          - text: Ja, wer größer ist, ist immer weiter in der Pubertät.
             correct: false
-            info: Das stimmt hier nicht. Kinder im gleichen Alter können ein bis zwei Köpfe verschieden groß sein.
-          - text: Die kleineren Kinder essen zu wenig.
+            info: So einfach ist es nicht. Zwei gleich alte Kinder können verschieden groß sein, ohne dass eines früher dran ist.
+          - text: Mia ist sicher älter als Tarek.
             correct: false
-            info: Das ist keine Erklärung. Wann der Körper wächst, steuert er selbst. Essen allein entscheidet das nicht.
-        explanation: Wann das Wachsen und die anderen Veränderungen beginnen, ist bei jedem Menschen anders. Früh oder spät ist beides normal.
+            info: Auch das lässt sich nicht sagen. Das Bild zeigt Kinder von 11 und 12 Jahren, die verschieden groß sind.
+          - text: Tarek ist krank, weil er so klein ist.
+            correct: false
+            info: Kleiner zu sein heißt nicht krank zu sein. Jeder Körper wächst in seinem Tempo.
+        explanation: Die Pubertät beginnt bei jedem Menschen zu einer anderen Zeit, und die Größe allein sagt darüber wenig.
   - type: section
     id: erklaerung
     title: Was in der Pubertät passiert
@@ -80,27 +83,27 @@ blocks:
     title: Übung
     blocks:
       - type: multiple-choice
-        id: veraenderungen-sammeln
-        text: Jona, Selin, Mia und Tarek sammeln Veränderungen der Pubertät. Welche gehören dazu?
+        id: jona-berichtigen
+        text: Jona behauptet, in der Pubertät passiere bei allen alles gleichzeitig und in der gleichen Reihenfolge. Welche Aussagen berichtigen ihn?
         options:
-          - text: Der Körper wächst schneller.
+          - text: Jede Veränderung beginnt bei jedem Menschen zu einer anderen Zeit.
             correct: true
-            info: Der Wachstumsschub gehört zur Pubertät, bei Mädchen und bei Jungen.
-          - text: Es gibt mehr Schweiß.
+            info: Richtig. Ob zuerst die Haare wachsen oder zuerst die Stimme tiefer wird, ist bei jedem anders.
+          - text: Einige Veränderungen gibt es nur bei Mädchen oder nur bei Jungen.
             correct: true
-            info: Die Schweißdrüsen arbeiten mehr. Darum wäscht man sich jetzt öfter.
-          - text: Die Stimmung wechselt öfter.
+            info: Richtig. Die erste Regelblutung zum Beispiel gibt es nur bei Mädchen, der Stimmbruch ist bei Jungen deutlicher.
+          - text: Die Pubertät dauert mehrere Jahre, nicht einen Tag.
             correct: true
-            info: Das ist eine seelische Veränderung. Sie kommt bei vielen vor.
-          - text: Man wird von einem Tag auf den anderen erwachsen.
+            info: Richtig. Der Körper verändert sich Schritt für Schritt über viele Monate.
+          - text: Nach einem Jahr ist die Pubertät bei allen vorbei.
             correct: false
-            info: Die Pubertät dauert mehrere Jahre. Der Körper verändert sich Schritt für Schritt.
-        explanation: Zur Pubertät gehören körperliche und seelische Veränderungen. Sie kommen langsam und in jedem Tempo.
+            info: Das stimmt nicht. Sie dauert bei den meisten mehrere Jahre, und die Körperentwicklung ist erst mit etwa 17 Jahren oder später abgeschlossen.
+        explanation: Beginn, Reihenfolge und Tempo sind individuell. Das ist gerade das Normale an der Pubertät.
       - type: true-false
-        id: alter-dreizehn
-        text: Die Pubertät beginnt bei allen Kindern mit 13 Jahren.
+        id: selin-muss-zum-arzt
+        text: Selin ist 13 und merkt noch kaum Veränderungen. Mia sagt, sie müsse zur Ärztin, weil die Pubertät längst begonnen haben müsste. Mia hat recht.
         answer: false
-        explanation: Bei Mädchen beginnt sie meist zwischen 9 und 14, bei Jungen meist zwischen 10 und 14. Ein festes Alter gibt es nicht.
+        explanation: Ein festes Alter für den Beginn gibt es nicht. Bei Mädchen beginnt die Pubertät meist zwischen 9 und 14 Jahren, bei manchen etwas später. Wer sich Sorgen macht, darf trotzdem fragen.
       - type: matching
         id: veraenderung-ursache
         text: Ordne jede Veränderung dem zu, was dahinter steckt.
@@ -117,33 +120,33 @@ blocks:
           - Die Knochen werden weich.
         explanation: Jede Veränderung hat eine Ursache im Körper. Hormone setzen sie in Gang.
       - type: single-choice
-        id: fall-tarek
-        text: Tarek ist 12 und noch kleiner als die meisten aus der 6b. Er macht sich Sorgen. Was stimmt?
+        id: fall-regelblutung
+        text: Mia hatte ihre erste Regelblutung schon. Selin noch nicht, und sie fragt Frau Berg, ob sie zu spät dran ist. Was antwortet Frau Berg?
         options:
-          - text: Bei manchen beginnt die Pubertät später. Das ist normal.
+          - text: Die erste Regelblutung kommt bei jedem Mädchen zu einer anderen Zeit, früher oder später.
             correct: true
-            info: Richtig. Er wächst später, aber nicht weniger. Wenn er sich trotzdem Sorgen macht, kann er mit einer Ärztin oder einem Arzt sprechen.
-          - text: Mit Tarek stimmt etwas nicht.
+            info: Richtig. Der Körper bestimmt den Zeitpunkt. Dass eine Freundin früher dran ist, sagt nichts über Selin.
+          - text: Ja, sie sollte inzwischen auch schon ihre Regelblutung haben.
             correct: false
-            info: Das stimmt nicht. Früh und spät sind beide normal.
-          - text: Er wird nie so groß wie die anderen.
+            info: So ein „sollte“ gibt es nicht. Auch gleich alte Mädchen sind verschieden weit.
+          - text: Die Regelblutung kommt immer genau ein Jahr nach der Freundin.
             correct: false
-            info: Wer später anfängt, holt meist auf. Wie groß jemand am Ende wird, hängt vor allem von der Familie ab.
-        explanation: Die Pubertät hat keinen festen Start. Wer sich Sorgen macht, darf fragen, zum Beispiel Eltern, Lehrkräfte oder die Nummer gegen Kummer, 116 111.
+            info: Auch das stimmt nicht. Die Abstände sind bei jedem Mädchen anders.
+        explanation: Die erste Regelblutung kommt innerhalb von mehreren Jahren Pubertät zu ganz unterschiedlichen Zeiten.
       - type: single-choice
-        id: fall-selin
-        text: Selin ist öfter gereizt und streitet mit ihrer Mutter. Was passt dazu?
+        id: fall-stimmung
+        text: Tarek ist seit Wochen oft traurig oder gereizt und streitet mit seiner Mutter. Jona sagt, das sei nur etwas für Mädchen. Was stimmt?
         options:
-          - text: Das gehört zu den seelischen Veränderungen der Pubertät.
+          - text: Das gehört bei vielen Jungen und Mädchen zur Pubertät. Wenn es ihn sehr belastet, kann Tarek mit jemandem reden.
             correct: true
-            info: Richtig. Die Hormone und der Umbau im Gehirn machen die Stimmung unruhiger. Darüber reden hilft.
-          - text: Selin ist einfach unfreundlich.
+            info: Richtig. Stimmungswechsel kommen bei allen vor. Hilfe gibt es zum Beispiel bei Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
+          - text: Stimmungsschwankungen gibt es nur bei Mädchen.
             correct: false
-            info: Das ist keine gute Erklärung. In der Pubertät ändern sich die Gefühle, ohne dass jemand etwas dafür kann.
-          - text: Das kommt nur bei Mädchen vor.
+            info: Das ist ein Irrtum. Auch bei Jungen ändern sich Hormone und Gefühle.
+          - text: Er muss sich einfach zusammenreißen, dann geht es weg.
             correct: false
-            info: Stimmungswechsel gibt es bei Jungen genauso.
-        explanation: Die Pubertät betrifft Körper und Gefühle. Beides ist normal.
+            info: Zusammenreißen löst es nicht. Reden hilft meist mehr.
+        explanation: Die Pubertät verändert auch die Gefühle, bei Jungen genauso wie bei Mädchen.
   - type: section
     id: ausblick
     title: Und jetzt?

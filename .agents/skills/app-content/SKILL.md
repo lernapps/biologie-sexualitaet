@@ -79,4 +79,4 @@ BIÖG (früher BZgA): loveline.de, familienplanung.de, „Facts about Sex“ (`h
 
 ## Rules learned from mistakes
 
-None yet.
+- Keine triviale Übung (Nachtrag 4): Mindestens die Hälfte je Seite verlangt Anwenden, Erklären oder Deuten; falsche Antworten sind echte Fehlvorstellungen (z. B. „Größe zeigt, wie weit die Pubertät ist“, „ab 13 ist man in der Pubertät“). Entstanden aus einer trivialen Übung in #407. Fragen stellen Figuren, nie den eigenen Körper.
