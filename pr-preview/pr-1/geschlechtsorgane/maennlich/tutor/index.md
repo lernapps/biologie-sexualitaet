@@ -102,11 +102,11 @@ Jetzt sind die weiblichen Geschlechtsorgane dran. Dort liegt vieles innen im Bau
 - Aufgabe: Tarek fragt, warum die Hoden bei Jungen außen am Körper hängen und nicht innen im Bauch. Was vermutest du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Weil Spermienzellen es etwas kühler brauchen als im Bauch. – Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
+  - ✓ Weil Spermienzellen es etwas kühler brauchen. – Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
   - ✗ Weil die Hoden im Bauch zu wenig Platz hätten. – Platz im Bauch gäbe es. Der Grund ist die Wärme.
   - ✗ Weil die Hoden dort besser vor Kälte geschützt sind. – Es ist genau umgekehrt. Sie brauchen es etwas kühler.
-  - ✗ Weil sie so leichter wachsen können. – Das Wachsen hängt nicht vom Platz ab. Entscheidend ist die Temperatur.
-- Lösung: Weil Spermienzellen es etwas kühler brauchen als im Bauch.
+  - ✗ Weil sie dort mehr Platz zum Wachsen haben. – Das Wachsen hängt nicht vom Platz ab. Entscheidend ist die Temperatur.
+- Lösung: Weil Spermienzellen es etwas kühler brauchen.
 - Erklärung: Spermienzellen entstehen am besten bei einer Temperatur, die etwas unter der Körperwärme liegt.
 - Link: [../?via=tutor#hoden-aussen](../?via=tutor#hoden-aussen)
 
@@ -145,9 +145,9 @@ Jetzt sind die weiblichen Geschlechtsorgane dran. Dort liegt vieles innen im Bau
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das stimmt, nach vielen Spermienzellen ist der Vorrat leer. – Das ist ein Irrtum. Der Vorrat wird nicht aufgebraucht.
-  - ✓ Das stimmt nicht, die Hoden bilden ab der Pubertät ständig neue. – Richtig. Im Nebenhoden warten sie, und im Hoden entstehen laufend neue.
+  - ✓ Nein, die Hoden bilden ab der Pubertät ständig neue. – Richtig. Im Nebenhoden warten sie, und im Hoden entstehen laufend neue.
   - ✗ Das stimmt nicht, denn die Prostata füllt sie wieder auf. – Die Prostata bildet nur Flüssigkeit. Die Spermienzellen kommen aus den Hoden.
-  - ✗ Das stimmt nur bei Jungen, die noch wachsen. – Das hat nichts mit dem Wachsen zu tun.
-- Lösung: Das stimmt nicht, die Hoden bilden ab der Pubertät ständig neue.
+  - ✗ Das stimmt nur, solange ein Junge noch wächst. – Das hat nichts mit dem Wachsen zu tun.
+- Lösung: Nein, die Hoden bilden ab der Pubertät ständig neue.
 - Erklärung: Spermienzellen werden ab der Pubertät laufend neu gebildet.
 - Link: [../?via=tutor#fall-aufgebraucht](../?via=tutor#fall-aufgebraucht)

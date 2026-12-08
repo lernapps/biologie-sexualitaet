@@ -104,9 +104,9 @@ Die dritte Frage aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Ve
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Bakterien auf der Haut zersetzen den Schweiß. – Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
-  - ✗ Der Schweiß wird in der Luft sauer. – Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
-  - ✗ Der Körper gibt dabei Giftstoffe ab. – Schweiß ist kein Gift. Er kühlt den Körper.
-  - ✗ Der Schweiß vermischt sich mit Staub. – Staub macht keinen Geruch. Es sind die Bakterien.
+  - ✗ Der Schweiß wird in der Luft schnell sauer. – Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
+  - ✗ Der Körper scheidet dabei Giftstoffe aus. – Schweiß ist kein Gift. Er kühlt den Körper.
+  - ✗ Der Schweiß vermischt sich mit Staub und Dreck. – Staub macht keinen Geruch. Es sind die Bakterien.
 - Lösung: Bakterien auf der Haut zersetzen den Schweiß.
 - Erklärung: Bakterien auf der Haut zersetzen den Schweiß. Dabei entsteht der Geruch.
 - Link: [../?via=tutor#schweissgeruch](../?via=tutor#schweissgeruch)
@@ -132,11 +132,11 @@ Die dritte Frage aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Ve
 - Aufgabe: Tarek riecht nach dem Sport. Er sprüht viel Deo auf, duscht aber nicht. Warum ist das keine gute Lösung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Deo deckt den Geruch nur zu, der Schweiß bleibt auf der Haut. – Richtig. Erst Waschen entfernt Schweiß und Bakterien.
-  - ✗ Deo macht die Haut dauerhaft fettig. – Deo macht die Haut nicht dauerhaft fettig. Der Grund ist ein anderer.
+  - ✓ Deo deckt den Geruch nur zu, Waschen fehlt. – Richtig. Erst Waschen entfernt Schweiß und Bakterien.
+  - ✗ Deo macht die Haut dauerhaft sehr fettig. – Deo macht die Haut nicht dauerhaft fettig. Der Grund ist ein anderer.
   - ✗ Deo darf man nur in der Pubertät nicht benutzen. – Deo darf man auch in der Pubertät benutzen, am besten nach dem Waschen.
-  - ✗ Deo wirkt nur bei Mädchen. – Deo wirkt bei allen. Nur Waschen fehlt hier.
-- Lösung: Deo deckt den Geruch nur zu, der Schweiß bleibt auf der Haut.
+  - ✗ Deo wirkt nur bei Mädchen, nicht bei Jungen. – Deo wirkt bei allen. Nur Waschen fehlt hier.
+- Lösung: Deo deckt den Geruch nur zu, Waschen fehlt.
 - Erklärung: Deo mindert Geruch. Waschen reinigt die Haut.
 - Link: [../?via=tutor#fall-deo](../?via=tutor#fall-deo)
 
@@ -145,11 +145,11 @@ Die dritte Frage aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Ve
 - Aufgabe: Selin fragt, ob sie sich innen in der Scheide mit Seife waschen soll. Was antwortet Frau Berg?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, einmal pro Woche mit milder Seife. – Seife innen stört den Schutz der Scheide. Auch milde Seife nicht.
+  - ✗ Ja, einmal pro Woche mit milder Seife und Wasser. – Seife innen stört den Schutz der Scheide. Auch milde Seife nicht.
   - ✗ Ja, mit einer Spülung nach der Regelblutung. – Spülungen sind überflüssig, denn die Scheide reinigt sich selbst.
-  - ✓ Nein, außen reicht lauwarmes Wasser, innen reinigt sie sich selbst. – Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
-  - ✗ Nein, aber ein Intimspray hilft gegen Geruch. – Sprays können die Haut reizen. Sie sind nicht nötig.
-- Lösung: Nein, außen reicht lauwarmes Wasser, innen reinigt sie sich selbst.
+  - ✓ Nein, außen reicht Wasser, innen reinigt sie sich. – Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
+  - ✗ Nein, aber ein Intimspray hilft gegen den Geruch. – Sprays können die Haut reizen. Sie sind nicht nötig.
+- Lösung: Nein, außen reicht Wasser, innen reinigt sie sich.
 - Erklärung: Die Scheide braucht innen keine Pflege. Außen genügt Wasser.
 - Link: [../?via=tutor#fall-scheide](../?via=tutor#fall-scheide)
 

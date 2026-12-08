@@ -119,10 +119,10 @@ Damit sind alle Zettel dieses Kapitels beantwortet. Später lernst du mehr: Horm
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Pille wirkt im Blut, das Kondom bleibt an der Haut. – Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
-  - ✓ Das Kondom verhindert den Kontakt mit Körperflüssigkeiten und Schleimhaut. – Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
-  - ✗ Das Kondom tötet alle Krankheitserreger ab. – Es tötet keine Erreger. Es hält sie nur zurück.
+  - ✓ Es verhindert den Kontakt mit Körperflüssigkeiten. – Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
+  - ✗ Das Kondom tötet alle Krankheitserreger sofort ab. – Es tötet keine Erreger. Es hält sie nur zurück.
   - ✗ Die Pille ist zu schwach, um Erreger zu stoppen. – Es geht nicht um Stärke. Die Pille wirkt auf den Eisprung, nicht auf Erreger.
-- Lösung: Das Kondom verhindert den Kontakt mit Körperflüssigkeiten und Schleimhaut.
+- Lösung: Es verhindert den Kontakt mit Körperflüssigkeiten.
 - Erklärung: Das Kondom verhindert den Kontakt, über den Erreger übertragen werden. Die Pille wirkt nur auf den Eisprung.
 - Link: [../?via=tutor#kondom-infektion](../?via=tutor#kondom-infektion)
 
@@ -133,9 +133,9 @@ Damit sind alle Zettel dieses Kapitels beantwortet. Später lernst du mehr: Horm
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Das stimmt, denn der Körper ist noch nicht so weit. – Man weiß nicht, wann der erste Eisprung kommt. Er kann schon da sein.
   - ✗ Das stimmt nur, wenn es vor der ersten Regelblutung ist. – Der erste Eisprung kommt oft vor der ersten Regelblutung. Dann ist man schon fruchtbar.
-  - ✓ Das stimmt nicht, auch beim ersten Mal kann eine Schwangerschaft entstehen. – Richtig. Sobald der erste Eisprung da war, kann eine Eizelle befruchtet werden.
-  - ✗ Das stimmt nur an den Tagen mit Blutung. – Spermienzellen leben bis zu 5 Tage. Auch dann kann eine Schwangerschaft entstehen.
-- Lösung: Das stimmt nicht, auch beim ersten Mal kann eine Schwangerschaft entstehen.
+  - ✓ Nein, auch beim ersten Mal kann man schwanger werden. – Richtig. Sobald der erste Eisprung da war, kann eine Eizelle befruchtet werden.
+  - ✗ Das stimmt nur an den Tagen mit Regelblutung. – Spermienzellen leben bis zu 5 Tage. Auch dann kann eine Schwangerschaft entstehen.
+- Lösung: Nein, auch beim ersten Mal kann man schwanger werden.
 - Erklärung: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
 - Link: [../?via=tutor#fall-erstes-mal](../?via=tutor#fall-erstes-mal)
 

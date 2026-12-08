@@ -142,9 +142,9 @@ Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwo
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Tarek es nicht will.
   - ✗ Ja, weil Jona das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Tarek.
-  - ✓ Nein, nur Tarek entscheidet, ob andere das Foto sehen dürfen. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
+  - ✓ Nein, nur Tarek entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
   - ✗ Ja, wenn er Tarek vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht. Tarek muss ausdrücklich Ja sagen dürfen.
-- Lösung: Nein, nur Tarek entscheidet, ob andere das Foto sehen dürfen.
+- Lösung: Nein, nur Tarek entscheidet, wer das Foto sieht.
 - Erklärung: Jeder entscheidet selbst, ob Bilder von ihm weitergeschickt werden.
 - Link: [../?via=tutor#foto-weiterschicken](../?via=tutor#foto-weiterschicken)
 

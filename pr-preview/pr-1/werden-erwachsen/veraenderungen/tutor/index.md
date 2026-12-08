@@ -105,10 +105,10 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 - Aufgabe: Lena und Karim sind beide 11. Lena ist 1,55 m groß und merkt nichts. Karim ist 1,40 m groß, schwitzt stärker und hat Pickel. Wer ist weiter in der Pubertät?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lena, denn wer größer ist, ist meist weiter. – Die Größe sagt das nicht. Sie hängt auch von der Familie ab.
-  - ✗ Beide gleich weit, denn sie sind gleich alt. – Gleich alt heißt nicht gleich weit.
+  - ✗ Lena, denn wer größer ist, ist meist weiter in der Pubertät. – Die Größe sagt das nicht. Sie hängt auch von der Familie ab.
+  - ✗ Beide gleich weit, denn sie sind beide genau gleich alt. – Gleich alt heißt nicht gleich weit.
   - ✓ Karim, denn bei ihm sind Zeichen der Pubertät zu sehen. – Richtig. Schweiß und Pickel sind Zeichen. Die Größe allein sagt wenig.
-  - ✗ Keiner, denn die Pubertät fängt erst mit 12 an. – Ein festes Alter gibt es nicht.
+  - ✗ Keiner, denn die Pubertät fängt erst mit 12 Jahren an. – Ein festes Alter gibt es nicht.
 - Lösung: Karim, denn bei ihm sind Zeichen der Pubertät zu sehen.
 - Erklärung: Man erkennt es an den Zeichen, nicht an Alter oder Größe.
 - Link: [../?via=tutor#groesse-sagt-nichts](../?via=tutor#groesse-sagt-nichts)
@@ -163,10 +163,10 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 - Aufgabe: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das kommt vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist ein eigener Grund.
+  - ✗ Das kommt nur vom vielen Handy, nicht von der Pubertät. – Die Pubertät ist ein eigener Grund.
   - ✓ Das gehört oft zur Pubertät, und Reden mit jemandem hilft. – Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
-  - ✗ Das gibt es nur bei Mädchen, bei Jungen nicht. – Auch bei Jungen ändern sich Hormone und Gefühle.
-  - ✗ Das geht weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es meist nicht. Reden hilft mehr.
+  - ✗ Das gibt es nur bei Mädchen, aber nicht bei Jungen. – Auch bei Jungen ändern sich Hormone und Gefühle.
+  - ✗ Das geht von allein weg, wenn er sich einfach zusammenreißt. – Zusammenreißen löst es meist nicht. Reden hilft mehr.
 - Lösung: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
 - Erklärung: Die Pubertät verändert die Gefühle bei Jungen wie bei Mädchen.
 - Link: [../?via=tutor#fall-stimmung](../?via=tutor#fall-stimmung)

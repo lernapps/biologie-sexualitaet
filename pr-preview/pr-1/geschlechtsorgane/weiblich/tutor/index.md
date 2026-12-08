@@ -113,8 +113,8 @@ Die nächste Frage lautet: „Was ist die Periode, und ist Bluten schlimm?“ Da
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Eierstöcke gibt es zweimal, die Gebärmutter nur einmal. – Richtig. Links und rechts liegt je ein Eierstock, die Gebärmutter ist einzeln.
   - ✗ Die Gebärmutter gibt es zweimal, die Eierstöcke nur einmal. – Es ist genau umgekehrt. Die Gebärmutter ist in der Mitte und einzeln.
-  - ✗ Alle Organe gibt es nur einmal. – Eierstöcke und Eileiter gibt es links und rechts.
-  - ✗ Alle Organe gibt es zweimal. – Gebärmutter und Scheide gibt es nur einmal.
+  - ✗ Alle Organe im Bild gibt es nur ein einziges Mal. – Eierstöcke und Eileiter gibt es links und rechts.
+  - ✗ Alle Organe im Bild gibt es genau zweimal, links und rechts. – Gebärmutter und Scheide gibt es nur einmal.
 - Lösung: Die Eierstöcke gibt es zweimal, die Gebärmutter nur einmal.
 - Erklärung: Eierstöcke und Eileiter liegen paarweise links und rechts. Gebärmutter und Scheide gibt es nur einmal.
 - Link: [../?via=tutor#paare](../?via=tutor#paare)

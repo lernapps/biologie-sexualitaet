@@ -117,11 +117,11 @@ Selin fragt weiter: „Wie kommt das Kind wieder heraus, und was darf Tante Ayli
 - Aufgabe: Selins Tante Aylin ist schwanger. Wie bekommt ihr Kind im Bauch Nahrung und Sauerstoff?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es schluckt das Essen, das Aylin isst. – Das Kind isst nicht selbst. Die Nährstoffe kommen über das Blut.
+  - ✗ Es schluckt über den Mund das Essen, das Aylin isst. – Das Kind isst nicht selbst. Die Nährstoffe kommen über das Blut.
   - ✗ Es atmet über die Nase die Luft in der Fruchtblase. – In der Fruchtblase atmet es nicht. Der Sauerstoff kommt aus dem Blut.
-  - ✓ Es bekommt beides über Plazenta und Nabelschnur aus dem Blut der Mutter. – Richtig. Die Plazenta verbindet das Kind mit dem Blut der Mutter.
-  - ✗ Es braucht bis zur Geburt keine Nahrung. – Es braucht Nährstoffe, um zu wachsen. Sie kommen durch die Nabelschnur.
-- Lösung: Es bekommt beides über Plazenta und Nabelschnur aus dem Blut der Mutter.
+  - ✓ Es bekommt beides über Plazenta und Nabelschnur. – Richtig. Die Plazenta verbindet das Kind mit dem Blut der Mutter.
+  - ✗ Es braucht bis zur Geburt noch keine Nahrung. – Es braucht Nährstoffe, um zu wachsen. Sie kommen durch die Nabelschnur.
+- Lösung: Es bekommt beides über Plazenta und Nabelschnur.
 - Erklärung: Plazenta und Nabelschnur versorgen das Kind mit Sauerstoff und Nährstoffen.
 - Link: [../?via=tutor#versorgung](../?via=tutor#versorgung)
 

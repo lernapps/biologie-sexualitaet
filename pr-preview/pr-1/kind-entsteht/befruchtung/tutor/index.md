@@ -95,10 +95,10 @@ Die nächste Frage aus der Fragenbox lautet: „Wie groß ist das Baby nach drei
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Die Eizelle, denn sie ist rund und groß. – Rund und groß heißt nicht beweglich. Die Eizelle wird vom Eileiter weitertransportiert.
-  - ✓ Die Spermienzelle, denn sie hat einen Schwanz zum Schwimmen. – Richtig. Der Schwanz treibt sie an, die Eizelle hat keinen.
+  - ✓ Die Spermienzelle, sie hat einen Schwanz. – Richtig. Der Schwanz treibt sie an, die Eizelle hat keinen.
   - ✗ Beide, denn beide liegen im Bild nebeneinander. – Dass sie nebeneinander gezeichnet sind, sagt nichts darüber. Die Eizelle hat keinen Antrieb.
-  - ✗ Keine, beide werden nur getragen. – Die Spermienzelle schwimmt selbst, deshalb hat sie einen Schwanz.
-- Lösung: Die Spermienzelle, denn sie hat einen Schwanz zum Schwimmen.
+  - ✗ Keine von beiden, beide werden nur getragen. – Die Spermienzelle schwimmt selbst, deshalb hat sie einen Schwanz.
+- Lösung: Die Spermienzelle, sie hat einen Schwanz.
 - Erklärung: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle bewegt sich nicht selbst.
 - Link: [../?via=tutor#wer-schwimmt](../?via=tutor#wer-schwimmt)
 
@@ -133,10 +133,10 @@ Die nächste Frage aus der Fragenbox lautet: „Wie groß ist das Baby nach drei
 - Aufgabe: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das stimmt, denn beim Küssen gelangen Spermienzellen in den Körper. – Beim Küssen gelangen keine Spermienzellen in die Scheide.
-  - ✓ Das stimmt nicht. Eine Schwangerschaft braucht Spermienzellen in der Scheide. – Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
-  - ✗ Das stimmt nicht, weil beim Küssen die Eizelle nicht reift. – Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
-  - ✗ Das stimmt nur, wenn man sich lange küsst. – Auch langes Küssen reicht nicht.
-- Lösung: Das stimmt nicht. Eine Schwangerschaft braucht Spermienzellen in der Scheide.
+  - ✗ Ja, denn beim Küssen gelangen Spermienzellen in den Körper. – Beim Küssen gelangen keine Spermienzellen in die Scheide.
+  - ✓ Nein. Dafür müssen Spermienzellen in die Scheide gelangen. – Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
+  - ✗ Nein, weil beim Küssen die Eizelle nicht reift. – Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
+  - ✗ Das stimmt nur, wenn man sich sehr lange küsst. – Auch langes Küssen reicht nicht.
+- Lösung: Nein. Dafür müssen Spermienzellen in die Scheide gelangen.
 - Erklärung: Zur Befruchtung muss eine Spermienzelle zur Eizelle gelangen. Das geschieht beim Küssen nicht.
 - Link: [../?via=tutor#kuessen](../?via=tutor#kuessen)

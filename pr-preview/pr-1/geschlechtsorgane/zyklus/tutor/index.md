@@ -122,7 +122,7 @@ Die nächste Frage aus der Fragenbox beginnt das nächste Kapitel: „Wie kommt 
   - ✗ An Tag 3, denn da beginnt der Zyklus. – An Tag 3 ist noch die Blutung. Der Eisprung kommt erst später.
   - ✓ Ungefähr an Tag 14, in der Mitte des Zyklus. – Richtig. Bei 28 Tagen liegt er etwa in der Mitte, kann aber ein paar Tage früher oder später kommen.
   - ✗ Ungefähr an Tag 28, am Ende des Zyklus. – Am Ende des Zyklus wird die Schleimhaut abgestoßen.
-  - ✗ Immer genau an Tag 14. – Auch bei 28 Tagen kann der Eisprung ein paar Tage früher oder später sein.
+  - ✗ Immer genau an Tag 14, nie früher oder später. – Auch bei 28 Tagen kann der Eisprung ein paar Tage früher oder später sein.
 - Lösung: Ungefähr an Tag 14, in der Mitte des Zyklus.
 - Erklärung: Der Eisprung liegt ungefähr in der Mitte des Zyklus, aber nicht bei jedem Zyklus am selben Tag.
 - Link: [../?via=tutor#kalender-deuten](../?via=tutor#kalender-deuten)

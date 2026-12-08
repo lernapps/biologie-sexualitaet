@@ -95,9 +95,9 @@ Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie trinkt das Glas, denn so wenig schadet nicht. – Auch wenig Alkohol gelangt zum Kind. Es gibt keine Menge, die sicher unbedenklich ist.
   - ✗ Sie nippt nur kurz, denn dann merkt das Kind es kaum. – Auch ein Nippen bringt Alkohol ins Blut und über die Plazenta zum Kind.
-  - ✓ Sie trinkt keinen Alkohol, weil er über die Plazenta zum Kind gelangt. – Richtig. Das Kind hat dann denselben Alkoholspiegel wie die Mutter.
+  - ✓ Sie trinkt keinen, weil Alkohol zum Kind gelangt. – Richtig. Das Kind hat dann denselben Alkoholspiegel wie die Mutter.
   - ✗ Sie trinkt ihn nur im ersten Monat nicht, danach geht es. – In der ganzen Schwangerschaft sollte sie auf Alkohol verzichten.
-- Lösung: Sie trinkt keinen Alkohol, weil er über die Plazenta zum Kind gelangt.
+- Lösung: Sie trinkt keinen, weil Alkohol zum Kind gelangt.
 - Erklärung: Alkohol gelangt über Plazenta und Nabelschnur zum Kind. Darum verzichten Schwangere ganz darauf.
 - Link: [../?via=tutor#fall-wein](../?via=tutor#fall-wein)
 
@@ -128,10 +128,10 @@ Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Rezeptfreie Tabletten sind immer harmlos, sie nimmt eine. – Auch rezeptfreie Medikamente können dem Kind schaden.
-  - ✓ Sie fragt vorher in der Apotheke oder bei der Ärztin, ob sie passen. – Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
+  - ✓ Sie fragt vorher in der Apotheke, ob sie passen. – Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
   - ✗ Sie nimmt eine halbe, dann ist es nur halb so schlimm. – Auch eine halbe Tablette kann zum Kind gelangen. Der Rat bleibt, erst zu fragen.
   - ✗ Sie wartet, bis das Kind geboren ist, und hält Schmerzen aus. – Das muss sie nicht. Eine Ärztin kann sagen, was erlaubt ist.
-- Lösung: Sie fragt vorher in der Apotheke oder bei der Ärztin, ob sie passen.
+- Lösung: Sie fragt vorher in der Apotheke, ob sie passen.
 - Erklärung: Medikamente nur nach Rücksprache, auch wenn sie rezeptfrei sind.
 - Link: [../?via=tutor#fall-tabletten](../?via=tutor#fall-tabletten)
 
