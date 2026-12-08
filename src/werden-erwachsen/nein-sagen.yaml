@@ -64,7 +64,7 @@ blocks:
     blocks:
       - type: multiple-choice
         id: uebergriff-erkennen
-        text: Welche Situationen sind Übergriffe?
+        text: Welche Situationen sind Übergriffe? Mehrere Antworten sind richtig.
         options:
           - text: Mia lässt sich von ihrer Freundin umarmen, sagt später „heute nicht mehr“, und die Freundin hört auf.
             correct: false
@@ -124,7 +124,7 @@ blocks:
         explanation: Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
       - type: multiple-choice
         id: erster-hilft-nicht
-        text: Mia erzählt ihrer Lehrerin, dass ihr Cousin sie gegen ihren Willen festgehalten hat. Die Lehrerin sagt, das sei bestimmt nur Spaß gewesen. Mia fühlt sich weiter unwohl. Was kann sie als Nächstes tun?
+        text: Mia erzählt ihrer Lehrerin, dass ihr Cousin sie gegen ihren Willen festgehalten hat. Die Lehrerin sagt, das sei bestimmt nur Spaß gewesen. Mia fühlt sich weiter unwohl. Was kann sie als Nächstes tun? Mehrere Antworten sind richtig.
         options:
           - text: Sie erzählt es einer anderen Person, der sie vertraut, zum Beispiel ihren Eltern.
             correct: true

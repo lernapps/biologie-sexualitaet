@@ -82,7 +82,7 @@ blocks:
         explanation: Zuerst öffnet sich der Muttermund, dann wird das Kind geboren, zuletzt kommt die Plazenta als Nachgeburt.
       - type: multiple-choice
         id: fakten-erkennen
-        text: Welche Aussagen sind Fakten und keine Wertungen?
+        text: Welche Aussagen sind Fakten und keine Wertungen? Mehrere Antworten sind richtig.
         options:
           - text: Alkohol gelangt über die Plazenta zum Kind.
             correct: true

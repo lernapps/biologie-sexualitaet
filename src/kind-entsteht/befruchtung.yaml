@@ -120,7 +120,7 @@ blocks:
         explanation: Spermienzellen leben bis zu 5 Tage, die Eizelle nur 12 bis 24 Stunden.
       - type: multiple-choice
         id: befruchtung-aussagen
-        text: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig?
+        text: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig? Mehrere Antworten sind richtig.
         options:
           - text: Die befruchtete Eizelle nistet sich noch im Eileiter ein.
             correct: false

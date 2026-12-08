@@ -113,7 +113,7 @@ blocks:
         explanation: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen.
       - type: multiple-choice
         id: fall-deo
-        text: Jona hat nach dem Fußball Deo benutzt, riecht aber nach einer Stunde wieder nach Schweiß. Was kann der Grund sein?
+        text: Jona hat nach dem Fußball Deo benutzt, riecht aber nach einer Stunde wieder nach Schweiß. Was kann der Grund sein? Mehrere Antworten sind richtig.
         options:
           - text: Sein Körper bildet nach dem Duschen sofort neuen Schweißgeruch.
             correct: false

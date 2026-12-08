@@ -139,6 +139,33 @@ Ursachen laut Prüfern: (1) Fall mit Person ist oft nur Format: Die Behauptung d
 
 **Wie die Lernenden üben (Muster aus `lernapps-exercise-patterns`, Biologie):** benennen/zuordnen mit `labelled-figure` und `matching` (Organe, Verhütungsmethode ↔ Wirkung); Reihenfolge mit `ordering` (Zyklustage, Weg der Spermien, Geburtsphasen; „ordering+“ bei Seiten, die vom Ausbau profitieren); Urteilen mit `true-false` und Begründung in der Rückmeldung (Fehlvorstellungen); Ablesen am Zykluskalender und an der Zeitleiste (Größen, Monate); Fälle der Figuren mit `single-choice` (Ja, Nein, Hilfe holen: erwünschte Nähe oder Übergriff); `number` für Zyklus- und Schwangerschaftsrechnungen (Tage, Wochen). Keine Übung fragt nach dem eigenen Körper, eigenen Erfahrungen oder Gefühlen; immer die Figuren.
 
+
+### Messung Runde 4 (nach der tiefen Umschreibung, Weg A)
+
+Zwei Prüfer, 48 Übungen, Prüfauftrag „Anspruch der Übungen“ wörtlich. Zahlen je Seite: Übungen / mehr als Wiedergabe (Lernende, streng gezählt; Fachprüfer, nominell) / durch Raten lösbar (Lernende) / ohne Seite lösbar (Lernende):
+
+| Seite | Übungen | Lernende: mehr als Wiedergabe | Fachprüfer: nominell II/III | erratbar | ohne Seite |
+|---|---|---|---|---|---|
+| veraenderungen | 4 | 2 (50 %) | 3 (75 %) | 3 | 4 |
+| koerperpflege | 5 | 2 (40 %) | 3 (60 %) | 3 | 4 |
+| nein-sagen | 5 | 5 (100 %) | 5 (100 %) | 5 | 5 |
+| maennlich | 5 | 2 (40 %) | 2 (40 %) | 0 | 0 |
+| weiblich | 5 | 1 (20 %) | 1 (20 %) | 3 | 3 |
+| zyklus | 6 | 3 (50 %) | 5 (83 %) | 5 | 5 |
+| befruchtung | 4 | 1 (25 %) | 1 (25 %) | 3 | 3 |
+| schwangerschaft | 5 | 2 (40 %) | 2 (40 %) | 4 | 4 |
+| geburt-schutz | 5 | 2 (40 %) | 3 (60 %) | 4 | 4 |
+| verhuetung | 4 | 1 (25 %) | 2 (50 %) | 2 | 2 |
+| gesamt | 48 | 21 (44 %) | 27 (56 %) | 32 (67 %) | 34 (71 %) |
+
+Ziel (mindestens die Hälfte je Seite mehr als Wiedergabe, keine erratbar, keine ohne Seite lösbar) verfehlt: alle Seiten außer in Teilen veraenderungen und zyklus. Als wirklich nicht trivial gelten beide Prüfern etwa 7 bis 15 von 48 (z. B. samenleiter-fall, zwei-faelle, zunahme-pro-woche, tampon-wechsel, eisprung-tag, fall-erstes-mal, hoden-aussen).
+
+Ursachen (beide Prüfer): (1) Behauptungsmuster: in 9 bis 11 Übungen irrt, wer im Fragetext etwas behauptet (Mia, Selin „hat gehört“, Cousine, Lehrerin), die richtige Option widerspricht; (2) die richtige Option ist in 13 von 21 Einzelfragen die längste oder gleich lang wie die längste, trägt ein Wort aus der Frage oder ist als Einzige vorsichtig formuliert; (3) das Kriterium steht im Fragetext („Lass los“, „seit Wochen“, „rechten Eierstock“); (4) Reihenfolge- und Zuordnungsübungen sind Wiedergabe mit Wortankern; (5) Probieren wird belohnt: nach jeder falschen Wahl nennt die App alle Gründe.
+
+Behoben nach der Messung: Fachangaben (Pubertät Mädchen meist 8 bis 14, Jungen 10 bis 14, später möglich, Ärztin bei Sorgen; Brustschwellung „bei vielen Jungen“, oft nach Monaten; Beratung „in der Regel“ vertraulich, bei Gefahr darf sie Hilfe holen; Schutzalter-Fall Jana 22; Selin 12; Zyklus-Tage 15 bis 28 für „Schleimhaut dick“; Tampon-Beispielzahl 13; Hinweis „Mehrere Antworten sind richtig“).
+
+Quellenlage Schweigepflicht-Ausnahme: § 4 KKG nur über buzer.de vom Fachprüfer geöffnet (Berufsgeheimnisträger „dürfen“ das Jugendamt informieren, Absatz 3, Befugnis, keine Pflicht); gesetze-im-internet.de lieferte 503. Als Quelle nicht eigenhändig geprüft.
+
 ## Explore
 
 <!--
