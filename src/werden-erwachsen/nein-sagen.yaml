@@ -160,7 +160,7 @@ blocks:
         distractors:
           - Abwarten, bis es vorbei ist.
           - Es für dich behalten.
-        explanation: Bei Stopp hört man auf. Bei Übergriffen und Geheimnissen, die Angst machen, holt man Hilfe.
+        explanation: Bei Stopp hört man auf, sonst holt man Hilfe.
       - type: matching
         id: hilfe-wofuer
         text: Ordne jeder Person oder Stelle zu, wofür sie da ist.
