@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=schweissgeruch`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?tampon-wechsel=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/werden-erwachsen/koerperpflege/?via=tutor#schweissgeruch`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/werden-erwachsen/koerperpflege/?tampon-wechsel=12&via=tutor#tampon-wechsel`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -51,8 +51,6 @@ Am Ende dieser Seite kannst du erklären, warum **Körperpflege** und **Hygiene*
 
 Bild: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände mit Seife wäscht. Tarek schaut zu. Auf den Händen von Frau Berg ist Seifenschaum. Bildunterschrift: Frau Berg wäscht ihre Hände mit Seife. Tarek schaut zu.
 
-- Aufgabe `schweissgeruch` (unten)
-
 ### Was brauche ich wofür?
 
 - **Hygiene**: Alles, was uns sauber und gesund hält, zum Beispiel Waschen und Händewaschen.
@@ -61,7 +59,7 @@ Bild: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände
 
 - **Bakterien**: Winzige Lebewesen.
 
-In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Die Karten zeigen, was du dafür brauchst.
+In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Frischer Schweiß riecht kaum. Erst Bakterien auf der Haut und in der Kleidung zersetzen ihn, dann riecht er. Die Karten zeigen, was du dafür brauchst.
 
 Bild: Eine Tafel mit acht Gegenständen in zwei Reihen. Obere Reihe von links: 1 Seife, 2 Zahnbürste mit Zahnpasta, 3 Shampoo, 4 Handtuch. Untere Reihe von links: 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse. Bildunterschrift: Acht Gegenstände für die Körperpflege, jeder auf einer Karte. Beschriftungen: 1 Seife, 2 Zahnbürste, 3 Shampoo, 4 Handtuch, 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse
 
@@ -100,19 +98,6 @@ Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut
 
 Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernsten Zettel.
 
-### Aufgabe schweissgeruch
-
-- Aufgabe: Frischer Schweiß riecht kaum. Nach einiger Zeit riecht er aber. Woran liegt das?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Schweiß wird in der Luft schnell sauer. – Die Luft verändert den Schweiß nicht.
-  - ✓ Bakterien auf der Haut zersetzen den Schweiß. – Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
-  - ✗ Der Körper scheidet dabei Giftstoffe aus. – Schweiß ist kein Gift.
-  - ✗ Der Schweiß vermischt sich mit Staub und Dreck. – Staub macht keinen Geruch.
-- Lösung: Bakterien auf der Haut zersetzen den Schweiß.
-- Erklärung: Bakterien auf der Haut zersetzen den Schweiß.
-- Link: [../?via=tutor#schweissgeruch](../?via=tutor#schweissgeruch)
-
 ### Aufgabe situation-massnahme
 
 - Aufgabe: Ordne jeder Situation zu, was jetzt hilft.
@@ -131,39 +116,47 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 
 ### Aufgabe fall-deo
 
-- Aufgabe: Tarek duscht jeden Tag und benutzt Deo. Nach dem Sport riecht er nach einigen Stunden trotzdem wieder nach Schweiß. Was kann der Grund sein?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Jona hat nach dem Fußball Deo benutzt, riecht aber nach einer Stunde wieder nach Schweiß. Was kann der Grund sein?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er duscht zu selten, einmal am Tag reicht nicht. – Einmal am Tag reicht normalerweise aus.
-  - ✓ Er trägt noch das verschwitzte T-Shirt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
-  - ✗ Sein Deo wirkt bei Jungen nicht richtig. – Deo wirkt bei allen.
-  - ✗ Schweiß riecht nur bei Kranken stark. – Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
-- Lösung: Er trägt noch das verschwitzte T-Shirt.
-- Erklärung: Auch die Kleidung muss gewechselt werden, besonders nach dem Sport.
+  - ✗ Sein Körper bildet nach dem Duschen sofort neuen Schweißgeruch. – Schweiß selbst riecht kaum, erst Bakterien auf Haut und Stoff machen den Geruch.
+  - ✓ Er hat sich nicht gewaschen und nur das Deo aufgetragen. – Richtig. Deo mindert den Geruch nur, Schweiß und Bakterien bleiben auf der Haut.
+  - ✗ Deo wirkt bei Jungen schwächer als bei Mädchen. – Deo wirkt bei allen gleich, es hängt davon ab, wie man sich vorher pflegt.
+  - ✓ Er hat das verschwitzte Trikot wieder angezogen. – Richtig. Auch im Stoff sitzen Bakterien und zersetzen den Schweiß weiter.
+- Lösung: Er hat sich nicht gewaschen und nur das Deo aufgetragen.; Er hat das verschwitzte Trikot wieder angezogen.
+- Erklärung: Waschen und frische Kleidung gehören zum Deo dazu.
 - Link: [../?via=tutor#fall-deo](../?via=tutor#fall-deo)
 
 ### Aufgabe fall-scheide
 
-- Aufgabe: Selin fragt, ob sie sich innen in der Scheide mit Seife waschen soll. Was antwortet Frau Berg?
+- Aufgabe: Selin hat gehört, man müsse die Scheide auch innen gründlich waschen, sonst werde sie schmutzig. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, einmal pro Woche mit milder Seife und Wasser. – Seife innen stört den Schutz der Scheide.
-  - ✗ Ja, mit einer Spülung nach der Regelblutung. – Spülungen sind überflüssig, denn die Scheide reinigt sich selbst.
-  - ✓ Nein, außen reicht Wasser, innen reinigt sie sich. – Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
-  - ✗ Nein, aber ein Intimspray hilft gegen den Geruch. – Sprays können die Haut reizen.
-- Lösung: Nein, außen reicht Wasser, innen reinigt sie sich.
+  - ✗ Einmal pro Woche innen mit milder Seife und Wasser waschen ist gut. – Seife innen stört den Schutz der Scheide.
+  - ✗ Ein Intimspray gegen den Geruch hilft, wenn man es nur nach der Regel nimmt. – Sprays können die Haut reizen und sind unnötig.
+  - ✗ Mit einer Spülung nach der Regelblutung wird sie am besten sauber. – Spülungen sind überflüssig, die Scheide reinigt sich selbst.
+  - ✓ Innen braucht sie keine Pflege, außen reicht Wasser, sie reinigt sich selbst. – Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
+- Lösung: Innen braucht sie keine Pflege, außen reicht Wasser, sie reinigt sich selbst.
 - Erklärung: Die Scheide braucht innen keine Pflege.
 - Link: [../?via=tutor#fall-scheide](../?via=tutor#fall-scheide)
 
 ### Aufgabe tampon-wechsel
 
-- Aufgabe: Selin setzt um 7 Uhr einen Tampon ein. Die Schule geht bis 15 Uhr, die große Pause ist um 11 Uhr. Was ist richtig?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sie lässt ihn bis 15 Uhr drin, weil 8 Stunden die Regel sind. – 8 Stunden sind die Obergrenze, besser wechselt man früher.
-  - ✗ Sie wechselt ihn erst abends, damit sie ihn nur einmal braucht. – So lange sollte ein Tampon nicht drin bleiben.
-  - ✗ Sie lässt ihn drin, bis er sich voll anfühlt, egal wie lange. – Die Zeit zählt, nicht das Gefühl.
-  - ✓ Sie wechselt ihn in der großen Pause, nach etwa 4 Stunden. – Richtig. Alle 4 bis 6 Stunden wechseln, also spätestens um 13 Uhr.
-- Lösung: Sie wechselt ihn in der großen Pause, nach etwa 4 Stunden.
-- Erklärung: Tampons wechselt man alle 4 bis 6 Stunden und lässt sie möglichst nicht länger als 8 Stunden drin.
-- Link: [../?via=tutor#tampon-wechsel](../?via=tutor#tampon-wechsel)
+- Aufgabe: „Selin setzt um {h} Uhr einen Tampon ein. Bis zu welcher vollen Uhrzeit sollte er spätestens gewechselt sein? Gib nur die Stunde an, zum Beispiel 17.“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Auf der Seite steht, wie lange ein Tampon höchstens drin bleiben soll.“
+- Lösungsweg:
+  - Ein Tampon bleibt möglichst nicht länger als 8 Stunden drin: {h} + 8 = {answer} Uhr.
+- Typische Fehler und was die App sagt:
+  - F1: „Nach 4 Stunden kann man wechseln, das ist aber nicht die Höchstdauer.“
+  - F2: „Nach 6 Stunden endet die empfohlene Zeit, die Höchstdauer ist etwas länger.“
+- Link zu Nummer n: `../?tampon-wechsel=n&via=tutor#tampon-wechsel`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | h | Lösung | F1 | F2
+1 | 10 | 18 | 14 | 16
+2 | 7 | 15 | 11 | 13
+3 | 8 | 16 | 12 | 14
+4 | 9 | 17 | 13 | 15
+```

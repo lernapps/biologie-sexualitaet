@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=tante-umarmung`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=uebergriff-erkennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/werden-erwachsen/nein-sagen/?via=tutor#tante-umarmung`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/werden-erwachsen/nein-sagen/?via=tutor#uebergriff-erkennen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -50,8 +50,6 @@ Am Ende dieser Seite kannst du eigene **Grenzen** benennen, die Grenzen anderer 
 ### Mia sagt Nein
 
 Bild: Im Wohnzimmer breitet Mias Tante die Arme zu einer Umarmung aus und lächelt. Mia hebt eine Hand mit der flachen Hand nach vorn und schüttelt den Kopf. Die beiden berühren sich nicht. Bildunterschrift: Mias Tante möchte Mia umarmen. Mia hat keine Lust darauf.
-
-- Aufgabe `tante-umarmung` (unten)
 
 ### Grenzen und Nähe
 
@@ -82,97 +80,69 @@ Wenn jemand Stopp sagt, hörst du sofort auf, auch wenn es nur Spaß sein sollte
 
 - Aufgabe `uebergriff-erkennen` (unten)
 
-- Aufgabe `geheimnisse` (unten)
+- Aufgabe `geheimnis-grenzfall` (unten)
 
-- Aufgabe `foto-weiterschicken` (unten)
+- Aufgabe `bekannter-erwachsener` (unten)
 
-- Aufgabe `grenze-achten` (unten)
+- Aufgabe `foto-klassengruppe` (unten)
 
-- Aufgabe `situation-reaktion` (unten)
-
-- Aufgabe `hilfe-wofuer` (unten)
+- Aufgabe `erster-hilft-nicht` (unten)
 
 ### Und jetzt?
 
 Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Menstruationszyklus“, sieht sich die Klasse an, wie die Geschlechtsorgane aussehen und wozu sie da sind.
-
-### Aufgabe tante-umarmung
-
-- Aufgabe: Mia hat ihre Tante gestern gern umarmt. Heute sagt sie "Lass das". Was gilt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Tante darf weitermachen, denn gestern war es ja in Ordnung. – Ein Ja von gestern gilt heute nicht automatisch.
-  - ✗ Mia muss erklären, warum sie es sich anders überlegt hat. – Mia muss sich nicht erklären.
-  - ✗ Die Tante darf weitermachen, weil sie Mia lieb hat. – Lieb haben ist kein Grund, ein Nein zu übergehen.
-  - ✓ Die Tante muss aufhören, denn Mia darf ihre Meinung ändern. – Richtig. Grenzen können sich ändern, und ein Nein gilt auch bei Verwandten.
-- Lösung: Die Tante muss aufhören, denn Mia darf ihre Meinung ändern.
-- Erklärung: Grenzen sind nicht für immer festgelegt. Ein Nein gilt, wann immer es kommt.
-- Link: [../?via=tutor#tante-umarmung](../?via=tutor#tante-umarmung)
 
 ### Aufgabe uebergriff-erkennen
 
 - Aufgabe: Welche Situationen sind Übergriffe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe, Selin will sie.
-  - ✓ Ein Onkel will Mia küssen, obwohl sie Nein sagt. – Richtig. Er achtet ihr Nein nicht.
-  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe, beide wollen es.
-  - ✓ Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro. – Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
-- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
-- Erklärung: Entscheidend ist, ob alle es wollen und ob niemand Druck macht.
+  - ✗ Mia lässt sich von ihrer Freundin umarmen, sagt später „heute nicht mehr“, und die Freundin hört auf. – Die Freundin achtet Mias Nein, das ist kein Übergriff.
+  - ✓ Ein Onkel sagt zu Tarek, für einen Kuss gebe es 5 Euro, und fragt nach Tareks Nein erneut. – Richtig. Er übergeht das Nein und setzt Tarek unter Druck.
+  - ✗ Jona boxt Tarek beim Spiel an die Schulter, Tarek lacht und boxt zurück. – Beide wollen es, es ist ein Spiel, bei dem keiner Stopp sagt.
+  - ✓ Ein Mitschüler hält Selin fest, obwohl sie „Lass los“ sagt, und lacht dabei. – Richtig. Selins Stopp zählt, auch wenn er es lustig findet.
+- Lösung: Ein Onkel sagt zu Tarek, für einen Kuss gebe es 5 Euro, und fragt nach Tareks Nein erneut.; Ein Mitschüler hält Selin fest, obwohl sie „Lass los“ sagt, und lacht dabei.
+- Erklärung: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
 - Link: [../?via=tutor#uebergriff-erkennen](../?via=tutor#uebergriff-erkennen)
 
-### Aufgabe geheimnisse
+### Aufgabe geheimnis-grenzfall
 
-- Aufgabe: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
+- Aufgabe: Ordne jedes Geheimnis zu. Alle drei hat Jona versprochen.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Die Überraschungsparty für Frau Berg. – Es darf ein gutes Geheimnis bleiben.; Ein Mitschüler droht ihm, falls er verrät, dass er ihn festgehalten hat. – Er darf es erzählen, weil jemand droht.; Ein Geheimnis macht ihm Angst, obwohl er Schweigen versprochen hat. – Er darf es erzählen, weil es ihm Angst macht.
+- Erklärung: Gute Geheimnisse machen Freude. Bei Drohung oder Angst darf man sie erzählen.
+- Link: [../?via=tutor#geheimnis-grenzfall](../?via=tutor#geheimnis-grenzfall)
+
+### Aufgabe bekannter-erwachsener
+
+- Aufgabe: Der Trainer von Mia ist freundlich, und alle mögen ihn. Beim Üben legt er die Hand auf Mias Oberschenkel und sagt, das sei normal. Mia fühlt sich dabei ungut. Was gilt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Mia darf Stopp sagen und es einer Vertrauensperson erzählen, denn ihr Gefühl zählt. – Richtig. Auch bei Erwachsenen, die man mag, bestimmt Mia über ihren Körper.
+  - ✗ Mia soll abwarten, denn ein Erwachsener, den alle mögen, meint es sicher gut. – Nettigkeit zeigt nicht, ob er Grenzen achtet. Mias Gefühl ist wichtig.
+  - ✗ Mia soll es nur ihrer Freundin sagen, damit der Trainer keinen Ärger bekommt. – Eine Freundin kann zuhören, aber Erwachsene müssen davon erfahren.
+  - ✗ Mia soll den Trainer erst dreimal fragen, ob er es noch einmal macht. – Sie muss nichts testen. Schon beim ersten Mal darf sie Stopp sagen.
+- Lösung: Mia darf Stopp sagen und es einer Vertrauensperson erzählen, denn ihr Gefühl zählt.
+- Erklärung: Auch bei Erwachsenen, die man mag, zählt das eigene Gefühl und das Nein.
+- Link: [../?via=tutor#bekannter-erwachsener](../?via=tutor#bekannter-erwachsener)
+
+### Aufgabe foto-klassengruppe
+
+- Aufgabe: Im Klassenchat steht ein Foto von Selin. Ordne jede Aussage der passenden Bewertung zu.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Selin schreibt „Bitte löscht es“. – Das gilt, das Foto wird gelöscht.; Tarek schreibt „Ist doch nur Spaß“. – Das ändert nichts an Selins Bitte.; Die meisten finden das Foto lustig. – Die Mehrheit bestimmt nicht über Selins Bild.
+- Erklärung: Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
+- Link: [../?via=tutor#foto-klassengruppe](../?via=tutor#foto-klassengruppe)
+
+### Aufgabe erster-hilft-nicht
+
+- Aufgabe: Mia erzählt ihrer Lehrerin, dass ihr Cousin sie gegen ihren Willen festgehalten hat. Die Lehrerin sagt, das sei bestimmt nur Spaß gewesen. Mia fühlt sich weiter unwohl. Was kann sie als Nächstes tun?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis, es macht Freude.
-  - ✓ Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat. – Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
-  - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis, es soll eine Überraschung bleiben.
-  - ✓ Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt. – Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
-- Lösung: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.; Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
-- Erklärung: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
-- Link: [../?via=tutor#geheimnisse](../?via=tutor#geheimnisse)
-
-### Aufgabe foto-weiterschicken
-
-- Aufgabe: Tarek hat ein peinliches Foto von Jona. Darf er es in den Klassenchat schicken?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Jona es nicht will.
-  - ✗ Ja, weil Tarek das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken.
-  - ✓ Nein, nur Jona entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-  - ✗ Ja, wenn er Jona vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht.
-- Lösung: Nein, nur Jona entscheidet, wer das Foto sieht.
-- Erklärung: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
-- Link: [../?via=tutor#foto-weiterschicken](../?via=tutor#foto-weiterschicken)
-
-### Aufgabe grenze-achten
-
-- Aufgabe: Selin sagt Nein zu einer Umarmung von Jona und lacht dabei verlegen. Jona sagt, wer lacht, meint es nicht ernst. Was gilt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jona darf umarmen, denn das Lachen zeigt, dass sie es eigentlich will. – Lachen kann auch Unsicherheit sein. Das Nein zählt.
-  - ✗ Jona darf einmal nachfassen, ob sie es wirklich so meint. – Das Nein war deutlich und braucht keine Wiederholung.
-  - ✓ Das Nein gilt, auch wenn Selin dabei lacht. – Richtig. Auf das Nein kommt es an, nicht auf das Gesicht.
-  - ✗ Jona darf umarmen, wenn er es freundlich meint. – Freundlich gemeint ist kein Grund, ein Nein zu übergehen.
-- Lösung: Das Nein gilt, auch wenn Selin dabei lacht.
-- Erklärung: Ein Nein gilt, auch wenn jemand dabei lacht.
-- Link: [../?via=tutor#grenze-achten](../?via=tutor#grenze-achten)
-
-### Aufgabe situation-reaktion
-
-- Aufgabe: Ordne jeder Situation die passende Reaktion zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Mitschülerin sagt bei einem Spiel Stopp. – Sofort aufhören.; Jemand übergeht dein Nein. – Weggehen und es einer Vertrauensperson erzählen.; Ein Geheimnis macht dir Angst. – Es trotz des Versprechens erzählen.
-- Erklärung: Bei Stopp hört man auf, sonst holt man Hilfe.
-- Link: [../?via=tutor#situation-reaktion](../?via=tutor#situation-reaktion)
-
-### Aufgabe hilfe-wofuer
-
-- Aufgabe: Ordne jeder Person oder Stelle zu, wofür sie da ist.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.; Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530 – Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
-- Erklärung: Es gibt Hilfe in der Nähe und am Telefon.
-- Link: [../?via=tutor#hilfe-wofuer](../?via=tutor#hilfe-wofuer)
+  - ✓ Sie erzählt es einer anderen Person, der sie vertraut, zum Beispiel ihren Eltern. – Richtig. Wenn die erste Person nicht hilft, sucht man weiter.
+  - ✗ Sie glaubt der Lehrerin, vergisst es und geht dem Cousin aus dem Weg. – Ihr Gefühl zählt. Die Lehrerin hat es nur anders eingeschätzt.
+  - ✓ Sie ruft das Hilfe-Telefon Sexueller Missbrauch an, 0800 22 55 530. – Richtig. Dort bekommt sie anonym und kostenlos Rat.
+  - ✗ Sie wartet, ob der Cousin es noch einmal macht, bevor sie es erzählt. – Sie muss nicht warten. Sie darf schon jetzt Hilfe holen.
+- Lösung: Sie erzählt es einer anderen Person, der sie vertraut, zum Beispiel ihren Eltern.; Sie ruft das Hilfe-Telefon Sexueller Missbrauch an, 0800 22 55 530.
+- Erklärung: Hilft die erste Person nicht, sucht man andere Hilfe. Es ist nie Mias Schuld.
+- Link: [../?via=tutor#erster-hilft-nicht](../?via=tutor#erster-hilft-nicht)

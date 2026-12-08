@@ -63,8 +63,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe weg-bis-einnistung der Seite „Von der Eizelle zum Kind“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A2: Aufgabe spermien-tage der Seite „Von der Eizelle zum Kind“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe gewicht-faktor der Seite „Wie das Kind im Bauch wächst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe zwei-faelle der Seite „Von der Eizelle zum Kind“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe zunahme-pro-woche der Seite „Wie das Kind im Bauch wächst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe versorgung der Seite „Wie das Kind im Bauch wächst“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe geburtsphasen der Seite „Geburt und Schutz in der Schwangerschaft“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A6: Aufgabe fall-tabletten der Seite „Geburt und Schutz in der Schwangerschaft“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

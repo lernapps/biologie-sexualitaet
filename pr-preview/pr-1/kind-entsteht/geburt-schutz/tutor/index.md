@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=fall-wein`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=geburtsphase-fall`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kind-entsteht/geburt-schutz/?via=tutor#fall-wein`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kind-entsteht/geburt-schutz/?via=tutor#geburtsphase-fall`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -49,7 +49,7 @@ Am Ende dieser Seite kannst du die **Geburt** beschreiben und begründen, wie ei
 
 ### Ein Fall
 
-- Aufgabe `fall-wein` (unten)
+- Aufgabe `geburtsphase-fall` (unten)
 
 ### Geburt und Schutz
 
@@ -88,18 +88,18 @@ Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen st
 
 Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frage aus der Fragenbox in diesem Kapitel.
 
-### Aufgabe fall-wein
+### Aufgabe geburtsphase-fall
 
-- Aufgabe: Selins Tante Aylin ist schwanger. Auf einer Hochzeit sagt ihr Mann, ein Schluck Sekt zum Anstoßen sei doch nichts. Was sagt Frau Berg dazu?
+- Aufgabe: Selins Tante Aylin hat Wehen alle 5 Minuten. Die Hebamme tastet und sagt, der Muttermund sei erst 4 Zentimeter offen. Das Kind ist noch nicht da. In welcher Phase der Geburt ist Aylin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Schluck schadet nicht, mehr aber nicht. – Auch wenig Alkohol gelangt zum Kind. Es gibt keine Menge, die sicher unbedenklich ist.
-  - ✓ Alkohol gelangt zum Kind, deshalb trinkt Aylin keinen. – Richtig. Das Kind hat dann so viel Alkohol im Blut wie die Mutter.
-  - ✗ Nur im ersten Monat ist Alkohol gefährlich. – In der ganzen Schwangerschaft verzichtet man ganz darauf.
-  - ✗ Sekt zählt nicht, nur Bier und Wein sind gefährlich. – Alle alkoholischen Getränke enthalten Alkohol, auch Sekt.
-- Lösung: Alkohol gelangt zum Kind, deshalb trinkt Aylin keinen.
-- Erklärung: Alkohol gelangt über Plazenta und Nabelschnur zum Kind. Darum verzichten Schwangere ganz darauf.
-- Link: [../?via=tutor#fall-wein](../?via=tutor#fall-wein)
+  - ✗ In der zweiten Phase, denn bei Wehen im Abstand von 5 Minuten wird das Kind geboren. – Das Kind wird erst geboren, wenn der Muttermund etwa 10 Zentimeter offen ist.
+  - ✓ In der ersten Phase, denn der Muttermund öffnet sich noch bis etwa 10 Zentimeter. – Richtig. Diese Phase ist die längste, beim ersten Kind oft 8 bis 14 Stunden.
+  - ✗ In der dritten Phase, denn die Wehen sind schon so stark. – Die dritte Phase ist erst nach der Geburt des Kindes, wenn die Plazenta herauskommt.
+  - ✗ Noch gar nicht in der Geburt, denn Wehen allein gehören nicht dazu. – Die Wehen und das Öffnen des Muttermunds sind der Anfang der Geburt.
+- Lösung: In der ersten Phase, denn der Muttermund öffnet sich noch bis etwa 10 Zentimeter.
+- Erklärung: Bei 4 Zentimetern öffnet sich der Muttermund noch. Das ist die erste und längste Phase.
+- Link: [../?via=tutor#geburtsphase-fall](../?via=tutor#geburtsphase-fall)
 
 ### Aufgabe geburtsphasen
 
@@ -128,8 +128,8 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie liest nur, ob "sicher" draufsteht, und nimmt sie dann. – Auf der Packung steht nicht, ob sie in der Schwangerschaft passt.
-  - ✗ Sie nimmt sie, denn pflanzliche Mittel schaden nie. – Auch Pflanzen können Wirkstoffe enthalten, die das Kind erreichen.
   - ✓ Sie fragt die Ärztin oder in der Apotheke, ob es passt. – Richtig. Auch rezeptfreie und pflanzliche Mittel können dem Kind schaden.
+  - ✗ Sie nimmt sie, denn pflanzliche Mittel schaden nie. – Auch Pflanzen können Wirkstoffe enthalten, die das Kind erreichen.
   - ✗ Sie nimmt nur die halbe Menge, das reicht. – Auch eine halbe Menge kann zum Kind gelangen.
 - Lösung: Sie fragt die Ärztin oder in der Apotheke, ob es passt.
 - Erklärung: Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache, auch rezeptfreie.

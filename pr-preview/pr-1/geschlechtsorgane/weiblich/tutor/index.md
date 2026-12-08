@@ -90,6 +90,8 @@ Die Vulva ist das, was man außen sieht. Die Scheide ist der Gang im Inneren. Je
 
 - Aufgabe `fall-vulva` (unten)
 
+- Aufgabe `eierstock-fall` (unten)
+
 - Aufgabe `eizellen-vierzig` (unten)
 
 ### Zum Vergleich
@@ -115,24 +117,37 @@ Auf der nächsten Seite, „Der Menstruationszyklus“, geht es um den nächsten
 
 ### Aufgabe organ-aufgabe
 
-- Aufgabe: Ordne jedem Organ seine Aufgabe zu.
+- Aufgabe: Ordne jeder Beschreibung das passende Organ zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eierstock – Hier reifen die Eizellen.; Eileiter – Er fängt die Eizelle auf.; Gebärmutter – Hier kann ein Kind wachsen.
-- Erklärung: Jedes Organ hat seine Aufgabe. Spermienzellen entstehen in den Hoden, Urin fließt durch die Harnröhre.
+- Lösung: Hier reift eine Eizelle heran, bevor sie den Eierstock verlässt. – Eierstock; Hier wird die Eizelle nach dem Verlassen des Eierstocks aufgefangen. – Eileiter; Hier wächst ein Kind, wenn eine Frau schwanger ist. – Gebärmutter; So heißen die äußeren Teile, die man von außen sieht. – Vulva
+- Erklärung: Eierstock, Eileiter und Gebärmutter liegen innen. Die Vulva ist das, was man außen sieht.
 - Link: [../?via=tutor#organ-aufgabe](../?via=tutor#organ-aufgabe)
 
 ### Aufgabe fall-vulva
 
-- Aufgabe: Mia hört, jemand sagt, die Scheide sei das, was man außen sieht. Was stimmt?
+- Aufgabe: Frau Berg sagt, man wäscht die Vulva außen mit Wasser, die Scheide reinigt sich selbst. Selin fragt, ob das nicht dasselbe sei. Was antwortet Frau Berg?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Das stimmt. Scheide und Vulva sind dasselbe. – Die beiden sind nicht dasselbe. Die Scheide ist ein Gang im Inneren.
-  - ✓ Außen sieht man die Vulva. Die Scheide liegt innen. – Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
-  - ✗ Außen sieht man die Gebärmutter, innen die Scheide. – Die Gebärmutter liegt tief im Bauch und ist von außen nicht zu sehen.
-  - ✗ Außen sieht man die Eileiter, innen die Eierstöcke. – Beide liegen innen im Bauch.
-- Lösung: Außen sieht man die Vulva. Die Scheide liegt innen.
+  - ✓ Nein, die Vulva ist außen zu sehen, die Scheide ist ein Gang innen. – Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
+  - ✗ Doch, Vulva ist nur ein anderes Wort für die Scheide. – Die beiden sind nicht dasselbe, die Scheide ist ein Gang im Inneren.
+  - ✗ Nein, die Vulva ist der Gang innen, die Scheide ist die Haut außen. – Es ist umgekehrt. Außen liegt die Vulva, die Scheide ist innen.
+  - ✗ Doch, beide liegen außen, nur die Schamlippen gehören dazu. – Die Scheide liegt innen und führt zur Gebärmutter.
+- Lösung: Nein, die Vulva ist außen zu sehen, die Scheide ist ein Gang innen.
 - Erklärung: Die Vulva ist außen, die Scheide ist innen.
 - Link: [../?via=tutor#fall-vulva](../?via=tutor#fall-vulva)
+
+### Aufgabe eierstock-fall
+
+- Aufgabe: Bei Lena wurde wegen einer Krankheit der rechte Eierstock entfernt. Mia meint, dann könne Lena keine Eizellen mehr reifen lassen. Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Mia hat recht, weil alle Eizellen im rechten Eierstock lagen. – Beide Eierstöcke enthalten unreife Eizellen.
+  - ✓ Mia irrt sich, denn der linke Eierstock hat ebenfalls Eizellen. – Richtig. Es gibt zwei Eierstöcke, aus dem übrigen können Eizellen reifen.
+  - ✗ Mia hat recht, denn der Eileiter bildet dann neue Eizellen. – Der Eileiter fängt Eizellen nur auf, er bildet keine.
+  - ✗ Mia irrt sich, denn die Gebärmutter übernimmt dann die Aufgabe. – Die Gebärmutter bildet keine Eizellen. Sie ist der Ort, an dem ein Kind wächst.
+- Lösung: Mia irrt sich, denn der linke Eierstock hat ebenfalls Eizellen.
+- Erklärung: Eierstöcke gibt es links und rechts. Aus jedem können Eizellen reifen.
+- Link: [../?via=tutor#eierstock-fall](../?via=tutor#eierstock-fall)
 
 ### Aufgabe eizellen-vierzig
 

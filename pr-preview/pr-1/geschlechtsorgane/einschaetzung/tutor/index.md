@@ -62,10 +62,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe fall-aufgebraucht der Seite „Die männlichen Geschlechtsorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A1: Aufgabe samenleiter-fall der Seite „Die männlichen Geschlechtsorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A2: Aufgabe weg-der-spermien der Seite „Die männlichen Geschlechtsorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe organ-aufgabe der Seite „Die weiblichen Geschlechtsorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A4: Aufgabe eizellen-vierzig der Seite „Die weiblichen Geschlechtsorgane“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A5: Aufgabe phasen-ordnen der Seite „Der Menstruationszyklus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe eisprung-32 der Seite „Der Menstruationszyklus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe eisprung-tag der Seite „Der Menstruationszyklus“
 - A7: Aufgabe fall-unregelmaessig der Seite „Der Menstruationszyklus“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

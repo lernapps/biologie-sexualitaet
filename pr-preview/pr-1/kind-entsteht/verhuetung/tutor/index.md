@@ -72,7 +72,7 @@ Wie die drei Methoden wirken:
 - Kupferspirale | Spermien weniger beweglich, Einnistung schwerer | nein
 
 Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt und schützt so vor vielen Infektionen. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher, denn es kann verrutschen oder falsch angewendet werden.
-Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin darf nichts weitererzählen.
+Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin erzählt in der Regel nichts weiter.
 
 ### Merke
 
@@ -96,47 +96,47 @@ Damit sind alle Zettel dieses Kapitels beantwortet.
 
 ### Aufgabe methode-wirkung
 
-- Aufgabe: Ordne jeder Methode zu, wie sie eine Schwangerschaft verhindert.
+- Aufgabe: Ordne jede Beschreibung der passenden Methode zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Kondom – Die Spermienzellen kommen nicht zur Eizelle.; Pille – Der Eisprung findet nicht statt.; Kupferspirale – Die Spermienzellen werden weniger beweglich, die Einnistung wird schwerer.
-- Erklärung: Jede Methode greift an einer anderen Stelle ein. Beim Kondom treffen sich die Zellen gar nicht.
+- Lösung: Sie schützt vor einer Schwangerschaft und vor vielen Infektionen. – Kondom; Sie wird täglich eingenommen und verhindert den Eisprung. – Pille; Eine Ärztin setzt sie in die Gebärmutter ein, sie verhindert nur eine Schwangerschaft. – Kupferspirale
+- Erklärung: Jede Methode greift an einer anderen Stelle ein. Nur das Kondom schützt auch vor Infektionen.
 - Link: [../?via=tutor#methode-wirkung](../?via=tutor#methode-wirkung)
 
 ### Aufgabe kondom-infektion
 
-- Aufgabe: Selin fragt, warum ein Kondom auch vor Infektionen schützt, die Pille aber nicht. Was antwortet Frau Berg?
+- Aufgabe: Selins Cousine nimmt die Pille. Sie sagt, damit brauche sie kein Kondom mehr, denn die Pille schütze sie vor allem. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Pille wirkt im Blut, das Kondom bleibt an der Haut. – Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
-  - ✗ Das Kondom tötet alle Krankheitserreger sofort ab. – Es tötet keine Erreger. Es hält sie nur zurück.
-  - ✓ Es verhindert den Kontakt mit Körperflüssigkeiten. – Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
-  - ✗ Die Pille ist zu schwach, um Erreger zu stoppen. – Es geht nicht um Stärke. Die Pille wirkt auf den Eisprung, nicht auf Erreger.
-- Lösung: Es verhindert den Kontakt mit Körperflüssigkeiten.
-- Erklärung: Das Kondom verhindert den Kontakt, über den Erreger übertragen werden. Die Pille wirkt nur auf den Eisprung.
+  - ✗ Das stimmt, denn die Pille wirkt im ganzen Körper und hält auch Erreger auf. – Die Pille wirkt nur auf den Eisprung, nicht auf Erreger.
+  - ✗ Das stimmt nur, wenn sie die Pille nie vergisst und jeden Tag nimmt. – Auch bei richtiger Einnahme schützt die Pille nicht vor Infektionen.
+  - ✓ Das stimmt nicht, denn die Pille schützt nur vor einer Schwangerschaft. – Richtig. Vor vielen Infektionen schützt das Kondom, weil es den Kontakt verhindert.
+  - ✗ Das stimmt nicht, denn die Pille schützt nur vor einem Teil der Infektionen. – Die Pille schützt vor keiner Infektion, sie verhindert nur den Eisprung.
+- Lösung: Das stimmt nicht, denn die Pille schützt nur vor einer Schwangerschaft.
+- Erklärung: Die Pille verhindert den Eisprung. Vor Infektionen schützt das Kondom.
 - Link: [../?via=tutor#kondom-infektion](../?via=tutor#kondom-infektion)
 
 ### Aufgabe fall-erstes-mal
 
-- Aufgabe: Mia hört von einer Freundin etwas über das erste Mal. Welche Aussage stimmt?
+- Aufgabe: Jana hat einen Zyklus von 28 Tagen, ihr Eisprung ist an Tag 14. An Tag 10 haben sie und ihr Freund Sex ohne Verhütung. Jana sagt, an Tag 10 sei die Eizelle noch im Eierstock, also sei nichts passiert. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Beim ersten Mal ist der Körper noch geschützt. – Einen solchen Schutz gibt es nicht.
-  - ✗ Schwanger werden geht erst nach der ersten Regelblutung. – Der erste Eisprung kann schon vor der ersten Regelblutung kommen.
-  - ✗ Schwanger werden geht nur in den Tagen mit Blutung. – In den Tagen mit Blutung ist es unwahrscheinlicher, aber Spermienzellen leben bis zu 5 Tage.
-  - ✓ Auch beim ersten Mal kann eine Eizelle befruchtet werden. – Richtig. Niemand weiß, wann der erste Eisprung kommt.
-- Lösung: Auch beim ersten Mal kann eine Eizelle befruchtet werden.
-- Erklärung: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
+  - ✗ Jana hat recht, denn Spermienzellen treffen nur eine Eizelle, die schon im Eileiter ist. – Spermienzellen können bis zu 5 Tage im Körper warten.
+  - ✗ Jana hat recht, denn nach der Blutung kann man nicht mehr schwanger werden. – Schwanger werden kann man an vielen Tagen des Zyklus, nicht nur während der Blutung.
+  - ✗ Jana irrt sich, denn nur am Tag des Eisprungs selbst kann es klappen. – Es kann auch klappen, wenn Sex und Eisprung an verschiedenen Tagen liegen.
+  - ✓ Jana irrt sich, denn Spermienzellen können bis Tag 14 auf die Eizelle warten. – Richtig. Tag 10 bis Tag 14 sind vier Tage, Spermienzellen leben bis zu 5 Tage.
+- Lösung: Jana irrt sich, denn Spermienzellen können bis Tag 14 auf die Eizelle warten.
+- Erklärung: Spermienzellen leben bis zu 5 Tage. Auch Sex vor dem Eisprung kann zur Befruchtung führen.
 - Link: [../?via=tutor#fall-erstes-mal](../?via=tutor#fall-erstes-mal)
 
 ### Aufgabe beratung
 
-- Aufgabe: Selin ist 13 und will bei pro familia Fragen zu Verhütung stellen. Sie fürchtet, ihre Eltern erfahren davon. Was gilt?
+- Aufgabe: Selin ist 13 und überlegt, bei pro familia Fragen zu Verhütung zu stellen. Sie fürchtet, die Beraterin erzählt es ihren Eltern. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten. – Beratung ohne Anruf bei den Eltern ist möglich.
-  - ✓ Die Beraterin darf nichts weitererzählen, das ist die Schweigepflicht. – Richtig. Auch wenn Selin noch jung ist, bleibt das Gespräch vertraulich.
+  - ✓ In der Regel gilt die Schweigepflicht, die Beraterin erzählt nichts weiter. – Richtig. Das Gespräch ist vertraulich, auch wenn Selin noch jung ist.
   - ✗ Die Beraterin erzählt es der Schule, damit alle Bescheid wissen. – Die Schule erfährt nichts von dem Gespräch.
+  - ✗ Die Beraterin muss die Eltern anrufen, sonst darf sie nicht beraten. – Beratung ohne Anruf bei den Eltern ist möglich.
   - ✗ Die Beraterin darf es nur der Ärztin sagen, aber nicht den Eltern. – Auch der Ärztin erzählt sie nichts ohne Erlaubnis.
-- Lösung: Die Beraterin darf nichts weitererzählen, das ist die Schweigepflicht.
-- Erklärung: Beratung ist vertraulich. Die Beraterin darf nichts weitererzählen.
+- Lösung: In der Regel gilt die Schweigepflicht, die Beraterin erzählt nichts weiter.
+- Erklärung: Beratung ist vertraulich. Die Beraterin erzählt in der Regel nichts weiter.
 - Link: [../?via=tutor#beratung](../?via=tutor#beratung)

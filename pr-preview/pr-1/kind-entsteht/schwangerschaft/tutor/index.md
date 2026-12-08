@@ -77,13 +77,13 @@ Wovon sich das Kind ernährt, kommt über die Nabelschnur aus dem Blut der Mutte
 
 ### Übung
 
-- Aufgabe `gewicht-faktor` (unten)
+- Aufgabe `zunahme-pro-woche` (unten)
 
 - Aufgabe `halbes-gewicht` (unten)
 
 - Aufgabe `versorgung` (unten)
 
-- Aufgabe `woche-vergleich` (unten)
+- Aufgabe `entwicklung-woche` (unten)
 
 ### Und jetzt?
 
@@ -91,29 +91,27 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 
 ### Aufgabe drei-monate
 
-- Aufgabe: Mia sagt, nach drei Monaten sei das Baby schon so groß wie ein Neugeborenes. Was zeigt die Zeitleiste?
+- Aufgabe: Mia sagt, nach drei Monaten sei das Kind im Bauch schon so groß wie ein Neugeborenes. Was zeigt die Zeitleiste?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nach drei Monaten ist es so groß wie eine Honigmelone. – Eine Honigmelone ist es erst in der 20. Woche, also nach rund fünf Monaten.
-  - ✗ Nach drei Monaten ist es kaum größer als ein Mohnsamen. – Das Mohnsamen-Stadium ist viel früher, etwa in der 4. Woche.
-  - ✗ Nach drei Monaten ist es so groß wie ein Blumenkohl. – Der Blumenkohl kommt erst in der 28. Woche.
-  - ✓ Nach drei Monaten ist es erst so groß wie eine Aprikose. – Richtig. Drei Monate sind etwa 12 Wochen. Dann ist das Kind rund 20 Gramm schwer.
-- Lösung: Nach drei Monaten ist es erst so groß wie eine Aprikose.
-- Erklärung: Drei Monate sind etwa 12 Wochen. In der 12. Woche ist das Kind so groß wie eine Aprikose.
+  - ✓ Nach drei Monaten, in der 12. Woche, ist es so groß wie eine Aprikose. – Richtig. Dann wiegt das Kind rund 20 Gramm.
+  - ✗ Nach drei Monaten ist es so groß wie eine Honigmelone. – Die Honigmelone ist die 20. Woche, also nach rund fünf Monaten.
+  - ✗ Nach drei Monaten ist es so groß wie ein Mohnsamen. – Der Mohnsamen gehört zur 4. Woche, also zum Ende des ersten Monats.
+  - ✗ Nach drei Monaten ist es so groß wie ein Blumenkohl. – Der Blumenkohl ist die 28. Woche, also nach rund sieben Monaten.
+- Lösung: Nach drei Monaten, in der 12. Woche, ist es so groß wie eine Aprikose.
+- Erklärung: Drei Monate sind etwa 12 Wochen. Dann ist das Kind so groß wie eine Aprikose.
 - Link: [../?via=tutor#drei-monate](../?via=tutor#drei-monate)
 
-### Aufgabe gewicht-faktor
+### Aufgabe zunahme-pro-woche
 
-- Aufgabe: Ein Kind wiegt in der 12. Woche rund 20 g, in der 20. Woche rund 400 g, in der 28. Woche rund 1000 g und bei der Geburt rund 3500 g. In welchem Abschnitt nimmt es pro Woche am meisten zu?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zwischen der 12. und der 20. Woche. – Es nimmt dort rund 48 g pro Woche zu, später mehr.
-  - ✗ Zwischen der 20. und der 28. Woche. – Es sind dort rund 75 g pro Woche, später noch mehr.
-  - ✓ Zwischen der 28. Woche und der Geburt. – Richtig. Dort sind es rund 210 g pro Woche, mehr als vorher.
-  - ✗ In allen Abschnitten gleich viel pro Woche. – Die Zunahme wird immer größer.
-- Lösung: Zwischen der 28. Woche und der Geburt.
-- Erklärung: Das Kind nimmt vor allem gegen Ende der Schwangerschaft stark zu.
-- Link: [../?via=tutor#gewicht-faktor](../?via=tutor#gewicht-faktor)
+- Aufgabe: Ein Kind wiegt bei der Geburt 3500 g. Wie viel Gramm nimmt es zwischen der 28. Woche und der Geburt durchschnittlich pro Woche zu? Runde auf ganze Gramm.
+- Antwortformat: eine Zahl eintippen (g)
+- Lösung: 208 g (erlaubte Abweichung: 10 g)
+- Erklärung: In der 28. Woche wiegt das Kind rund 1000 g. Bis zur Geburt sind es 12 Wochen, 3500 minus 1000 sind 2500, geteilt durch 12 ergibt rund 208.
+- Typische Fehler und was die App sagt:
+  - 2500: Das ist die Zunahme in allen 12 Wochen zusammen, nicht pro Woche.
+  - 83: Das ist das Gewicht der 28. Woche geteilt durch 12. Gefragt ist, wie viel das Kind dazukommt.
+- Link: [../?via=tutor#zunahme-pro-woche](../?via=tutor#zunahme-pro-woche)
 
 ### Aufgabe halbes-gewicht
 
@@ -130,21 +128,21 @@ Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es
 
 ### Aufgabe versorgung
 
-- Aufgabe: Selins Tante Aylin ist schwanger. Wie bekommt ihr Kind im Bauch Nahrung und Sauerstoff?
+- Aufgabe: Selins Tante Aylin ist schwanger und isst einen Apfel. Wie kommen die Nährstoffe daraus zum Kind im Bauch?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Es schluckt über den Mund das Essen, das Aylin isst. – Das Kind isst nicht selbst. Die Nährstoffe kommen über das Blut.
-  - ✗ Es atmet über die Nase die Luft in der Fruchtblase. – In der Fruchtblase atmet es nicht. Der Sauerstoff kommt aus dem Blut.
-  - ✓ Es bekommt beides über Plazenta und Nabelschnur. – Richtig. Die Plazenta verbindet das Kind mit dem Blut der Mutter.
-  - ✗ Es braucht bis zur Geburt noch keine Nahrung. – Es braucht Nährstoffe, um zu wachsen. Sie kommen durch die Nabelschnur.
-- Lösung: Es bekommt beides über Plazenta und Nabelschnur.
-- Erklärung: Plazenta und Nabelschnur versorgen das Kind mit Sauerstoff und Nährstoffen.
+  - ✗ Das Kind schluckt Apfelstücke, die durch die Fruchtblase zu ihm gelangen. – Das Kind isst nicht selbst, nichts Festes gelangt in die Fruchtblase.
+  - ✓ Aylins Körper nimmt sie auf, über Blut, Plazenta und Nabelschnur gelangen sie zum Kind. – Richtig. Die Plazenta verbindet das Kind mit dem Blut der Mutter.
+  - ✗ Das Kind nimmt sie über die Haut aus dem Fruchtwasser auf. – Das Fruchtwasser versorgt es nicht mit Nahrung, die kommt über die Nabelschnur.
+  - ✗ Sie bleiben in Aylins Magen, das Kind lebt von eigenen Vorräten. – Das Kind hat keine Vorräte, es bekommt laufend Nährstoffe aus dem Blut.
+- Lösung: Aylins Körper nimmt sie auf, über Blut, Plazenta und Nabelschnur gelangen sie zum Kind.
+- Erklärung: Die Nährstoffe gehen ins Blut der Mutter und über Plazenta und Nabelschnur zum Kind.
 - Link: [../?via=tutor#versorgung](../?via=tutor#versorgung)
 
-### Aufgabe woche-vergleich
+### Aufgabe entwicklung-woche
 
-- Aufgabe: Ordne jeder Woche den passenden Größenvergleich zu.
+- Aufgabe: Ordne jede Beschreibung der passenden Woche zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ende der 8. Woche – Mittelgroße Weintraube; Ende der 12. Woche – Aprikose; Ende der 20. Woche – Honigmelone; 28. Woche – Blumenkohl
-- Erklärung: Die Vergleiche wachsen mit den Wochen, von der Traube bis zum Blumenkohl.
-- Link: [../?via=tutor#woche-vergleich](../?via=tutor#woche-vergleich)
+- Lösung: Erste leichte Bewegungen sind für die Mutter spürbar. – 20. Woche; Das Kind ist rund 35 Zentimeter lang. – 28. Woche; Das Kind ist zur Geburt bereit. – 40. Woche; Das Kind ist so groß wie ein Mohnsamen. – 4. Woche
+- Erklärung: Die Zeitleiste zeigt die Stufen von der 4. bis zur 40. Woche.
+- Link: [../?via=tutor#entwicklung-woche](../?via=tutor#entwicklung-woche)

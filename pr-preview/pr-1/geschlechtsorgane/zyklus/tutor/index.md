@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=schleimhaut-grund`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?zyklus-tag=12`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/geschlechtsorgane/zyklus/?via=tutor#schleimhaut-grund`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/geschlechtsorgane/zyklus/?zyklus-tag=12&via=tutor#zyklus-tag`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -70,7 +70,7 @@ Die vier Phasen im Beispielzyklus:
 - Eisprung | 14 | Eizelle springt in den Eileiter
 - Danach | 15 bis 28 | Schleimhaut ist dick und bereit
 
-Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen.
+Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen. Der Eisprung liegt etwa 14 Tage vor dem Ende des Zyklus, also vor der nächsten Blutung. Bei 28 Tagen ist das Tag 14. Dauert der Zyklus länger, liegt auch der Eisprung später.
 
 Die Eizelle kann nach dem Eisprung nur etwa 12 bis 24 Stunden befruchtet werden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
 
@@ -86,7 +86,9 @@ Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen 
 
 - Aufgabe `phasen-ordnen` (unten)
 
-- Aufgabe `eisprung-32` (unten)
+- Aufgabe `zyklus-tag` (unten)
+
+- Aufgabe `eisprung-tag` (unten)
 
 - Aufgabe `fall-unregelmaessig` (unten)
 
@@ -117,28 +119,58 @@ Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der 
 - Erklärung: Der Zyklus beginnt mit der Blutung. Dann wächst die Schleimhaut, es folgt der Eisprung, und danach wartet die dicke Schleimhaut auf eine befruchtete Eizelle.
 - Link: [../?via=tutor#phasen-ordnen](../?via=tutor#phasen-ordnen)
 
-### Aufgabe eisprung-32
+### Aufgabe zyklus-tag
 
-- Aufgabe: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor dem letzten Tag des Zyklus liegt, wie im Kalender. An welchem Tag des Zyklus ist er dann?
-- Antwortformat: eine Zahl eintippen (Tag)
-- Lösung: 18 Tag
-- Erklärung: 32 minus 14 sind 18. Bei einem längeren Zyklus liegt der Eisprung später. Der Tag 14 im Kalender ist nur ein Beispiel.
+- Was zu tun ist: Das Kind sieht das Schema eines Zyklus mit 28 Tagen: Eierstock, Eileiter, Gebärmutter und einen Tageregler. Es soll den Regler auf einen Tag stellen, der zu einer Beschreibung passt, zum Beispiel: Die Eizelle hat den Eierstock gerade verlassen. Dann drückt es „Prüfen“.
+- Aufgabe: „Stelle den Regler auf einen Tag, an dem die Eizelle den Eierstock gerade verlassen hat.“
+- Antwortformat: Der Tag des Zyklus, auf den der Regler steht.
+- Was als richtig zählt: Richtig, wenn der Tag zwischen dem ersten und dem letzten passenden Tag der Beschreibung liegt.
+- Typische Fehler (die Meldung der App passt zu einem davon):
+  - F1: Ein Tag zu früh: Der Vorgang hat noch nicht stattgefunden.
+  - F2: Ein Tag zu spät: Der Vorgang ist schon vorbei.
+- Link zu Nummer n: `../?zyklus-tag=n&via=tutor#zyklus-tag`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt.
+
+```
+Nr. | beschreibung (verdeckt) | Lösung | F1 | F2
+1 | 3 | Tag 15 | Tag 14 | Tag 27
+2 | 4 | Tag 16 | Tag 15 | –
+3 | 1 | Tag 14 | Tag 13 | Tag 16
+4 | 2 | Tag 6 | Tag 5 | Tag 14
+```
+
+### Aufgabe eisprung-tag
+
+- Aufgabe: „Selins Zyklus dauert {n} Tage. An welchem Tag ihres Zyklus liegt der Eisprung ungefähr?“
+- Antwortformat: eine Zahl eintippen
+- Tipp der App: „Auf der Seite steht, wie viele Tage vor dem Ende des Zyklus der Eisprung liegt.“
+- Lösungsweg:
+  - Der Eisprung liegt etwa 14 Tage vor dem Ende des Zyklus: {n} - 14 = {answer}.
 - Typische Fehler und was die App sagt:
-  - 14: Tag 14 gilt für einen Zyklus mit 28 Tagen. Hier ist der Zyklus länger, der Eisprung rückt mit.
-  - 16: 16 ist die Mitte von 32 Tagen. Gerechnet wird aber vom Ende des Zyklus aus, 14 Tage zurück.
-- Link: [../?via=tutor#eisprung-32](../?via=tutor#eisprung-32)
+  - F1: „Tag 14 gilt nur für einen Zyklus mit 28 Tagen. Bei einem anderen Zyklus rückt der Eisprung mit.“
+  - F2: „Die Mitte des Zyklus stimmt nur ungefähr. Gerechnet wird vom Ende des Zyklus aus, 14 Tage zurück.“
+- Link zu Nummer n: `../?eisprung-tag=n&via=tutor#eisprung-tag`
+- Aufgaben nach Nummer: die Werte für `{…}`, die Lösung und was bei den Fehlern herauskommt. Ein Fehler ohne Spalte hat keinen festen Wert; die Meldung der App sagt, ob er vorliegt. `{answer}` ist die Lösung.
+
+```
+Nr. | n | Lösung | F1 | F2
+1 | 26 | 12 | 14 | 13
+2 | 32 | 18 | 14 | 16
+3 | 30 | 16 | 14 | 15
+4 | 35 | 21 | 14 | 18
+```
 
 ### Aufgabe fall-unregelmaessig
 
-- Aufgabe: Mia hat seit einem Jahr ihre Regelblutung. Ihre letzten Zyklen dauerten 26, 33 und 29 Tage. Was stimmt?
+- Aufgabe: Mias Zyklen dauerten 26, 33 und 29 Tage. Lenas dauerten 19, 47 und 24 Tage. Beide sind seit einem Jahr in der Pubertät. Wer von beiden hat Abstände, die zu dem passen, was über den Zyklus gesagt wird?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Zyklus muss immer genau 28 Tage dauern, sonst ist es ein Fehler. – Die Dauer ist bei jedem Menschen anders.
-  - ✗ Mia sollte sofort zur Ärztin, weil die Zahlen verschieden sind. – Schwankende Zahlen im ersten Jahr sind normal.
-  - ✓ Die Abstände schwanken, weil sich der Rhythmus erst einpendelt. – Richtig. Auch ein später Eisprung verschiebt die nächste Blutung.
-  - ✗ Die Zahlen zeigen, dass Mia ihre Tage falsch zählt. – Es liegt nicht am Zählen, sondern am noch unregelmäßigen Rhythmus.
-- Lösung: Die Abstände schwanken, weil sich der Rhythmus erst einpendelt.
-- Erklärung: In den ersten Jahren schwanken die Zyklen oft. Das ist normal.
+  - ✗ Lena, denn ihre Abstände sind unterschiedlich und das gehört dazu. – Lenas Abstände liegen weit außerhalb von 25 bis 35 Tagen, sie sollte sich bei Sorgen beraten lassen.
+  - ✓ Mia, denn ihre Abstände liegen alle im üblichen Bereich von 25 bis 35. – Richtig. Kleine Schwankungen sind normal. Bei Sorgen fragt man eine Ärztin oder einen Arzt.
+  - ✗ Beide gleich, denn in der Pubertät ist jeder Abstand normal. – Unregelmäßig ist normal, sehr große Sprünge wie 19 und 47 Tage aber nicht ohne Weiteres.
+  - ✗ Keine von beiden, denn nur ein Zyklus von genau 28 Tagen ist richtig. – Die 28 Tage sind nur ein Beispiel, die meisten liegen irgendwo zwischen 25 und 35.
+- Lösung: Mia, denn ihre Abstände liegen alle im üblichen Bereich von 25 bis 35.
+- Erklärung: Üblich sind 25 bis 35 Tage. Kleine Schwankungen sind normal, sehr große Sprünge sollte man abklären lassen.
 - Link: [../?via=tutor#fall-unregelmaessig](../?via=tutor#fall-unregelmaessig)
 
 ### Aufgabe naechste-blutung

@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=wer-schwimmt`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=weg-bis-einnistung`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kind-entsteht/befruchtung/?via=tutor#wer-schwimmt`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kind-entsteht/befruchtung/?via=tutor#weg-bis-einnistung`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -50,8 +50,6 @@ Am Ende dieser Seite kannst du **Eizelle** und **Spermienzelle** vergleichen und
 ### Zwei sehr verschiedene Zellen
 
 Bild: Links eine große runde Eizelle mit hellem Rand. Rechts schwimmen fünf kleine Spermienzellen, jede mit einem Kopf und einem langen Schwanz, auf die Eizelle zu. Bildunterschrift: Eine Eizelle und mehrere Spermienzellen, schematisch. Die Eizelle ist viel größer.
-
-- Aufgabe `wer-schwimmt` (unten)
 
 ### Wie es zur Befruchtung kommt
 
@@ -83,26 +81,13 @@ Viele Millionen Spermienzellen sind unterwegs, aber nur eine befruchtet die Eize
 
 - Aufgabe `weg-benennen` (unten)
 
-- Aufgabe `spermien-tage` (unten)
+- Aufgabe `zwei-faelle` (unten)
 
-- Aufgabe `kuessen` (unten)
+- Aufgabe `befruchtung-aussagen` (unten)
 
 ### Und jetzt?
 
 Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie groß das Kind nach drei Monaten ist.
-
-### Aufgabe wer-schwimmt
-
-- Aufgabe: Warum hat die Spermienzelle einen Schwanz, die Eizelle aber nicht?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Eizelle ist zu groß, um einen Schwanz zu tragen. – Es geht nicht um die Größe, sondern darum, wie sie sich bewegen.
-  - ✓ Die Spermienzelle schwimmt selbst, die Eizelle wird getragen. – Richtig. Der Schwanz treibt die Spermienzelle an.
-  - ✗ Die Spermienzelle bohrt sich mit dem Schwanz in die Eizelle. – Der Schwanz dient zum Schwimmen, nicht zum Bohren.
-  - ✗ Die Spermienzelle ist leichter, deshalb schwimmt sie. – Das Gewicht erklärt es nicht. Der Schwanz ist ihr Antrieb.
-- Lösung: Die Spermienzelle schwimmt selbst, die Eizelle wird getragen.
-- Erklärung: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle wird vom Eileiter getragen.
-- Link: [../?via=tutor#wer-schwimmt](../?via=tutor#wer-schwimmt)
 
 ### Aufgabe weg-bis-einnistung
 
@@ -120,28 +105,28 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 - Erklärung: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
 - Link: [../?via=tutor#weg-benennen](../?via=tutor#weg-benennen)
 
-### Aufgabe spermien-tage
+### Aufgabe zwei-faelle
 
-- Aufgabe: Selin fragt, ob eine Befruchtung klappen kann, wenn zwei Erwachsene am Montag Sex haben und der Eisprung erst am Donnerstag ist. Was antwortet Frau Berg?
+- Aufgabe: Fall A: Zwei Erwachsene haben am Montag Sex, der Eisprung ist am Freitag. Fall B: Der Eisprung ist am Montag, die beiden haben am Mittwoch Sex. In welchem Fall kann eine Befruchtung entstehen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nein, die Spermienzellen sterben schon nach einem Tag. – Spermienzellen leben im Körper einer Frau bis zu 5 Tage.
-  - ✗ Nein, die Eizelle ist dann noch nicht da, also treffen sie sich nie. – Die Spermienzellen können warten, bis die Eizelle kommt.
-  - ✓ Ja, die Spermienzellen können bis zu 5 Tage auf die Eizelle warten. – Richtig. Von Montag bis Donnerstag sind es 3 Tage, das reicht.
-  - ✗ Ja, aber nur, wenn die Eizelle den Spermienzellen entgegenschwimmt. – Die Eizelle schwimmt nicht, die Spermienzellen schwimmen zu ihr.
-- Lösung: Ja, die Spermienzellen können bis zu 5 Tage auf die Eizelle warten.
-- Erklärung: Spermienzellen leben bis zu 5 Tage, die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
-- Link: [../?via=tutor#spermien-tage](../?via=tutor#spermien-tage)
+  - ✓ In Fall A, denn Spermienzellen warten bis zu 5 Tage, die Eizelle lebt kürzer. – Richtig. Montag bis Freitag sind 4 Tage, das schaffen Spermienzellen.
+  - ✗ In beiden Fällen, denn Spermienzellen finden die Eizelle auch später noch. – Die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
+  - ✗ In Fall B, denn die Eizelle ist schon da, wenn die Spermienzellen kommen. – Am Mittwoch ist die Eizelle schon zwei Tage nach dem Eisprung und nicht mehr befruchtbar.
+  - ✗ In keinem Fall, denn Sex und Eisprung liegen an verschiedenen Tagen. – Sex und Eisprung müssen nicht am selben Tag liegen, weil Spermienzellen länger warten.
+- Lösung: In Fall A, denn Spermienzellen warten bis zu 5 Tage, die Eizelle lebt kürzer.
+- Erklärung: Spermienzellen leben bis zu 5 Tage, die Eizelle nur 12 bis 24 Stunden.
+- Link: [../?via=tutor#zwei-faelle](../?via=tutor#zwei-faelle)
 
-### Aufgabe kuessen
+### Aufgabe befruchtung-aussagen
 
-- Aufgabe: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, denn beim Küssen gelangen Spermienzellen in den Körper. – Beim Küssen gelangen keine Spermienzellen in die Scheide.
-  - ✗ Nein, weil beim Küssen die Eizelle nicht reift. – Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
-  - ✗ Das stimmt nur, wenn man sich sehr lange küsst. – Auch langes Küssen reicht nicht.
-  - ✓ Nein. Dafür müssen Spermienzellen in die Scheide gelangen. – Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
-- Lösung: Nein. Dafür müssen Spermienzellen in die Scheide gelangen.
-- Erklärung: Zur Befruchtung muss eine Spermienzelle zur Eizelle gelangen. Das geschieht beim Küssen nicht.
-- Link: [../?via=tutor#kuessen](../?via=tutor#kuessen)
+  - ✗ Die befruchtete Eizelle nistet sich noch im Eileiter ein. – Sie wandert weiter und nistet sich erst in der Gebärmutterschleimhaut ein.
+  - ✓ Von vielen Millionen Spermienzellen dringt nur eine in die Eizelle ein. – Richtig. Danach nimmt die Eizelle keine weitere auf.
+  - ✗ Die Eizelle schwimmt den Spermienzellen entgegen. – Die Eizelle wird getragen, die Spermienzellen schwimmen selbst.
+  - ✓ Die befruchtete Eizelle teilt sich schon auf dem Weg zur Gebärmutter. – Richtig. Sie ist dann eine kleine Kugel aus Zellen.
+- Lösung: Von vielen Millionen Spermienzellen dringt nur eine in die Eizelle ein.; Die befruchtete Eizelle teilt sich schon auf dem Weg zur Gebärmutter.
+- Erklärung: Eine Spermienzelle befruchtet. Die Eizelle teilt sich auf dem Weg und nistet sich in der Gebärmutter ein.
+- Link: [../?via=tutor#befruchtung-aussagen](../?via=tutor#befruchtung-aussagen)

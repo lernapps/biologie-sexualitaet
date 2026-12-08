@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=groesse-sagt-nichts`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=tim-spanne`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/werden-erwachsen/veraenderungen/?via=tutor#groesse-sagt-nichts`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/werden-erwachsen/veraenderungen/?via=tutor#tim-spanne`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -51,11 +51,9 @@ Die Antwort hat mit der **Pubertät** zu tun. Das ist die Zeit, in der aus Kinde
 
 Bild: Die Klasse 6b im Klassenzimmer. Von links nach rechts sind Jona, Selin, Mia, Tarek und Frau Berg zu sehen. Jona und Selin stehen links, Mia und Tarek sitzen an einem Tisch. Frau Berg steht rechts hinter ihrem Tisch mit der Fragenbox und hält einen Zettel. Bildunterschrift: Von links: Jona, Selin, Mia und Tarek (11 oder 12 Jahre alt) und Frau Berg mit der Fragenbox.
 
-- Aufgabe `groesse-sagt-nichts` (unten)
-
 ### Was in der Pubertät passiert
 
-In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt.
+In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt. Bei manchen beginnt sie auch später, bis etwa 16 Jahre ist noch normal.
 
 - **Pubertät**: Die Zeit, in der der Körper erwachsen wird.
 
@@ -68,13 +66,13 @@ Körperliche Veränderungen:
 - Wachstum | ja | ja
 - Schweiß und Pickel | ja | ja
 - Mehr Haare am Körper | ja | ja
-- Brüste wachsen | ja | teils
+- Brüste wachsen | ja | oft
 - Hoden und Penis wachsen | nein | ja
 - Regelblutung | ja | nein
 - Erster Samenerguss | nein | ja
 - Stimmbruch | kaum | stark
 
-**Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei manchen Jungen schwellen die Brüste für eine Weile an, das geht meist von allein wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Spermienzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das etwa alle 4 Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
+**Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei vielen Jungen schwellen die Brüste für eine Weile an, das geht meist von allein wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Spermienzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das etwa alle 4 Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
 
 Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Das gehört dazu, bei Mädchen und bei Jungen.
 
@@ -82,15 +80,15 @@ Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig
 
 **Merke: Es gibt kein „richtiges“ Alter**
 
-Die Zahlen 9 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch.
+Die Zahlen 9 bis 16 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch.
 
 ### Übung
 
-- Aufgabe `jona-berichtigen` (unten)
+- Aufgabe `tim-spanne` (unten)
+
+- Aufgabe `zeichen-kinder` (unten)
 
 - Aufgabe `veraenderung-ursache` (unten)
-
-- Aufgabe `zeichen-wer` (unten)
 
 - Aufgabe `fall-stimmung` (unten)
 
@@ -98,57 +96,44 @@ Die Zahlen 9 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. 
 
 Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zweiten Zettel.
 
-### Aufgabe groesse-sagt-nichts
+### Aufgabe tim-spanne
 
-- Aufgabe: In der 5b sind Lena (11, 1,55 m, merkt noch nichts), Karim (11, 1,40 m, Pickel und stärkeres Schwitzen) und Anna (10, 1,30 m, Schweiß, Achselhaare und die erste Regelblutung). Wer ist in der Pubertät am weitesten?
+- Aufgabe: Tim ist 15 und merkt bei sich noch keine Veränderung. Seine Klassenkameraden haben schon Stimmbruch. Tim fragt sich, ob mit ihm etwas nicht stimmt. Was ist nach dem, was du über die Pubertät weißt, richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Lena, denn sie ist von den dreien die größte. – Die Größe verrät das nicht, sie hängt auch von der Familie ab.
-  - ✗ Karim, denn Pickel sind das deutlichste Zeichen. – Pickel sind ein Zeichen, aber Anna hat mehr Zeichen als Karim.
-  - ✓ Anna, denn bei ihr zeigen sich die meisten Zeichen. – Richtig. Alter und Größe sagen wenig, die Zeichen zeigen den Stand.
-  - ✗ Alle drei gleich, denn sie sind fast gleich alt. – Gleich alt heißt nicht gleich weit.
-- Lösung: Anna, denn bei ihr zeigen sich die meisten Zeichen.
-- Erklärung: Man erkennt den Stand an den Zeichen, nicht an Alter oder Größe.
-- Link: [../?via=tutor#groesse-sagt-nichts](../?via=tutor#groesse-sagt-nichts)
+  - ✗ Bei Jungen fängt es oft schon mit 10 an, Tim hat die Pubertät verpasst. – Pubertät lässt sich nicht verpassen, sie beginnt bei jedem Körper von selbst.
+  - ✗ Mit 15 muss er von einem Arzt behandelt werden, damit es endlich beginnt. – Ohne weitere Gründe ist das nicht nötig, der Beginn streut weit.
+  - ✗ Wenn er mehr Sport macht und mehr isst, holt er alles schnell nach. – Sport und Essen setzen die Pubertät nicht in Gang, das tun die Hormone.
+  - ✓ Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich. – Richtig. Der Beginn streut weit. Bei Sorgen kann Tim die Kinderärztin fragen.
+- Lösung: Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich.
+- Erklärung: Die Spannen gelten für die meisten. Bei manchen beginnt die Pubertät später.
+- Link: [../?via=tutor#tim-spanne](../?via=tutor#tim-spanne)
 
-### Aufgabe jona-berichtigen
+### Aufgabe zeichen-kinder
 
-- Aufgabe: Jona behauptet, in der Pubertät verändere sich bei allen alles gleichzeitig und gleich. Welche Beobachtungen zeigen, dass er sich irrt?
-- Antwortformat: alle richtigen Antworten wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tarek und Jona sind beide 11 und gleich groß. – Das widerspricht Jona nicht.
-  - ✓ Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er an. – Richtig. Gleich alt, aber nicht gleich weit.
-  - ✓ Anna hat mit 10 schon Pickel, ihre Freundin Lisa mit 12 noch nicht. – Richtig. Auch Pickel beginnen bei jedem zu einer anderen Zeit.
-  - ✓ Mia wuchs zuerst und schwitzte später mehr. Bei Selin war es umgekehrt. – Richtig. Auch die Reihenfolge ist nicht bei allen gleich.
-- Lösung: Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er an.; Anna hat mit 10 schon Pickel, ihre Freundin Lisa mit 12 noch nicht.; Mia wuchs zuerst und schwitzte später mehr. Bei Selin war es umgekehrt.
-- Erklärung: Beginn, Reihenfolge und Tempo sind bei jedem anders.
-- Link: [../?via=tutor#jona-berichtigen](../?via=tutor#jona-berichtigen)
+- Aufgabe: Drei Kinder erzählen, was sie bei sich bemerken. Ordne zu, was das Zeichen allein über das Geschlecht verrät.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Kind 1 hat die erste Regelblutung. – Es ist sicher ein Mädchen.; Kind 2 merkt, dass Hoden und Penis wachsen. – Es ist sicher ein Junge.; Kind 3 schwitzt mehr und hat Pickel. – Es kann ein Mädchen oder ein Junge sein.
+- Erklärung: Regelblutung gibt es nur bei Mädchen, Hoden und Penis nur bei Jungen. Schweiß und Pickel haben beide.
+- Link: [../?via=tutor#zeichen-kinder](../?via=tutor#zeichen-kinder)
 
 ### Aufgabe veraenderung-ursache
 
 - Aufgabe: Ordne jeder Beobachtung die passende Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Jan wäscht sich dreimal am Tag und hat trotzdem Pickel. – Die Haut bildet mehr Fett, das liegt an den Hormonen.; Bens Stimme quietscht plötzlich beim Sprechen. – Der Kehlkopf wächst, und die Stimme muss sich erst einstellen.; Anna schwitzt viel stärker als früher. – Die Schweißdrüsen arbeiten durch die Hormone mehr.
-- Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
+- Lösung: Jan wäscht sich dreimal am Tag und hat trotzdem Pickel. – Die Haut bildet durch Hormone mehr Fett, das verstopft die Poren.; Bens Stimme quietscht plötzlich beim Sprechen. – Der Kehlkopf wächst, die Stimme muss sich erst neu einstellen.; Anna schwitzt viel stärker als früher. – Die Schweißdrüsen arbeiten durch Hormone mehr als vorher.
+- Erklärung: Pickel kommen vom Fett der Haut, nicht von Schmutz. Die Stimme kippt, weil der Kehlkopf wächst.
 - Link: [../?via=tutor#veraenderung-ursache](../?via=tutor#veraenderung-ursache)
-
-### Aufgabe zeichen-wer
-
-- Aufgabe: Ordne jedem Zeichen zu, bei wem es vorkommt.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Erste Regelblutung – Nur bei Mädchen.; Deutlicher Stimmbruch – Vor allem bei Jungen.; Schweiß und Pickel – Bei Mädchen und Jungen.
-- Erklärung: Manche Zeichen gibt es bei beiden, manche eher bei einem Geschlecht.
-- Link: [../?via=tutor#zeichen-wer](../?via=tutor#zeichen-wer)
 
 ### Aufgabe fall-stimmung
 
-- Aufgabe: Tarek ist seit Wochen oft traurig, isst kaum noch und will nicht mehr mit Freunden spielen. Jona sagt, das gehöre eben zur Pubertät. Was ist die beste Antwort?
+- Aufgabe: Mia ist vor Klassenarbeiten gereizt und war nach einem Streit mit ihrer Freundin einen Nachmittag traurig. Abends war sie wieder gut drauf. Tarek ist seit Wochen traurig, isst kaum noch und will keine Freunde treffen. Wo ist es Zeit, mit einer Vertrauensperson zu sprechen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jona hat recht, da muss Tarek jetzt einfach durch. – Stimmungswechsel gehören dazu, Dauertraurigkeit aber nicht einfach.
-  - ✓ Das ist normal, aber so lange Traurigkeit gehört besprochen. – Richtig. Eltern, Lehrkräfte oder die Nummer gegen Kummer, 116 111, helfen.
-  - ✗ Mia soll Tarek aufmuntern, dann ist es bald vorbei. – Aufmuntern allein reicht nicht, wenn es lange anhält.
-  - ✗ Tarek soll es für sich behalten, bis es vergeht, und nichts sagen. – Für sich behalten macht es oft schwerer.
-- Lösung: Das ist normal, aber so lange Traurigkeit gehört besprochen.
-- Erklärung: Stimmungswechsel sind normal. Hält die Traurigkeit lange an, redet man mit einer Vertrauensperson.
+  - ✗ Bei beiden gleich, denn Traurigkeit ist immer ein Grund zu reden. – Kurze Stimmungswechsel gehören zur Pubertät und sind noch kein Grund zur Sorge.
+  - ✓ Bei Tarek, denn seine Traurigkeit hält schon Wochen an. – Richtig. Dauert sie lange, hilft ein Gespräch, auch bei 116 111.
+  - ✗ Bei Mia, denn sie hat gleich mehrere Stimmungen an einem Tag. – Schneller Wechsel ist typisch für die Pubertät, Mia geht es abends wieder gut.
+  - ✗ Bei keinem, denn beides gehört eben zur Pubertät. – Wochenlange Traurigkeit gehört besprochen, auch wenn Stimmungswechsel normal sind.
+- Lösung: Bei Tarek, denn seine Traurigkeit hält schon Wochen an.
+- Erklärung: Kurze Stimmungswechsel sind normal. Hält die Traurigkeit Wochen an, sprich mit jemandem.
 - Link: [../?via=tutor#fall-stimmung](../?via=tutor#fall-stimmung)
