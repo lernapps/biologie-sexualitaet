@@ -112,6 +112,7 @@ blocks:
           - Mehr Deo benutzen.
           - Die Scheide mit Seife auswaschen.
         explanation: Zu jeder Situation gehört eine passende Pflege. Deo oder Seife in der Scheide helfen nicht.
+      # ordering+
       - type: ordering
         id: haende-waschen
         text: Bring das Händewaschen in die richtige Reihenfolge.

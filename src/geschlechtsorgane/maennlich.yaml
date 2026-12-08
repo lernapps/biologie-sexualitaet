@@ -115,6 +115,7 @@ blocks:
         distractors:
           - Eileiter
         explanation: Die Bilder zeigen die Organe in einem Schnitt von der Seite. Hoden und Nebenhoden liegen zusammen im Hodensack.
+      # ordering+
       - type: ordering
         id: weg-der-spermien
         text: Bring den Weg der Spermienzellen vom Entstehen bis nach draußen in die richtige Reihenfolge.
