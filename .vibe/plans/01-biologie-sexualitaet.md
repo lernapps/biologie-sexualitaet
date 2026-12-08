@@ -116,6 +116,26 @@ Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
 - Nicht behoben, offen für Welle 2 oder den Orchestrator: Reihenfolge-Übungen („ordering+“, warten auf den Ausbau); Hormone nur als Wort; Pille nur in einem Satz erklärt; Tabelle der Pubertätszeichen nennt Wörter vor ihrer Erklärung (Verweis auf das nächste Kapitel); Zeitleiste zeigt für die 40. Woche nur ein Symbol; Marker verdecken in Zeichnungen kleine Teile; Abstand der Schwierigkeit steigt nur wenig (kein seitenübergreifender Fall).
 - Funde an der Plattform: `vp dev` lieferte einmal „module is not defined“ (500) (`vp build` und `vp preview` sauber); Wikimedia drosselt (429).
 
+
+**Messung des Anspruchs der Übungen (Runde 3, 2026-12-08, nach Überarbeitung; zwei Sub-Agenten, Lernende 11 Jahre und Fachprüfer; Verdikte: trivial = fast sicher ohne Seite lösbar, erratbar = mindestens 40 % Treffer durch Ausschluss und Form, Wiedergabe = Seite nötig, nur abfragen, AED = Anwenden, Erklären, Deuten mit Seite). 51 Übungen.**
+
+| Seite | Übungen | Fachprüfer: AED · Wiedergabe+AED | Lernende: AED · Wiedergabe+AED |
+|---|---|---|---|
+| veraenderungen | 5 | 0 · 1 (20 %) | 0 · 0 (0 %) |
+| koerperpflege | 6 | 1 · 3 (50 %) | 1 · 2 (33 %) |
+| nein-sagen | 7 | 0 · 0 (0 %) | 0 · 0 (0 %) |
+| maennlich | 5 | 0 · 2 (40 %) | 0 · 2 (40 %) |
+| weiblich | 4 | 0 · 1 (25 %) | 0 · 2 (50 %) |
+| zyklus | 5 | 1 · 3 (60 %) | 0 · 1 (20 %) |
+| befruchtung | 5 | 1 · 1 (20 %) | 1 · 2 (40 %) |
+| schwangerschaft | 5 | 1 · 4 (80 %) | 0 · 1 (20 %) |
+| geburt-schutz | 5 | 0 · 0 (0 %) | 0 · 0 (0 %) |
+| verhuetung | 4 | 0 · 2 (50 %) | 0 · 2 (50 %) |
+| **Summe** | **51** | trivial 23, erratbar 11, Wiedergabe 13, AED 4 (W+AED 33 %) | trivial 28, erratbar 11, Wiedergabe 10, AED 2 (W+AED 24 %) |
+
+Verlauf: Runde 1 (Fachprüfer) AED 0 % bis 25 % je Seite, etwa 25 % nicht erratbar; Runde 2 (Lernende) 3 von 54 AED, 28 trivial. Das Ziel „keine triviale oder erratbare Übung, mindestens die Hälfte je Seite mehr als Wiedergabe“ ist **nicht erreicht**.
+Ursachen laut Prüfern: (1) Fall mit Person ist oft nur Format: Die Behauptung der Figur ist in allen neun Behauptungsfällen falsch, die richtige Option ist die abwägende („normal“, „besprechen“). (2) Länge: richtige Option bei 12 von 28 Einzelauswahlen die längste (43 %), Position C 39 %, B 29 %, D 21 %, A 11 %; absolute Wörter in 35 % der falschen, 11 % der richtigen Optionen. (3) Wortecho zwischen Frage und Option (Schweiß/Schweißdrüsen). (4) Die Regel steht im Aufgabentext (eisprung-32, naechste-blutung, gewicht-faktor). (5) Absurde Distraktoren. Vorschlag in den Berichten: Datenfälle mit Zahlen, die erst die Seite deutet; Grenzfälle; Tabellen; Bildfälle; mehr `number`, Zuordnung ohne Wortecho; eine Übung als Komponente (Regler auf einen Tag stellen).
+
 **Wie die Lernenden üben (Muster aus `lernapps-exercise-patterns`, Biologie):** benennen/zuordnen mit `labelled-figure` und `matching` (Organe, Verhütungsmethode ↔ Wirkung); Reihenfolge mit `ordering` (Zyklustage, Weg der Spermien, Geburtsphasen; „ordering+“ bei Seiten, die vom Ausbau profitieren); Urteilen mit `true-false` und Begründung in der Rückmeldung (Fehlvorstellungen); Ablesen am Zykluskalender und an der Zeitleiste (Größen, Monate); Fälle der Figuren mit `single-choice` (Ja, Nein, Hilfe holen: erwünschte Nähe oder Übergriff); `number` für Zyklus- und Schwangerschaftsrechnungen (Tage, Wochen). Keine Übung fragt nach dem eigenen Körper, eigenen Erfahrungen oder Gefühlen; immer die Figuren.
 
 ## Explore
