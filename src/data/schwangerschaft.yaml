@@ -3,7 +3,7 @@
 - woche: 4
   kind: mohn
   vergleich: ein Mohnsamen
-  wert: Zwei Wochen nach der Befruchtung ist der Keim kaum größer als ein Mohnsamen.
+  wert: Zwei Wochen nach der Befruchtung ist der Embryo kaum größer als ein Mohnsamen.
   neu: Die kleine Zellkugel hat sich in der Schleimhaut der Gebärmutter eingenistet.
 - woche: 8
   kind: traube
@@ -14,7 +14,7 @@
   kind: aprikose
   vergleich: eine Aprikose
   wert: Ende der 12. Woche ist das Kind etwa so groß wie eine Aprikose und wiegt rund 20 Gramm.
-  neu: Ab etwa der 9. Woche nach der Befruchtung heißt das Kind Fötus.
+  neu: Ab etwa der 11. Woche der Zählung heißt das Kind Fötus.
 - woche: 20
   kind: melone
   vergleich: eine Honigmelone

@@ -161,7 +161,7 @@ function pick(value: number): void {
 }
 .zyklus-strip {
   display: grid;
-  grid-template-columns: repeat(14, 1fr);
+  grid-template-columns: repeat(7, 1fr);
   gap: 2px;
 }
 .zyklus-cell {

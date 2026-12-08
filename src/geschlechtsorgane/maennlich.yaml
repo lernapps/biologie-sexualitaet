@@ -46,6 +46,9 @@ blocks:
         term: Spermienzelle
         explanation: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
       - type: definition
+        term: Drüse
+        explanation: Ein Organ, das einen Stoff bildet, zum Beispiel eine Flüssigkeit.
+      - type: definition
         term: Keimdrüse
         explanation: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
       - type: text

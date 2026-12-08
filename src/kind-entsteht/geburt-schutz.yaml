@@ -18,7 +18,7 @@ blocks:
     blocks:
       - type: single-choice
         id: fall-wein
-        text: Auf der Hochzeit sagt Aylins Mann, ein Schluck Sekt zum Anstoßen sei doch nichts. Was sagt Frau Berg dazu?
+        text: Selins Tante Aylin ist schwanger. Auf einer Hochzeit sagt ihr Mann, ein Schluck Sekt zum Anstoßen sei doch nichts. Was sagt Frau Berg dazu?
         options:
           - text: Ein Schluck schadet nicht, mehr aber nicht.
             correct: false
@@ -57,7 +57,7 @@ blocks:
           - ["Vorsorge", "Regelmäßige Termine zeigen früh, ob alles gut ist"]
       - type: text
         text: |
-          Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen stehen. Die Krankenkassen bezahlen sie.
+          Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen stehen. Die Krankenkassen, also die Versicherungen, bezahlen sie.
   - type: section
     id: merke
     title: Merke
@@ -66,7 +66,7 @@ blocks:
         title: Fakt oder Wertung
         blocks:
           - type: text
-            text: "„Alkohol gelangt zum Kind“ ist ein Fakt, den man nachprüfen kann. „Wer trinkt, ist verantwortungslos“ ist eine Wertung. Gründe für den Schutz sind Fakten. Wertungen helfen niemandem."
+            text: "„Alkohol gelangt zum Kind“ ist ein Fakt, den man nachprüfen kann. „Wer trinkt, ist verantwortungslos“ ist eine Wertung. Gründe für den Schutz sind Fakten. Wertungen sind Meinungen, keine Gründe."
   - type: section
     id: uebung
     title: Übung
@@ -77,7 +77,7 @@ blocks:
         text: Bring die Phasen der Geburt in die richtige Reihenfolge.
         items:
           - Die Wehen beginnen, der Muttermund öffnet sich langsam.
-          - Mit den Presswehen wird das Kind geboren.
+          - Die Mutter presst mit, und das Kind wird geboren.
           - Die Plazenta löst sich und kommt heraus.
         explanation: Zuerst öffnet sich der Muttermund, dann wird das Kind geboren, zuletzt kommt die Plazenta als Nachgeburt.
       - type: multiple-choice

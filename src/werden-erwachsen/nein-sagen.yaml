@@ -63,9 +63,9 @@ blocks:
           - ["Schweigen", "nicht verlangt", "verlangt"]
       - type: text
         text: |
-          **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
+          **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Wer ein Kind an privaten Stellen berührt, zum Beispiel zwischen den Beinen, berührt es sexuell. Das nennt man sexuellen Missbrauch, und es ist verboten. Erwachsene und ältere Jugendliche dürfen das nicht. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
-          Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist.
+          Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist. Auch Erwachsene können dort anrufen.
   - type: section
     id: merke
     title: Merke
@@ -115,18 +115,18 @@ blocks:
         explanation: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
       - type: single-choice
         id: foto-weiterschicken
-        text: Mia hat ein peinliches Foto von Selin. Darf sie es in den Klassenchat schicken?
+        text: Tarek hat ein peinliches Foto von Jona. Darf er es in den Klassenchat schicken?
         options:
           - text: Ja, es ist ja nur ein Spaß für die Klasse.
             correct: false
-            info: Auch ein Spaß ist ein Eingriff, wenn Selin es nicht will.
-          - text: Ja, weil Mia das Foto selbst gemacht hat.
+            info: Auch ein Spaß ist ein Eingriff, wenn Jona es nicht will.
+          - text: Ja, weil Tarek das Foto selbst gemacht hat.
             correct: false
             info: Wer ein Foto macht, darf es nicht automatisch weiterschicken.
-          - text: Nein, nur Selin entscheidet, wer das Foto sieht.
+          - text: Nein, nur Jona entscheidet, wer das Foto sieht.
             correct: true
             info: Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-          - text: Ja, wenn sie Selin vorher kurz Bescheid sagt.
+          - text: Ja, wenn er Jona vorher kurz Bescheid sagt.
             correct: false
             info: Bescheid sagen reicht nicht.
         explanation: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
@@ -151,7 +151,7 @@ blocks:
         id: situation-reaktion
         text: Ordne jeder Situation die passende Reaktion zu.
         pairs:
-          - left: Ein Freund sagt beim Kitzeln Stopp.
+          - left: Eine Mitschülerin sagt bei einem Spiel Stopp.
             right: Sofort aufhören.
           - left: Jemand übergeht dein Nein.
             right: Weggehen und es einer Vertrauensperson erzählen.

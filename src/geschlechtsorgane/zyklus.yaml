@@ -110,7 +110,7 @@ blocks:
         explanation: Der Zyklus beginnt mit der Blutung. Dann wächst die Schleimhaut, es folgt der Eisprung, und danach wartet die dicke Schleimhaut auf eine befruchtete Eizelle.
       - type: number
         id: eisprung-32
-        text: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor der nächsten Blutung liegt. An welchem Tag des Zyklus ist er dann?
+        text: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor dem letzten Tag des Zyklus liegt, wie im Kalender. An welchem Tag des Zyklus ist er dann?
         answer: 18
         tolerance: 0
         unit: Tag

@@ -23,7 +23,7 @@ blocks:
         source: "Vereinfachte Neuzeichnung nach Scheme female reproductive system-de-2.svg (CDC, Mysid, Hic et nunc; gemeinfrei; Wikimedia Commons), Bearbeitung Oliver Jägle"
         licence: CC-BY-SA-4.0
       - type: text
-        text: Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Die Namen lernst du gleich.
+        text: Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Gleich siehst du die Namen.
   - type: section
     id: erklaerung
     title: Aufbau und Aufgaben
@@ -36,7 +36,7 @@ blocks:
         explanation: Die äußeren weiblichen Geschlechtsorgane. Man sieht sie von außen.
       - type: text
         text: |
-          Die Farben und Muster zeigen die Art: **Keimdrüsen** violett mit Punkten, **Wege** orange mit Streifen. Zu den Wegen zählen hier auch Gebärmutter und Scheide.
+          Die Farben und Muster zeigen die Art: **Keimdrüsen** violett mit Punkten, **Wege** orange mit Streifen. Zu den Wegen zählen hier auch Gebärmutter und Scheide. Eierstöcke und Eileiter gibt es links und rechts, Gebärmutter und Scheide nur einmal in der Mitte.
       - type: labelled-figure
         image: images/weiblich-innen.svg
         alt: "Schema der inneren weiblichen Geschlechtsorgane von vorn. Marker: 1 Eierstock links neben der Gebärmutter, 2 Eileiter links oben, 3 Gebärmutter in der Mitte, 4 Gebärmutterhals unter der Gebärmutter, 5 Scheide ganz unten."
@@ -107,8 +107,8 @@ blocks:
               - { marker: "3", x: 50, y: 38.4, text: Gebärmutter }
               - { marker: "5", x: 50, y: 80.4, text: Scheide }
         distractors:
-          - Harnblase
-        explanation: Eierstock, Eileiter, Gebärmutter und Scheide gehören zu den inneren Organen. Hoden gibt es nur bei Jungen.
+          - Gebärmutterschleimhaut
+        explanation: Die Schleimhaut kleidet das Innere der Gebärmutter aus. Sie ist kein eigenes Organ im Bild.
       - type: matching
         id: organ-aufgabe
         text: Ordne jedem Organ seine Aufgabe zu.
