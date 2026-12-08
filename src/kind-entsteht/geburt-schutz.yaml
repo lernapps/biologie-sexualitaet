@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Geburt und Schutz in der Schwangerschaft
+description: Die Geburt beschreiben und begründen, wie eine Schwangere ihr Kind vor Gesundheitsrisiken schützt.
+competencies: [schwangerschaft-und-geburt]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der Zettel lautet: „Wie kommt das Baby wieder heraus, und was darf eine Schwangere nicht tun?“
+
+          Am Ende dieser Seite kannst du die **Geburt** beschreiben und begründen, wie eine Schwangere ihr Kind vor Gesundheitsrisiken schützt.
+  - type: section
+    id: einstieg
+    title: Ein Fall
+    blocks:
+      - type: single-choice
+        id: fall-wein
+        text: Selins Tante Aylin ist schwanger. Auf einem Fest bietet ihr jemand ein kleines Glas Wein an, nur zum Anstoßen. Was ist am besten?
+        options:
+          - text: Sie trinkt das Glas, denn so wenig schadet nicht.
+            correct: false
+            info: Auch wenig Alkohol gelangt zum Kind. Es gibt keine Menge, die sicher unbedenklich ist.
+          - text: Sie nippt nur kurz, denn dann merkt das Kind es kaum.
+            correct: false
+            info: Auch ein Nippen bringt Alkohol ins Blut und über die Plazenta zum Kind.
+          - text: Sie trinkt keinen Alkohol, weil er über die Plazenta zum Kind gelangt.
+            correct: true
+            info: Richtig. Das Kind hat dann denselben Alkoholspiegel wie die Mutter.
+          - text: Sie trinkt ihn nur im ersten Monat nicht, danach geht es.
+            correct: false
+            info: In der ganzen Schwangerschaft sollte sie auf Alkohol verzichten.
+        explanation: Alkohol gelangt über Plazenta und Nabelschnur zum Kind. Darum verzichten Schwangere ganz darauf.
+  - type: section
+    id: erklaerung
+    title: Geburt und Schutz
+    blocks:
+      - type: definition
+        term: Wehen
+        explanation: Die Gebärmutter zieht sich zusammen. Sie helfen, das Kind auf die Welt zu bringen.
+      - type: definition
+        term: Muttermund
+        explanation: Die Öffnung der Gebärmutter nach unten. Sie ist in der Schwangerschaft geschlossen und öffnet sich bei der Geburt.
+      - type: text
+        text: |
+          Die Geburt hat drei Phasen. Zuerst kommen die **Wehen**, und der **Muttermund** öffnet sich bis auf etwa 10 Zentimeter. Das ist die längste Phase, beim ersten Kind oft viele Stunden. Dann wird das Kind mit Presswehen geboren. Zuletzt löst sich die Plazenta und kommt als Nachgeburt heraus. Eine Hebamme oder eine Ärztin begleitet die Geburt. Manchmal ist ein **Kaiserschnitt** nötig, eine Operation, bei der das Kind durch die Bauchdecke geholt wird.
+      - type: table
+        caption: Wie sich eine Schwangere schützt
+        header: ["Was", "Warum"]
+        rowHeaders: true
+        rows:
+          - ["Kein Alkohol", "Alkohol gelangt zum Kind, es hat denselben Spiegel"]
+          - ["Nicht rauchen", "Rauch enthält rund 250 giftige Stoffe, viele erreichen das Kind"]
+          - ["Medikamente", "Nur nach Rücksprache, auch rezeptfreie"]
+          - ["Vorsorge", "Regelmäßige Termine zeigen früh, ob alles gut ist"]
+      - type: text
+        text: |
+          Zur **Vorsorge** gehört der Mutterpass, in dem alle Untersuchungen stehen. Die Krankenkassen übernehmen die Kosten.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Fakt oder Wertung
+        blocks:
+          - type: text
+            text: "„Alkohol gelangt zum Kind“ ist ein Fakt, den man nachprüfen kann. „Wer trinkt, ist verantwortungslos“ ist eine Wertung. Gründe für den Schutz sind Fakten. Wertungen helfen niemandem."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: geburtsphasen
+        text: Bring die Phasen der Geburt in die richtige Reihenfolge.
+        items:
+          - Die Wehen beginnen, der Muttermund öffnet sich langsam.
+          - Mit den Presswehen wird das Kind geboren.
+          - Die Plazenta löst sich und kommt heraus.
+        explanation: Zuerst öffnet sich der Muttermund, dann wird das Kind geboren, zuletzt kommt die Plazenta als Nachgeburt.
+      - type: multiple-choice
+        id: fakten-erkennen
+        text: Welche Aussagen sind Fakten und keine Wertungen?
+        options:
+          - text: Alkohol gelangt über die Plazenta zum Kind.
+            correct: true
+            info: Richtig. Das lässt sich nachprüfen und gilt für alle Schwangeren.
+          - text: Wer in der Schwangerschaft trinkt, ist verantwortungslos.
+            correct: false
+            info: Das ist eine Wertung über einen Menschen, kein nachprüfbarer Fakt.
+          - text: Tabakrauch enthält rund 250 giftige Stoffe.
+            correct: true
+            info: Richtig. Viele davon gelangen über die Nabelschnur zum Kind.
+          - text: Eine gute Mutter hört sofort mit allem auf, was Spaß macht.
+            correct: false
+            info: Das ist eine Wertung, und sie trifft auch sachlich nicht zu.
+        explanation: Fakten kann man nachprüfen. Wertungen drücken eine Meinung über Menschen aus.
+      - type: single-choice
+        id: fall-tabletten
+        text: Tante Aylin hat Kopfschmerzen. Im Schrank liegen rezeptfreie Tabletten. Was ist richtig?
+        options:
+          - text: Rezeptfreie Tabletten sind immer harmlos, sie nimmt eine.
+            correct: false
+            info: Auch rezeptfreie Medikamente können dem Kind schaden.
+          - text: Sie fragt vorher in der Apotheke oder bei der Ärztin, ob sie passen.
+            correct: true
+            info: Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
+          - text: Sie nimmt eine halbe, dann ist es nur halb so schlimm.
+            correct: false
+            info: Auch eine halbe Tablette kann zum Kind gelangen. Der Rat bleibt, erst zu fragen.
+          - text: Sie wartet, bis das Kind geboren ist, und hält Schmerzen aus.
+            correct: false
+            info: Das muss sie nicht. Eine Ärztin kann sagen, was erlaubt ist.
+        explanation: Medikamente nur nach Rücksprache, auch wenn sie rezeptfrei sind.
+      - type: matching
+        id: schutz-grund
+        text: Ordne jedem Schutz seinen Grund zu.
+        pairs:
+          - left: Kein Alkohol
+            right: Er gelangt über die Plazenta zum Kind.
+          - left: Nicht rauchen
+            right: Viele giftige Stoffe erreichen das Kind.
+          - left: Vorsorge
+            right: Sie zeigt früh, wenn etwas nicht stimmt.
+        distractors:
+          - Das Kind wird sonst zu groß.
+        explanation: Jeder Schutz hat einen Grund, der aus der Versorgung über Plazenta und Nabelschnur folgt.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, dass ein Kind entsteht?“"

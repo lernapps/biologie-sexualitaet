@@ -1,0 +1,167 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verhütung
+description: Methoden der Empfängnisverhütung beschreiben und erklären, warum Kondome auch vor Infektionen schützen.
+competencies: [verhuetung]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der letzte Zettel dieses Kapitels lautet: „Wie verhindert man, dass ein Kind entsteht?“
+
+          Am Ende dieser Seite kannst du **Methoden der Verhütung** beschreiben und erklären, warum Kondome auch vor Infektionen schützen.
+  - type: section
+    id: einstieg
+    title: Wo kann man eingreifen?
+    blocks:
+      - type: text
+        text: Ein Kind kann nur entstehen, wenn eine Spermienzelle auf eine Eizelle trifft und sich die Zellkugel einnistet. Im Kalender kennst du den Eisprung. Ziehe den Regler zum Eisprung und schau, was dann passiert.
+      - type: vue-component
+        id: kalender
+        component: Zykluskalender
+        props:
+          sliderLabel: Tag des Zyklus
+          dayLabel: "Tag {day} von {days}"
+          resetLabel: Zurück zu Tag 1
+          textBlutung: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen. Das ist die Regelblutung.
+          textAufbau: Im Eierstock reift eine Eizelle heran. Die Gebärmutterschleimhaut wächst wieder.
+          textEisprung: Die reife Eizelle springt aus dem Eierstock in den Eileiter. Das ist der Eisprung.
+          textVorbereitung: Die Schleimhaut ist dick und bereit. Wird die Eizelle nicht befruchtet, löst sie sich auf, und die Schleimhaut wird später abgestoßen.
+          schemaLabel: "Schema von Eierstock, Eileiter und Gebärmutter. {phase}"
+          legendEgg: Eizelle
+          legendLining: Gebärmutterschleimhaut
+          legendBleeding: Tage mit Blutung
+          legendOvulation: Tag des Eisprungs (Rahmen)
+          start: 14
+        nojs: |
+          Ein Kalender mit 28 Tagen. Tag 1 bis 5: Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung. Tag 15 bis 28: Die Schleimhaut ist dick, danach wird sie abgestoßen, wenn keine Eizelle befruchtet wurde.
+      - type: single-choice
+        id: pille-eisprung
+        text: Die Pille verhindert den Eisprung. Welcher Tag im Kalender fällt damit weg?
+        options:
+          - text: Tag 3, weil dann die Blutung ist.
+            correct: false
+            info: An Tag 3 ist die Regelblutung. Sie kommt bei der Pille meist weiter, nur der Eisprung fehlt.
+          - text: Tag 14, weil dann die Eizelle springt.
+            correct: true
+            info: Richtig. Ohne Eisprung gibt es keine Eizelle, die befruchtet werden kann.
+          - text: Tag 20, weil dann die Schleimhaut dick ist.
+            correct: false
+            info: Die dicke Schleimhaut ist nicht das, was die Pille verhindert.
+          - text: Tag 28, weil dann der Zyklus endet.
+            correct: false
+            info: Der Zyklus endet immer. Die Pille greift beim Eisprung ein.
+        explanation: Die Pille verhindert den Eisprung. Ohne Eizelle kann kein Kind entstehen.
+  - type: section
+    id: erklaerung
+    title: Methoden der Verhütung
+    blocks:
+      - type: definition
+        term: Verhütung
+        explanation: Alles, was eine Schwangerschaft verhindert.
+      - type: definition
+        term: Kondom
+        explanation: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Samenflüssigkeit bleibt darin.
+      - type: figure
+        image: images/verhuetung-mittel.svg
+        alt: "Drei Karten nebeneinander. Links ein Kondom in blauer Verpackung, in der Mitte eine Pillenpackung mit Tabletten, rechts eine Spirale in T-Form mit zwei Fäden."
+        caption: Kondom, Pille und Spirale.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: table
+        caption: Wie die drei Methoden wirken
+        header: ["Methode", "Wirkung", "Schutz"]
+        rowHeaders: true
+        rows:
+          - ["Kondom", "Spermien kommen nicht zur Eizelle", "ja"]
+          - ["Pille", "kein Eisprung", "nein"]
+          - ["Spirale", "Spermien weniger beweglich, Einnistung schwerer", "nein"]
+      - type: text
+        text: |
+          Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Spirale verhindern nur eine Schwangerschaft. Die Pille und die Spirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher.
+          Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia. Die Beratung unterliegt der Schweigepflicht.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Zwei Ziele, zwei Fragen
+        blocks:
+          - type: text
+            text: Verhütung hat zwei Ziele, nämlich keine Schwangerschaft und kein Ansteckungsrisiko. Nur das Kondom schützt vor beidem. Auch beim ersten Mal kann eine Schwangerschaft entstehen, denn man weiß nicht genau, wann der erste Eisprung kommt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: methode-wirkung
+        text: Ordne jeder Methode zu, wie sie eine Schwangerschaft verhindert.
+        pairs:
+          - left: Kondom
+            right: Die Spermienzellen kommen nicht zur Eizelle.
+          - left: Pille
+            right: Der Eisprung findet nicht statt.
+          - left: Kupferspirale
+            right: Die Spermienzellen werden weniger beweglich, die Einnistung wird schwerer.
+        distractors:
+          - Die Eizelle wird nach dem Eisprung zerstört.
+        explanation: Jede Methode greift an einer anderen Stelle ein. Beim Kondom treffen sich die Zellen gar nicht.
+      - type: single-choice
+        id: kondom-infektion
+        text: Selin fragt, warum ein Kondom auch vor Infektionen schützt, die Pille aber nicht. Was antwortet Frau Berg?
+        options:
+          - text: Die Pille wirkt im Blut, das Kondom bleibt an der Haut.
+            correct: false
+            info: Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
+          - text: Das Kondom verhindert den Kontakt mit Körperflüssigkeiten und Schleimhaut.
+            correct: true
+            info: Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
+          - text: Das Kondom tötet alle Krankheitserreger ab.
+            correct: false
+            info: Es tötet keine Erreger. Es hält sie nur zurück.
+          - text: Die Pille ist zu schwach, um Erreger zu stoppen.
+            correct: false
+            info: Es geht nicht um Stärke. Die Pille wirkt auf den Eisprung, nicht auf Erreger.
+        explanation: Das Kondom verhindert den Kontakt, über den Erreger übertragen werden. Die Pille wirkt nur auf den Eisprung.
+      - type: single-choice
+        id: fall-erstes-mal
+        text: Mia hört von einer Freundin, beim ersten Mal könne man nicht schwanger werden. Was stimmt?
+        options:
+          - text: Das stimmt, denn der Körper ist noch nicht so weit.
+            correct: false
+            info: Man weiß nicht, wann der erste Eisprung kommt. Er kann schon da sein.
+          - text: Das stimmt nur, wenn es vor der ersten Regelblutung ist.
+            correct: false
+            info: Der erste Eisprung kommt oft vor der ersten Regelblutung. Dann ist man schon fruchtbar.
+          - text: Das stimmt nicht, auch beim ersten Mal kann eine Schwangerschaft entstehen.
+            correct: true
+            info: Richtig. Sobald der erste Eisprung da war, kann eine Eizelle befruchtet werden.
+          - text: Das stimmt nur an den Tagen mit Blutung.
+            correct: false
+            info: Spermienzellen leben bis zu 5 Tage. Auch dann kann eine Schwangerschaft entstehen.
+        explanation: Beim ersten Mal kann man schwanger werden, denn niemand weiß, wann der erste Eisprung war.
+      - type: multiple-choice
+        id: beratung
+        text: Wohin kann sich Mia wenden, wenn sie Fragen zu Verhütung hat?
+        options:
+          - text: Zu einer Frauenärztin oder einem Frauenarzt.
+            correct: true
+            info: Richtig. Die Beratung ist vertraulich.
+          - text: Zu pro familia, einer Beratungsstelle.
+            correct: true
+            info: Richtig. Dort wird kostenlos beraten, und alles bleibt vertraulich.
+          - text: In irgendein Internetforum, dort weiß jeder Bescheid.
+            correct: false
+            info: Im Forum kann jeder schreiben, auch ohne Fachwissen. Das ist nicht verlässlich.
+          - text: Nur zu den Eltern, sonst darf niemand beraten.
+            correct: false
+            info: Beratungsstellen dürfen beraten und müssen schweigen. Die Eltern sind eine Möglichkeit, aber nicht die einzige.
+        explanation: Fachleute beraten vertraulich. Eltern sind eine gute Wahl, aber nicht die einzige.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Damit sind alle Zettel dieses Kapitels beantwortet. Später lernst du mehr: Hormone im Zyklus, Verhütungsmethoden im Vergleich und der Schutz vor Infektionen."

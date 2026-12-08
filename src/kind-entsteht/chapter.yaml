@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie ein Kind entsteht
+summary: Du lernst, wie aus Eizelle und Spermienzelle ein Kind entsteht, wie Schwangerschaft und Geburt ablaufen und wie Verhütung eine Schwangerschaft verhindert.
+pages: [befruchtung, schwangerschaft, geburt-schutz, verhuetung]

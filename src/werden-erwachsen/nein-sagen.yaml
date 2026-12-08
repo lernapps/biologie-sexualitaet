@@ -85,51 +85,82 @@ blocks:
         options:
           - text: Selin freut sich über eine Umarmung ihrer Oma.
             correct: false
-            info: Das ist erwünschte Nähe. Selin will sie, und es fühlt sich gut an.
+            info: Das ist gewollte Nähe. Selin will sie, und es fühlt sich gut an.
           - text: Ein Onkel will Mia küssen, obwohl sie Nein sagt.
             correct: true
             info: Richtig. Er achtet ihr Nein nicht.
           - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
             correct: false
-            info: Das ist erwünschte Nähe. Beide wollen es.
-          - text: Ein älterer Junge hält Tarek fest und sagt, das sei ihr Geheimnis.
+            info: Das ist gewollte Nähe. Beide wollen es.
+          - text: Ein älterer Junge hält Tarek fest, obwohl der wegwill.
             correct: true
-            info: Richtig. Er übergeht Tareks Willen und verlangt Schweigen.
+            info: Richtig. Er übergeht Tareks Willen.
         explanation: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
-      - type: single-choice
-        id: geheimnis
-        text: Tarek hat ein Geheimnis. Er bekommt davon Bauchschmerzen und hat Angst. Er hat versprochen, es nicht zu verraten. Was gilt?
+      - type: multiple-choice
+        id: geheimnisse
+        text: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
         options:
-          - text: Ein Versprechen muss man immer halten.
+          - text: Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia.
             correct: false
-            info: Wenn ein Geheimnis Angst macht, darfst du es trotz Versprechen erzählen.
-          - text: Er soll abwarten, bis es von allein vorbeigeht.
-            correct: false
-            info: Warten hilft meist nicht. Besser sucht er Hilfe.
-          - text: Er darf es jemandem erzählen, dem er vertraut.
+            info: Das ist ein gutes Geheimnis. Es macht Freude und bleibt nur kurz geheim.
+          - text: Jonas Cousin verlangt, dass Jona verschweigt, wie er ihn gegen seinen Willen festgehalten hat.
             correct: true
-            info: Richtig. Ein Geheimnis, das schlecht fühlt, darfst du immer erzählen.
-          - text: Er soll es nur anderen Kindern erzählen.
+            info: Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
+          - text: Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten.
             correct: false
-            info: Kinder können oft nicht helfen. Erwachsene, denen er vertraut, können das.
-        explanation: Gute Geheimnisse machen Freude. Schlechte Geheimnisse darf man erzählen.
+            info: Das ist ein gutes Geheimnis. Es soll eine Überraschung bleiben.
+          - text: Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
+            correct: true
+            info: Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
+        explanation: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
+      - type: single-choice
+        id: foto-weiterschicken
+        text: Jona hat ein peinliches Foto von Tarek. Darf er es in den Klassenchat schicken?
+        options:
+          - text: Ja, es ist ja nur ein Spaß für die Klasse.
+            correct: false
+            info: Auch ein Spaß ist ein Eingriff, wenn Tarek es nicht will.
+          - text: Ja, weil Jona das Foto selbst gemacht hat.
+            correct: false
+            info: Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Tarek.
+          - text: Nein, nur Tarek entscheidet, ob andere das Foto sehen dürfen.
+            correct: true
+            info: Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
+          - text: Ja, wenn er Tarek vorher kurz Bescheid sagt.
+            correct: false
+            info: Bescheid sagen reicht nicht. Tarek muss ausdrücklich Ja sagen dürfen.
+        explanation: Jeder entscheidet selbst, ob Bilder von ihm weitergeschickt werden.
       - type: single-choice
         id: grenze-achten
         text: Jona kitzelt Tarek. Tarek ruft Stopp, Jona lacht und macht weiter. Was ist richtig?
         options:
-          - text: Jona darf weitermachen, weil es doch nur ein Spiel ist.
+          - text: Jona darf weitermachen, weil es nur ein Spiel ist.
             correct: false
             info: Wenn einer Stopp sagt, ist es kein Spiel mehr.
-          - text: Jona muss sofort aufhören, auch wenn er es lustig meint.
-            correct: true
-            info: Richtig. Ein Stopp gilt immer, auch bei Freunden.
           - text: Jona darf weitermachen, wenn Tarek dabei lacht.
             correct: false
             info: Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
           - text: Jona soll noch einmal fragen, ob Tarek das wirklich meint.
             correct: false
-            info: Das Stopp war deutlich. Er muss nicht mehr nachfragen.
+            info: Das Stopp war deutlich. Nachfragen ist nicht nötig.
+          - text: Jona muss sofort aufhören, auch wenn er es lustig meint.
+            correct: true
+            info: Richtig. Ein Stopp gilt immer, auch bei Freunden.
         explanation: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
+      - type: matching
+        id: situation-reaktion
+        text: Ordne jeder Situation die passende Reaktion zu.
+        pairs:
+          - left: Ein Freund sagt beim Kitzeln Stopp.
+            right: Sofort aufhören.
+          - left: Jemand übergeht dein Nein.
+            right: Weggehen und es einer Vertrauensperson erzählen.
+          - left: Ein Geheimnis macht dir Angst.
+            right: Es trotz des Versprechens erzählen.
+        distractors:
+          - Abwarten, bis es vorbei ist.
+          - Es für dich behalten.
+        explanation: Bei Stopp hört man auf. Bei Übergriffen und Geheimnissen, die Angst machen, holt man Hilfe.
       - type: matching
         id: hilfe-wofuer
         text: Ordne jeder Person oder Stelle zu, wofür sie da ist.
@@ -138,6 +169,8 @@ blocks:
             right: Erwachsene, denen du vertraust und die du kennst.
           - left: Nummer gegen Kummer, 116 111
             right: Kostenlose, anonyme Beratung für Kinder und Jugendliche.
+          - left: Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530
+            right: Anonyme Beratung nach Übergriffen, kostenlos.
         distractors:
           - Nur für Erwachsene mit einem Anliegen.
         explanation: Es gibt Hilfe in der Nähe und anonym am Telefon.

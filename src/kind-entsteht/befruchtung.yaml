@@ -1,0 +1,149 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Von der Eizelle zum Kind
+description: Eizelle und Spermienzelle vergleichen und beschreiben, wie es zur Befruchtung kommt.
+competencies: [befruchtung]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der nächste Zettel lautet: „Wie kommt das Baby in den Bauch?“
+
+          Am Ende dieser Seite kannst du **Eizelle** und **Spermienzelle** vergleichen und beschreiben, wie es zur **Befruchtung** kommt.
+  - type: section
+    id: einstieg
+    title: Zwei sehr verschiedene Zellen
+    blocks:
+      - type: figure
+        image: images/eizelle-spermium.svg
+        alt: Links eine große runde Eizelle mit hellem Rand. Rechts schwimmen fünf kleine Spermienzellen, jede mit einem Kopf und einem langen Schwanz, auf die Eizelle zu.
+        caption: Eine Eizelle und mehrere Spermienzellen, schematisch. Die Eizelle ist viel größer.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+      - type: single-choice
+        id: wer-schwimmt
+        text: Eine der beiden Zellen kann sich selbst bewegen, die andere nicht. Welche kann es, und woran siehst du das?
+        options:
+          - text: Die Eizelle, denn sie ist rund und groß.
+            correct: false
+            info: Rund und groß heißt nicht beweglich. Die Eizelle wird vom Eileiter weitertransportiert.
+          - text: Die Spermienzelle, denn sie hat einen Schwanz zum Schwimmen.
+            correct: true
+            info: Richtig. Der Schwanz treibt sie an, die Eizelle hat keinen.
+          - text: Beide, denn beide liegen im Bild nebeneinander.
+            correct: false
+            info: Dass sie nebeneinander gezeichnet sind, sagt nichts darüber. Die Eizelle hat keinen Antrieb.
+          - text: Keine, beide werden nur getragen.
+            correct: false
+            info: Die Spermienzelle schwimmt selbst, deshalb hat sie einen Schwanz.
+        explanation: Die Spermienzelle schwimmt mit ihrem Schwanz selbst. Die Eizelle bewegt sich nicht selbst.
+  - type: section
+    id: erklaerung
+    title: Wie es zur Befruchtung kommt
+    blocks:
+      - type: definition
+        term: Befruchtung
+        explanation: Eine Spermienzelle dringt in eine Eizelle ein und verschmilzt mit ihr. Dann kann ein Kind entstehen.
+      - type: table
+        caption: Eizelle und Spermienzelle im Vergleich
+        header: ["Merkmal", "Eizelle", "Spermium"]
+        rowHeaders: true
+        rows:
+          - ["Zahl", "meist 1 pro Zyklus", "viele Millionen"]
+          - ["Bewegung", "wird getragen", "schwimmt selbst"]
+          - ["Lebt", "12 bis 24 Stunden", "bis 5 Tage"]
+      - type: text
+        text: |
+          Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben, weil beide es wollen. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
+      - type: labelled-figure
+        image: images/befruchtung-weg.jpg
+        alt: "Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg."
+        caption: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung).
+        source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
+        licence: CC-BY-SA-4.0
+        labels:
+          - { marker: "1", x: 10.8, y: 53.2, text: Eizelle nach dem Eisprung }
+          - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
+          - { marker: "3", x: 14.8, y: 14.6, text: Zwei Zellen }
+          - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
+          - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
+          - { marker: "6", x: 73.9, y: 77.2, text: Einnistung in der Gebärmutter }
+      - type: text
+        text: |
+          Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. Etwa eine Woche nach der Befruchtung nistet sie sich in der dicken Schleimhaut der Gebärmutter ein. Dort wächst sie weiter, und die Frau ist schwanger.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Eine Spermienzelle genügt
+        blocks:
+          - type: text
+            text: Viele Millionen Spermienzellen sind unterwegs, aber nur eine befruchtet die Eizelle. Küssen oder Umarmen macht nicht schwanger. Dafür müssen Spermienzellen in die Scheide gelangen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: weg-bis-einnistung
+        text: Bring den Weg von der Eizelle bis zur Einnistung in die richtige Reihenfolge.
+        items:
+          - Die Eizelle gelangt nach dem Eisprung in den Eileiter.
+          - Eine Spermienzelle dringt in die Eizelle ein, das ist die Befruchtung.
+          - Die befruchtete Eizelle teilt sich und wandert zur Gebärmutter.
+          - Die kleine Zellkugel nistet sich in der Schleimhaut ein.
+        explanation: Erst der Eisprung, dann die Befruchtung im Eileiter. Danach teilt sich die Zelle auf dem Weg zur Gebärmutter und nistet sich dort ein.
+      - type: matching
+        id: weg-benennen
+        text: Ordne den Markern die Stationen auf dem Weg zu.
+        pairsFrom: material
+        material:
+          - type: labelled-figure
+            image: images/befruchtung-weg.jpg
+            alt: "Dreidimensionale Zeichnung des Wegs der Eizelle. Marker: 1 Eizelle, 2 Befruchtung, 4 vier Zellen, 5 kleine Zellkugel, 6 Einnistung."
+            caption: Der Weg der befruchteten Eizelle.
+            legend: false
+            source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
+            licence: CC-BY-SA-4.0
+            labels:
+              - { marker: "1", x: 10.8, y: 53.2, text: Eizelle nach dem Eisprung }
+              - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
+              - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
+              - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
+              - { marker: "6", x: 73.9, y: 77.2, text: Einnistung in der Gebärmutter }
+        explanation: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
+      - type: number
+        id: spermien-tage
+        text: "Spermienzellen leben im Körper einer Frau bis zu 5 Tage. Die Eizelle lebt nach dem Eisprung 12 bis 24 Stunden. Wie viele Tage vor dem Eisprung können Spermienzellen höchstens in den Körper gelangt sein und trotzdem noch befruchten?"
+        answer: 5
+        tolerance: 0
+        unit: Tage
+        mistakes:
+          - answer: 1
+            message: 1 Tag ist die Lebensdauer der Eizelle, nicht der Spermienzellen.
+        explanation: Spermienzellen überleben bis zu 5 Tage. Darum kann eine Befruchtung auch noch einige Tage nach dem Sex stattfinden.
+      - type: single-choice
+        id: kuessen
+        text: Selin hat gehört, man könne schwanger werden, wenn man jemanden küsst. Was antwortet Frau Berg?
+        options:
+          - text: Das stimmt, denn beim Küssen gelangen Spermienzellen in den Körper.
+            correct: false
+            info: Beim Küssen gelangen keine Spermienzellen in die Scheide.
+          - text: Das stimmt nicht. Eine Schwangerschaft braucht Spermienzellen in der Scheide.
+            correct: true
+            info: Richtig. Küssen, Umarmen oder Händchenhalten machen nicht schwanger.
+          - text: Das stimmt nicht, weil beim Küssen die Eizelle nicht reift.
+            correct: false
+            info: Die Eizelle reift unabhängig davon. Entscheidend ist, dass keine Spermienzellen ankommen.
+          - text: Das stimmt nur, wenn man sich lange küsst.
+            correct: false
+            info: Auch langes Küssen reicht nicht.
+        explanation: Zur Befruchtung muss eine Spermienzelle zur Eizelle gelangen. Das geschieht beim Küssen nicht.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Die nächste Frage aus der Fragenbox lautet: „Wie groß ist das Baby nach drei Monaten?“ Das siehst du auf der nächsten Seite."
