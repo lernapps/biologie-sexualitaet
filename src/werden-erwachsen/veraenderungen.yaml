@@ -57,7 +57,7 @@ blocks:
           Gesteuert wird das von **Hormonen**. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
       - type: table
         caption: Körperliche Veränderungen
-        header: ["Veränderung", "Mädchen", "Jungen"]
+        header: ["Zeichen", "Mädchen", "Jungen"]
         rowHeaders: true
         rows:
           - ["Wachstum", "ja", "ja"]
@@ -67,7 +67,7 @@ blocks:
           - ["Hoden und Penis wachsen", "nein", "ja"]
           - ["Regelblutung", "ja", "nein"]
           - ["Erster Samenerguss", "nein", "ja"]
-          - ["Stimmbruch", "kaum", "deutlich"]
+          - ["Stimmbruch", "kaum", "stark"]
       - type: text
         text: |
           **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei manchen Jungen schwellen die Brüste kurz an, das geht meist wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Samenzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
