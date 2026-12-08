@@ -63,14 +63,14 @@ blocks:
           - ["Wachstum", "ja", "ja"]
           - ["Schweiß und Pickel", "ja", "ja"]
           - ["Mehr Haare am Körper", "ja", "ja"]
-          - ["Brüste wachsen", "ja", "manchmal, geht meist wieder weg"]
+          - ["Brüste wachsen", "ja", "manchmal"]
           - ["Hoden und Penis wachsen", "nein", "ja"]
           - ["Regelblutung", "ja", "nein"]
           - ["Erster Samenerguss", "nein", "ja"]
           - ["Stimmbruch", "kaum", "deutlich"]
       - type: text
         text: |
-          **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Samenzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
+          **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei manchen Jungen schwellen die Brüste kurz an, das geht meist wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Samenzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
       - type: text
         text: |
           Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu, bei Mädchen und bei Jungen.
