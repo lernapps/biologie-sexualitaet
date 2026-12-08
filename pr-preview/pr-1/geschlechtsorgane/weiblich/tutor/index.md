@@ -51,7 +51,7 @@ Am Ende dieser Seite kannst du Bau und Aufgaben der weiblichen **Geschlechtsorga
 
 Bild: Schema der inneren weiblichen Geschlechtsorgane von vorn. In der Mitte liegt die birnenförmige Gebärmutter, darunter der Gebärmutterhals und die Scheide. Links und rechts der Gebärmutter führt je ein Eileiter nach außen, daneben liegt je ein Eierstock. Bildunterschrift: Die inneren weiblichen Geschlechtsorgane, von vorn gesehen.
 
-Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Die Namen lernst du gleich.
+Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Gleich siehst du die Namen.
 
 ### Aufbau und Aufgaben
 
@@ -59,7 +59,7 @@ Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Di
 
 - **Vulva**: Die äußeren weiblichen Geschlechtsorgane. Man sieht sie von außen.
 
-Die Farben und Muster zeigen die Art: **Keimdrüsen** violett mit Punkten, **Wege** orange mit Streifen. Zu den Wegen zählen hier auch Gebärmutter und Scheide.
+Die Farben und Muster zeigen die Art: **Keimdrüsen** violett mit Punkten, **Wege** orange mit Streifen. Zu den Wegen zählen hier auch Gebärmutter und Scheide. Eierstöcke und Eileiter gibt es links und rechts, Gebärmutter und Scheide nur einmal in der Mitte.
 
 Bild: Schema der inneren weiblichen Geschlechtsorgane von vorn. Marker: 1 Eierstock links neben der Gebärmutter, 2 Eileiter links oben, 3 Gebärmutter in der Mitte, 4 Gebärmutterhals unter der Gebärmutter, 5 Scheide ganz unten. Bildunterschrift: Die inneren weiblichen Geschlechtsorgane mit ihren Namen. Beschriftungen: 1 Eierstock, 2 Eileiter, 3 Gebärmutter, 4 Gebärmutterhals, 5 Scheide
 
@@ -110,7 +110,7 @@ Auf der nächsten Seite, „Der Menstruationszyklus“, geht es um den nächsten
 - Aufgabe: Benenne die Organe auf der Abbildung.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: 1 – Eierstock; 2 – Eileiter; 3 – Gebärmutter; 5 – Scheide
-- Erklärung: Eierstock, Eileiter, Gebärmutter und Scheide gehören zu den inneren Organen. Hoden gibt es nur bei Jungen.
+- Erklärung: Die Schleimhaut kleidet das Innere der Gebärmutter aus. Sie ist kein eigenes Organ im Bild.
 - Link: [../?via=tutor#weiblich-benennen](../?via=tutor#weiblich-benennen)
 
 ### Aufgabe organ-aufgabe

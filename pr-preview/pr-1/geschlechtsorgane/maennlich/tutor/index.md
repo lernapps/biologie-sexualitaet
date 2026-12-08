@@ -59,6 +59,8 @@ Am Ende dieser Seite kannst du Bau und Aufgaben der männlichen **Geschlechtsorg
 
 - **Spermienzelle**: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
 
+- **Drüse**: Ein Organ, das einen Stoff bildet, zum Beispiel eine Flüssigkeit.
+
 - **Keimdrüse**: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
 
 Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.

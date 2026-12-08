@@ -71,12 +71,12 @@ Wie die drei Methoden wirken:
 - Pille | kein Eisprung | nein
 - Kupferspirale | Spermien weniger beweglich, Einnistung schwerer | nein
 
-Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher.
+Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher, denn es kann verrutschen oder falsch angewendet werden.
 Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin darf nichts weitererzählen.
 
 ### Merke
 
-**Merke: Zwei Ziele, zwei Fragen**
+**Merke: Zwei Ziele**
 
 Verhütung hat zwei Ziele, nämlich keine Schwangerschaft und kein Ansteckungsrisiko. Nur das Kondom schützt vor beidem. Auch beim ersten Mal kann eine Schwangerschaft entstehen, denn man weiß nicht genau, wann der erste Eisprung kommt.
 

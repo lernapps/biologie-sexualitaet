@@ -119,7 +119,7 @@ Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der 
 
 ### Aufgabe eisprung-32
 
-- Aufgabe: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor der nächsten Blutung liegt. An welchem Tag des Zyklus ist er dann?
+- Aufgabe: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor dem letzten Tag des Zyklus liegt, wie im Kalender. An welchem Tag des Zyklus ist er dann?
 - Antwortformat: eine Zahl eintippen (Tag)
 - Lösung: 18 Tag
 - Erklärung: 32 minus 14 sind 18. Bei einem längeren Zyklus liegt der Eisprung später. Der Tag 14 im Kalender ist nur ein Beispiel.

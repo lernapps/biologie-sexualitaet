@@ -66,13 +66,13 @@ Wie sich eine Schwangere schützt:
 - Medikamente | Nur nach Rücksprache, auch rezeptfreie
 - Vorsorge | Regelmäßige Termine zeigen früh, ob alles gut ist
 
-Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen stehen. Die Krankenkassen bezahlen sie.
+Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen stehen. Die Krankenkassen, also die Versicherungen, bezahlen sie.
 
 ### Merke
 
 **Merke: Fakt oder Wertung**
 
-„Alkohol gelangt zum Kind“ ist ein Fakt, den man nachprüfen kann. „Wer trinkt, ist verantwortungslos“ ist eine Wertung. Gründe für den Schutz sind Fakten. Wertungen helfen niemandem.
+„Alkohol gelangt zum Kind“ ist ein Fakt, den man nachprüfen kann. „Wer trinkt, ist verantwortungslos“ ist eine Wertung. Gründe für den Schutz sind Fakten. Wertungen sind Meinungen, keine Gründe.
 
 ### Übung
 
@@ -90,7 +90,7 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
 
 ### Aufgabe fall-wein
 
-- Aufgabe: Auf der Hochzeit sagt Aylins Mann, ein Schluck Sekt zum Anstoßen sei doch nichts. Was sagt Frau Berg dazu?
+- Aufgabe: Selins Tante Aylin ist schwanger. Auf einer Hochzeit sagt ihr Mann, ein Schluck Sekt zum Anstoßen sei doch nichts. Was sagt Frau Berg dazu?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Schluck schadet nicht, mehr aber nicht. – Auch wenig Alkohol gelangt zum Kind. Es gibt keine Menge, die sicher unbedenklich ist.
@@ -105,7 +105,7 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
 
 - Aufgabe: Bring die Phasen der Geburt in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Wehen beginnen, der Muttermund öffnet sich langsam., 2. Mit den Presswehen wird das Kind geboren., 3. Die Plazenta löst sich und kommt heraus.
+- Lösung: 1. Die Wehen beginnen, der Muttermund öffnet sich langsam., 2. Die Mutter presst mit, und das Kind wird geboren., 3. Die Plazenta löst sich und kommt heraus.
 - Erklärung: Zuerst öffnet sich der Muttermund, dann wird das Kind geboren, zuletzt kommt die Plazenta als Nachgeburt.
 - Link: [../?via=tutor#geburtsphasen](../?via=tutor#geburtsphasen)
 

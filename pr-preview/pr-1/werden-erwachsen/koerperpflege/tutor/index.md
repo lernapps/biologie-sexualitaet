@@ -57,6 +57,8 @@ Bild: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände
 
 - **Hygiene**: Alles, was uns sauber und gesund hält, zum Beispiel Waschen und Händewaschen.
 
+- **Intimbereich**: Die Stelle zwischen den Beinen, wo Scheide oder Penis liegen.
+
 - **Bakterien**: Winzige Lebewesen.
 
 In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Die Karten zeigen, was du dafür brauchst.
@@ -72,7 +74,7 @@ Was dafür gebraucht wird:
 
 **Hände waschen** schützt vor Ansteckung. Keime, also winzige Krankheitserreger, gelangen von den Händen in Mund, Nase und Augen und können ansteckend sein. Seife und 20 bis 30 Sekunden Waschen unterbrechen diesen Weg. Wasch dir die Hände nach dem Heimkommen, nach der Toilette, nach Husten oder Niesen und vor dem Essen.
 
-**Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst, dort braucht es weder Seife noch Spülung. Bei Jungen wird die Vorhaut vorsichtig zurückgezogen und die Eichel mit Wasser gewaschen.
+**Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst, dort braucht es weder Seife noch Spülung. Bei Jungen wird die Vorhaut, die Haut über der Spitze des Penis, vorsichtig zurückgezogen und die Eichel, die Spitze, mit Wasser gewaschen.
 
 **Regelblutung:** Einen Tampon wechselt man alle 4 bis 6 Stunden und lässt ihn möglichst nicht länger als 8 Stunden drin. Eine Binde wechselt man, wenn sie voll ist.
 

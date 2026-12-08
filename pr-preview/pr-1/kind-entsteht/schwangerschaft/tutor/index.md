@@ -47,7 +47,7 @@ Der Zettel lautet: „Wie groß ist das Baby nach drei Monaten?“ Selins Tante 
 
 Am Ende dieser Seite kannst du die Entwicklung vom **Embryo** zum **Fötus** beschreiben und erklären, wie das Kind im Bauch **versorgt** wird.
 
-### Die Schwangerschaft in sechs Stufen
+### Die Zeitleiste der Schwangerschaft
 
 Eine Schwangerschaft dauert etwa 40 Wochen, das sind rund 9 Monate. Ärztinnen zählen die Wochen ab dem ersten Tag der letzten Regelblutung. Die Befruchtung liegt dann etwa in Woche 2. Ziehe den Regler und schau, womit sich die Größe des Kindes vergleichen lässt.
 

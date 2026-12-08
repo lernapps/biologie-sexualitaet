@@ -68,9 +68,9 @@ Gewollte Nähe oder Übergriff?:
 - Gefühl | gut | ungut oder verwirrend
 - Schweigen | nicht verlangt | verlangt
 
-**Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
+**Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Wer ein Kind an privaten Stellen berührt, zum Beispiel zwischen den Beinen, berührt es sexuell. Das nennt man sexuellen Missbrauch, und es ist verboten. Erwachsene und ältere Jugendliche dürfen das nicht. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
-Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist.
+Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist. Auch Erwachsene können dort anrufen.
 
 ### Merke
 
@@ -137,14 +137,14 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 ### Aufgabe foto-weiterschicken
 
-- Aufgabe: Mia hat ein peinliches Foto von Selin. Darf sie es in den Klassenchat schicken?
+- Aufgabe: Tarek hat ein peinliches Foto von Jona. Darf er es in den Klassenchat schicken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Selin es nicht will.
-  - ✗ Ja, weil Mia das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken.
-  - ✓ Nein, nur Selin entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-  - ✗ Ja, wenn sie Selin vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht.
-- Lösung: Nein, nur Selin entscheidet, wer das Foto sieht.
+  - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Jona es nicht will.
+  - ✗ Ja, weil Tarek das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken.
+  - ✓ Nein, nur Jona entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
+  - ✗ Ja, wenn er Jona vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht.
+- Lösung: Nein, nur Jona entscheidet, wer das Foto sieht.
 - Erklärung: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
 - Link: [../?via=tutor#foto-weiterschicken](../?via=tutor#foto-weiterschicken)
 
@@ -165,7 +165,7 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 
 - Aufgabe: Ordne jeder Situation die passende Reaktion zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein Freund sagt beim Kitzeln Stopp. – Sofort aufhören.; Jemand übergeht dein Nein. – Weggehen und es einer Vertrauensperson erzählen.; Ein Geheimnis macht dir Angst. – Es trotz des Versprechens erzählen.
+- Lösung: Eine Mitschülerin sagt bei einem Spiel Stopp. – Sofort aufhören.; Jemand übergeht dein Nein. – Weggehen und es einer Vertrauensperson erzählen.; Ein Geheimnis macht dir Angst. – Es trotz des Versprechens erzählen.
 - Erklärung: Bei Stopp hört man auf, sonst holt man Hilfe.
 - Link: [../?via=tutor#situation-reaktion](../?via=tutor#situation-reaktion)
 
