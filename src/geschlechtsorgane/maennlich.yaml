@@ -1,0 +1,166 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die männlichen Geschlechtsorgane
+description: Bau und Aufgaben der männlichen Geschlechtsorgane beschreiben.
+competencies: [geschlechtsorgane]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Frau Berg zieht den Zettel: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
+
+          Sie sagt: „Wir schauen uns beide an. Wir fangen in alphabetischer Reihenfolge an, also mit den männlichen. Dann folgen die weiblichen, und am Ende vergleichen wir.“
+
+          Am Ende dieser Seite kannst du Bau und Aufgaben der männlichen **Geschlechtsorgane** beschreiben.
+  - type: section
+    id: einstieg
+    title: Eine Vermutung
+    blocks:
+      - type: single-choice
+        id: hoden-aussen
+        text: Tarek fragt, warum die Hoden bei Jungen außen am Körper hängen und nicht innen im Bauch. Was vermutest du?
+        options:
+          - text: Weil Spermienzellen es etwas kühler brauchen als im Bauch.
+            correct: true
+            info: Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
+          - text: Weil die Hoden im Bauch zu wenig Platz hätten.
+            correct: false
+            info: Platz im Bauch gäbe es. Der Grund ist die Wärme.
+          - text: Weil die Hoden dort besser vor Kälte geschützt sind.
+            correct: false
+            info: Es ist genau umgekehrt. Sie brauchen es etwas kühler.
+          - text: Weil sie so leichter wachsen können.
+            correct: false
+            info: Das Wachsen hängt nicht vom Platz ab. Entscheidend ist die Temperatur.
+        explanation: Spermienzellen entstehen am besten bei einer Temperatur, die etwas unter der Körperwärme liegt.
+  - type: section
+    id: erklaerung
+    title: Aufbau und Aufgaben
+    blocks:
+      - type: definition
+        term: Geschlechtsorgane
+        explanation: Die Organe, mit denen Menschen Kinder zeugen oder bekommen können.
+      - type: definition
+        term: Spermienzelle
+        explanation: Die männliche Keimzelle. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt.
+      - type: definition
+        term: Keimdrüse
+        explanation: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
+      - type: text
+        text: |
+          Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
+      - type: labelled-figure
+        image: images/maennlich-seitenschnitt.svg
+        alt: "Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack."
+        caption: Die männlichen Geschlechtsorgane von der Seite.
+        source: "Vereinfachte Neuzeichnung nach Male anatomy numbers 1.png (Tsaitgaist, Sciencia58; CC BY-SA 4.0; Wikimedia Commons), Bearbeitung Oliver Jägle"
+        licence: CC-BY-SA-4.0
+        labels:
+          - { marker: "1", x: 38.3, y: 78.7, text: Hoden }
+          - { marker: "2", x: 48, y: 71, text: Nebenhoden }
+          - { marker: "3", x: 47.9, y: 18.7, text: Samenleiter }
+          - { marker: "4", x: 67.1, y: 48.0, text: Bläschendrüse }
+          - { marker: "5", x: 54.6, y: 50.7, text: Prostata }
+          - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
+          - { marker: "7", x: 24.6, y: 67.8, text: Penis }
+          - { marker: "8", x: 40.6, y: 91, text: Hodensack }
+      - type: table
+        caption: Was jedes Organ tut
+        header: ["Organ", "Aufgabe"]
+        rowHeaders: true
+        rows:
+          - ["Hoden", "bilden ab der Pubertät laufend Spermienzellen"]
+          - ["Nebenhoden", "hier reifen die Spermienzellen und warten"]
+          - ["Samenleiter", "leiten die Spermienzellen weiter"]
+          - ["Prostata und Bläschendrüse", "bilden Flüssigkeit, in der die Spermienzellen schwimmen"]
+          - ["Harn-Samen-Röhre", "führt Urin oder Samenflüssigkeit nach außen, nie beides zugleich"]
+          - ["Penis", "bringt Urin und Samenflüssigkeit nach außen"]
+          - ["Hodensack", "hält die Hoden etwas kühler"]
+      - type: text
+        text: |
+          Bei einem Samenerguss kommen etwa 2 bis 6 Milliliter Samenflüssigkeit heraus, also ungefähr ein Teelöffel. Darin schwimmen viele Millionen Spermienzellen. Zum Zeugen eines Kindes braucht es nur eine einzige.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Jeder Körper ist anders
+        blocks:
+          - type: text
+            text: Hoden und Penis sehen bei jedem Jungen anders aus. Es gibt keine Norm. Oft hängt ein Hoden etwas tiefer als der andere. Das ist normal. Spermienzellen werden ab der Pubertät ständig neu gebildet, sie gehen nicht aus.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: marker-benennen
+        text: Benenne die Organe auf der Abbildung.
+        pairsFrom: material
+        material:
+          - type: labelled-figure
+            image: images/maennlich-seitenschnitt.svg
+            alt: "Seitenschnitt durch die männlichen Geschlechtsorgane. Marker: 1 Hoden, 3 Samenleiter, 5 Prostata, 6 Harn-Samen-Röhre, 8 Hodensack."
+            caption: Die männlichen Geschlechtsorgane von der Seite.
+            legend: false
+            source: "Vereinfachte Neuzeichnung nach Male anatomy numbers 1.png (Tsaitgaist, Sciencia58; CC BY-SA 4.0; Wikimedia Commons), Bearbeitung Oliver Jägle"
+            licence: CC-BY-SA-4.0
+            labels:
+              - { marker: "1", x: 38.3, y: 78.7, text: Hoden }
+              - { marker: "3", x: 47.9, y: 18.7, text: Samenleiter }
+              - { marker: "5", x: 54.6, y: 50.7, text: Prostata }
+              - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
+              - { marker: "8", x: 40.6, y: 91, text: Hodensack }
+        distractors:
+          - Eileiter
+        explanation: Die Bilder zeigen die Organe in einem Schnitt von der Seite. Hoden und Nebenhoden liegen zusammen im Hodensack.
+      - type: ordering
+        id: weg-der-spermien
+        text: Bring den Weg der Spermienzellen vom Entstehen bis nach draußen in die richtige Reihenfolge.
+        items:
+          - Hoden
+          - Nebenhoden
+          - Samenleiter
+          - Harn-Samen-Röhre
+        explanation: Die Spermienzellen entstehen im Hoden, reifen im Nebenhoden, wandern durch den Samenleiter und verlassen den Körper durch die Harn-Samen-Röhre.
+      - type: single-choice
+        id: fall-hoden-tiefer
+        text: Tarek hat bemerkt, dass bei ihm ein Hoden etwas tiefer hängt als der andere. Er macht sich Sorgen. Was stimmt?
+        options:
+          - text: Das ist bei den meisten Jungen so und ganz normal.
+            correct: true
+            info: Richtig. Oft hängt ein Hoden tiefer. Wenn Tarek unsicher ist, kann er eine Ärztin oder einen Arzt fragen.
+          - text: Das ist ein Zeichen für eine Krankheit.
+            correct: false
+            info: Das stimmt nicht. Unterschiede in der Höhe sind normal.
+          - text: Das gleicht sich in den nächsten Wochen aus.
+            correct: false
+            info: Das muss sich nicht ausgleichen. Es ist normal, dass es bleibt.
+          - text: Dann bildet dieser Hoden keine Spermienzellen.
+            correct: false
+            info: Auch der tiefer hängende Hoden bildet Spermienzellen.
+        explanation: Die Hoden sind selten gleich hoch. Das ist normal.
+      - type: single-choice
+        id: fall-aufgebraucht
+        text: Jona sagt, ein Mann habe nur eine bestimmte Zahl Spermienzellen, die irgendwann aufgebraucht ist. Was antwortet Frau Berg?
+        options:
+          - text: Das stimmt, nach vielen Spermienzellen ist der Vorrat leer.
+            correct: false
+            info: Das ist ein Irrtum. Der Vorrat wird nicht aufgebraucht.
+          - text: Das stimmt nicht, die Hoden bilden ab der Pubertät ständig neue.
+            correct: true
+            info: Richtig. Im Nebenhoden warten sie, und im Hoden entstehen laufend neue.
+          - text: Das stimmt nicht, denn die Prostata füllt sie wieder auf.
+            correct: false
+            info: Die Prostata bildet nur Flüssigkeit. Die Spermienzellen kommen aus den Hoden.
+          - text: Das stimmt nur bei Jungen, die noch wachsen.
+            correct: false
+            info: Das hat nichts mit dem Wachsen zu tun.
+        explanation: Spermienzellen werden ab der Pubertät laufend neu gebildet.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: Jetzt sind die weiblichen Geschlechtsorgane dran. Dort liegt vieles innen im Bauch.

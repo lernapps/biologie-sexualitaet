@@ -53,14 +53,14 @@ blocks:
         text: |
           Jeder Mensch hat Grenzen. Sie sind bei allen verschieden, und sie können sich ändern. Nähe ist schön, wenn beide sie wollen. Sie ist ein Übergriff, wenn eine Person sie nicht will.
       - type: table
-        caption: Erwünschte Nähe oder Übergriff?
-        header: ["Merkmal", "Erwünschte Nähe", "Übergriff"]
+        caption: Gewollte Nähe oder Übergriff?
+        header: ["Merkmal", "Gewollt", "Übergriff"]
         rowHeaders: true
         rows:
-          - ["Wer will?", "alle", "nicht alle"]
-          - ["Nein oder Stopp", "wird geachtet", "wird übergangen"]
-          - ["Gefühl danach", "gut", "schlecht oder Angst"]
-          - ["Geheimnis", "darf erzählt werden", "soll verschwiegen werden"]
+          - ["Wer will es?", "alle", "nicht alle"]
+          - ["Nein, Stopp", "gilt", "zählt nicht"]
+          - ["Gefühl", "gut", "schlecht"]
+          - ["Geheimnis", "nein", "wird verlangt"]
       - type: text
         text: |
           **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
@@ -146,4 +146,4 @@ blocks:
     title: Und jetzt?
     blocks:
       - type: text
-        text: "Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sieht es in mir drinnen aus?“"
+        text: "Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“"

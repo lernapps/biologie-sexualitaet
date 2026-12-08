@@ -174,7 +174,7 @@ function pick(value: number): void {
   background: var(--page-surface);
 }
 .zyklus-bleeding {
-  background-image: repeating-linear-gradient(45deg, #d9677f 0 3px, transparent 3px 6px);
+  background-image: repeating-linear-gradient(45deg, rgb(217 103 127 / 45%) 0 3px, transparent 3px 6px);
   font-weight: 700;
 }
 .zyklus-ovulation {

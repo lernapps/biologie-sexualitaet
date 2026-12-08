@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Geschlechtsorgane und Menstruationszyklus
+summary: Du lernst die männlichen und die weiblichen Geschlechtsorgane mit ihren Aufgaben kennen und erfährst, was sich im Menstruationszyklus abspielt.
+pages: [maennlich, weiblich, zyklus]
