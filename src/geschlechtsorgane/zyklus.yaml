@@ -37,20 +37,6 @@ blocks:
           start: 1
         nojs: |
           Ein Kalender mit 28 Tagen. Tag 1 bis 5: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen, das ist die Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung, die Eizelle springt in den Eileiter. Tag 15 bis 28: Die Schleimhaut ist dick. Wird die Eizelle nicht befruchtet, löst sie sich auf, und am Ende wird die Schleimhaut abgestoßen.
-      - type: single-choice
-        id: schleimhaut-verlauf
-        text: Du ziehst den Regler von Tag 6 bis Tag 13. Was passiert mit der Gebärmutterschleimhaut?
-        options:
-          - text: Sie wird dicker.
-            correct: true
-            info: Richtig. Nach der Blutung baut sich die Schleimhaut wieder auf.
-          - text: Sie wird dünner.
-            correct: false
-            info: Dünn ist sie am Anfang des Zyklus, nach der Blutung.
-          - text: Sie bleibt gleich dick.
-            correct: false
-            info: Sie wächst in dieser Zeit, das zeigt das Bild.
-        explanation: Zwischen Tag 6 und Tag 13 wächst die Schleimhaut und bereitet sich auf eine mögliche Eizelle vor.
   - type: section
     id: erklaerung
     title: Was im Zyklus geschieht
@@ -81,7 +67,7 @@ blocks:
           Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen.
       - type: text
         text: |
-          Die Eizelle lebt nach dem Eisprung etwa 12 bis 24 Stunden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
+          Die Eizelle kann nach dem Eisprung nur etwa 12 bis 24 Stunden befruchtet werden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
   - type: section
     id: merke
     title: Merke
@@ -95,6 +81,23 @@ blocks:
     id: uebung
     title: Übung
     blocks:
+      - type: single-choice
+        id: schleimhaut-grund
+        text: Mia sagt, die Schleimhaut werde dicker, damit sie bluten kann. Was stimmt?
+        options:
+          - text: Sie wird dicker, damit sich eine Eizelle einnisten kann.
+            correct: true
+            info: Richtig. Gibt es keine Befruchtung, wird die Schleimhaut abgestoßen.
+          - text: Sie wird dicker, damit die Eizelle besser schwimmen kann.
+            correct: false
+            info: Die Eizelle schwimmt nicht, sie wird vom Eileiter weitertransportiert.
+          - text: Sie wird dicker, damit sich dort Blut sammeln kann.
+            correct: false
+            info: Das Blut ist ein Nebenprodukt beim Abstoßen, nicht der Zweck.
+          - text: Sie wird dicker, damit der Eisprung stattfinden kann.
+            correct: false
+            info: Der Eisprung findet im Eierstock statt und hat mit der Schleimhaut nichts zu tun.
+        explanation: Die Schleimhaut bereitet sich auf eine mögliche befruchtete Eizelle vor. Ohne sie wird sie abgestoßen.
       # ordering+
       - type: ordering
         id: phasen-ordnen
@@ -124,12 +127,12 @@ blocks:
           - text: Ein Zyklus muss immer genau 28 Tage dauern.
             correct: false
             info: Das stimmt nicht. Die Dauer ist bei jedem Menschen anders.
-          - text: Das ist am Anfang oft so und normal.
-            correct: true
-            info: Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
           - text: Dann stimmt etwas mit Mias Körper nicht.
             correct: false
             info: Am Anfang sind schwankende Abstände normal.
+          - text: Das ist am Anfang oft so und normal.
+            correct: true
+            info: Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
           - text: Mia hat sicher etwas falsch gemacht.
             correct: false
             info: Mia kann daran nichts falsch machen. Der Körper stellt sich erst ein.

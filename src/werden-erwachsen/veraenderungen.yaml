@@ -24,21 +24,21 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: single-choice
         id: groesse-sagt-nichts
-        text: "Lena und Karim sind beide 11. Lena ist 1,55 m groß und merkt nichts. Karim ist 1,40 m groß, schwitzt stärker und hat Pickel. Wer ist weiter in der Pubertät?"
+        text: Lena und Karim sind beide 11. Frau Berg fragt, welche Beobachtung am wenigsten darüber sagt, wie weit jemand in der Pubertät ist. Was antwortest du?
         options:
-          - text: Lena, denn wer größer ist, ist meist weiter in der Pubertät.
-            correct: false
-            info: Die Größe sagt das nicht. Sie hängt auch von der Familie ab.
-          - text: Beide gleich weit, denn sie sind beide genau gleich alt.
-            correct: false
-            info: Gleich alt heißt nicht gleich weit.
-          - text: Karim, denn bei ihm sind Zeichen der Pubertät zu sehen.
+          - text: Die Körpergröße.
             correct: true
-            info: Richtig. Schweiß und Pickel sind Zeichen. Die Größe allein sagt wenig.
-          - text: Keiner, denn die Pubertät fängt erst mit 12 Jahren an.
+            info: Richtig. Die Größe hängt auch von der Familie ab und verrät wenig.
+          - text: Haare unter den Achseln.
             correct: false
-            info: Ein festes Alter gibt es nicht.
-        explanation: Man erkennt es an den Zeichen, nicht an Alter oder Größe.
+            info: Achselhaare sind ein Zeichen der Pubertät und zeigen, dass sie begonnen hat.
+          - text: Starkes Schwitzen.
+            correct: false
+            info: Mehr Schweiß ist ein Zeichen der Pubertät und zeigt, dass sie begonnen hat.
+          - text: Der Stimmbruch.
+            correct: false
+            info: Der Stimmbruch ist ein deutliches Zeichen der Pubertät bei Jungen.
+        explanation: Wie weit jemand in der Pubertät ist, erkennt man an ihren Zeichen, die Größe sagt wenig darüber.
   - type: section
     id: erklaerung
     title: Was in der Pubertät passiert
@@ -106,19 +106,18 @@ blocks:
         explanation: Beginn, Reihenfolge und Tempo sind bei jedem anders.
       - type: matching
         id: veraenderung-ursache
-        text: Ordne jede Veränderung dem zu, was dahinter steckt.
+        text: Ordne jeder Beobachtung die passende Erklärung zu.
         pairs:
-          - left: Stimmbruch
-            right: Der Kehlkopf wächst, die Stimmbänder werden länger.
-          - left: Mehr Schweiß
-            right: Die Schweißdrüsen arbeiten mehr.
-          - left: Pickel
-            right: Die Haut bildet mehr Fett.
+          - left: Jan wäscht sich dreimal am Tag und hat trotzdem Pickel.
+            right: Die Haut bildet mehr Fett, das liegt an den Hormonen.
+          - left: Bens Stimme quietscht plötzlich beim Sprechen.
+            right: Der Kehlkopf wächst, und die Stimme muss sich erst einstellen.
+          - left: Anna schwitzt viel stärker als früher.
+            right: Die Schweißdrüsen arbeiten durch die Hormone mehr.
         distractors:
-          - Man hat sich zu wenig gewaschen.
-          - Man hat zu viel geschrien.
-          - Man hat zu wenig geschlafen.
-        explanation: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
+          - Jan hat sich zu wenig gewaschen.
+          - Ben hat zu viel geschrien.
+        explanation: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch. Die Ursachen liegen im Körper.
       - type: number
         id: jungen-spanne
         text: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre umfasst die Spanne, in der die Pubertät bei den meisten Jungen beginnt?
@@ -133,21 +132,21 @@ blocks:
         explanation: 14 minus 10 sind 4 Jahre.
       - type: single-choice
         id: fall-frueh
-        text: Lara aus der 5b ist 10 und hat schon Brüste bekommen. Sie schämt sich und trägt immer ein weites Shirt. Was kann Frau Berg ihr sagen?
+        text: Lara und Eva sind beide 12. Lara hat seit einem Jahr Brüste und ihre erste Regelblutung. Bei Eva hat sich noch nichts verändert. Was ist richtig?
         options:
-          - text: Das geht bald wieder weg, dann ist alles wie vorher.
+          - text: Lara ist gesünder, weil sie schon viel weiter ist.
             correct: false
-            info: Die Veränderung bleibt, denn sie gehört zum Erwachsenwerden.
-          - text: Das kommt vom Essen. Sie sollte ein bisschen weniger essen.
+            info: Weiter zu sein heißt nicht gesünder zu sein.
+          - text: Eva ist gesünder, weil sie noch ganz ein Kind ist.
             correct: false
-            info: Essen steuert den Beginn der Pubertät nicht. Eine Diät hilft hier nicht.
-          - text: Das ist zu früh. Sie sollte sofort zur Ärztin gehen.
-            correct: false
-            info: Mit 10 ist es nicht ungewöhnlich früh.
-          - text: Bei manchen beginnt es früh. Das ist normal, und Reden hilft.
+            info: Auch Eva ist nicht gesünder. Sie ist nur noch nicht so weit.
+          - text: Bei beiden kann alles gut sein, früh und spät sind normal.
             correct: true
-            info: Richtig. Reden kannst du mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
-        explanation: Ein früher Beginn ist normal. Reden hilft.
+            info: Richtig. Reden mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111, hilft bei Sorgen.
+          - text: Bei einer von beiden stimmt bestimmt etwas nicht.
+            correct: false
+            info: Das stimmt nicht. Der Beginn der Pubertät liegt bei vielen Kindern in dieser Zeit.
+        explanation: Früh und spät sind beide normal. Wer sich Sorgen macht, kann mit jemandem reden.
       - type: single-choice
         id: fall-stimmung
         text: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
@@ -155,12 +154,12 @@ blocks:
           - text: Das kommt nur vom vielen Handy, nicht von der Pubertät.
             correct: false
             info: Die Pubertät ist der Grund.
-          - text: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
-            correct: true
-            info: Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
           - text: Das gibt es nur bei Mädchen, aber nicht bei Jungen.
             correct: false
             info: Auch bei Jungen ändern sich die Gefühle.
+          - text: Das gehört oft zur Pubertät, und Reden mit jemandem hilft.
+            correct: true
+            info: Richtig. Hilfe gibt es bei Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111.
           - text: Das geht von allein weg, wenn er sich einfach zusammenreißt.
             correct: false
             info: Zusammenreißen löst es nicht.

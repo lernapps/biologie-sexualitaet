@@ -104,12 +104,12 @@ blocks:
           - text: Die Pille wirkt im Blut, das Kondom bleibt an der Haut.
             correct: false
             info: Das beschreibt den Unterschied nicht. Entscheidend ist, was die Methode verhindert.
-          - text: Es verhindert den Kontakt mit Körperflüssigkeiten.
-            correct: true
-            info: Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
           - text: Das Kondom tötet alle Krankheitserreger sofort ab.
             correct: false
             info: Es tötet keine Erreger. Es hält sie nur zurück.
+          - text: Es verhindert den Kontakt mit Körperflüssigkeiten.
+            correct: true
+            info: Richtig. Erreger können dann kaum übertragen werden. Die Pille verhindert nur den Eisprung.
           - text: Die Pille ist zu schwach, um Erreger zu stoppen.
             correct: false
             info: Es geht nicht um Stärke. Die Pille wirkt auf den Eisprung, nicht auf Erreger.

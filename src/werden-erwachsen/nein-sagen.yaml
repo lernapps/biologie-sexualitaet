@@ -24,21 +24,21 @@ blocks:
         licence: CC-BY-SA-4.0
       - type: single-choice
         id: tante-umarmung
-        text: Mias Tante möchte sie umarmen, Mia möchte das nicht. Was darf Mia?
+        text: Mia hat ihre Tante gestern gern umarmt. Heute sagt sie "Lass das". Was gilt?
         options:
-          - text: Nein sagen. Die Tante muss das akzeptieren.
+          - text: Die Tante darf weitermachen, denn gestern war es ja in Ordnung.
+            correct: false
+            info: Ein Ja von gestern gilt heute nicht automatisch. Jeder darf es sich anders überlegen.
+          - text: Mia muss erklären, warum sie es sich anders überlegt hat.
+            correct: false
+            info: Mia muss sich nicht erklären. Ein Nein reicht.
+          - text: Die Tante darf weitermachen, weil sie Mia lieb hat.
+            correct: false
+            info: Lieb haben ist kein Grund, ein Nein zu übergehen.
+          - text: Die Tante muss aufhören, denn Mia darf ihre Meinung ändern.
             correct: true
-            info: Richtig. Mia entscheidet, wer sie berühren darf, auch bei netten Verwandten.
-          - text: Nein sagen, aber nur, wenn die Tante nicht traurig wird.
-            correct: false
-            info: Mia muss nicht auf die Gefühle der Tante achten, wenn es um ihren eigenen Körper geht.
-          - text: Nur bei Fremden darf sie Nein sagen, bei Verwandten nicht.
-            correct: false
-            info: Das gilt für alle, auch für Verwandte, Freunde und Lehrkräfte.
-          - text: Nein sagen, aber erst, wenn sie älter ist.
-            correct: false
-            info: Das Recht gilt in jedem Alter.
-        explanation: Dein Körper gehört dir. Du entscheidest, wer dich anfassen darf.
+            info: Richtig. Grenzen können sich ändern, und ein Nein gilt auch bei Verwandten.
+        explanation: Grenzen sind nicht für immer festgelegt. Ein Nein gilt, wann immer es kommt.
   - type: section
     id: erklaerung
     title: Grenzen und Nähe
@@ -92,10 +92,10 @@ blocks:
           - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
             correct: false
             info: Das ist gewollte Nähe. Beide wollen es.
-          - text: Ein älterer Junge hält Selin fest, obwohl sie wegwill.
+          - text: Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
             correct: true
-            info: Richtig. Er übergeht Tareks Willen.
-        explanation: Entscheidend ist, ob alle es wollen.
+            info: Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
+        explanation: Entscheidend ist, ob alle es wollen und ob niemand Druck macht.
       - type: multiple-choice
         id: geheimnisse
         text: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?

@@ -26,12 +26,12 @@ blocks:
         id: schweissgeruch
         text: "Frischer Schweiß riecht kaum. Nach einiger Zeit riecht er aber. Woran liegt das?"
         options:
-          - text: Bakterien auf der Haut zersetzen den Schweiß.
-            correct: true
-            info: Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
           - text: Der Schweiß wird in der Luft schnell sauer.
             correct: false
             info: Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
+          - text: Bakterien auf der Haut zersetzen den Schweiß.
+            correct: true
+            info: Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
           - text: Der Körper scheidet dabei Giftstoffe aus.
             correct: false
             info: Schweiß ist kein Gift. Er kühlt den Körper.
@@ -85,7 +85,7 @@ blocks:
 
           **Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst, dort braucht es weder Seife noch Spülung. Bei Jungen wird die Vorhaut vorsichtig zurückgezogen und die Eichel mit Wasser gewaschen.
 
-          **Regelblutung:** Einen Tampon wechselt man alle 4 bis 6 Stunden, spätestens nach 8 Stunden. Eine Binde wechselt man, wenn sie voll ist.
+          **Regelblutung:** Einen Tampon wechselt man alle 4 bis 6 Stunden und lässt ihn möglichst nicht länger als 8 Stunden drin. Eine Binde wechselt man, wenn sie voll ist.
   - type: section
     id: merke
     title: Merke
@@ -129,12 +129,12 @@ blocks:
         id: fall-deo
         text: Tarek duscht jeden Tag und benutzt Deo. Nach dem Sport riecht er nach einigen Stunden trotzdem wieder nach Schweiß. Was kann der Grund sein?
         options:
-          - text: Er hat sein verschwitztes T-Shirt nicht gewechselt.
-            correct: true
-            info: Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
           - text: Er duscht zu selten, einmal am Tag reicht nicht.
             correct: false
             info: Einmal am Tag reicht normalerweise aus. Der Geruch kommt aus der Kleidung.
+          - text: Er hat sein verschwitztes T-Shirt nicht gewechselt.
+            correct: true
+            info: Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
           - text: Sein Deo wirkt bei Jungen nicht richtig.
             correct: false
             info: Deo wirkt bei allen. Das Problem liegt an anderer Stelle.
@@ -142,6 +142,23 @@ blocks:
             correct: false
             info: Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
         explanation: Auch die Kleidung muss gewechselt werden, besonders nach dem Sport.
+      - type: single-choice
+        id: pickel-waschen
+        text: Mia hat seit zwei Wochen Pickel am Kinn und wäscht sich fünfmal am Tag mit Seife das Gesicht. Was ist das Problem?
+        options:
+          - text: Zu häufiges Waschen reizt die Haut, zweimal reicht.
+            correct: true
+            info: Richtig. Gesicht morgens und abends sanft reinigen reicht. Bei Akne fragt man die Ärztin.
+          - text: Sie wäscht zu selten, deshalb kommen die Pickel immer wieder.
+            correct: false
+            info: Pickel kommen von der Talgproduktion, nicht von zu wenig Waschen.
+          - text: Seife darf man im Gesicht gar nicht benutzen.
+            correct: false
+            info: Man darf Seife benutzen, aber nicht zu oft und nicht zu fest.
+          - text: Pickel gehen nur weg, wenn man sie ausdrückt.
+            correct: false
+            info: Ausdrücken macht es meist schlimmer und kann Narben geben.
+        explanation: Sanft reinigen reicht. Zu viel Waschen reizt die Haut.
       - type: single-choice
         id: fall-scheide
         text: Selin fragt, ob sie sich innen in der Scheide mit Seife waschen soll. Was antwortet Frau Berg?
@@ -161,7 +178,7 @@ blocks:
         explanation: Die Scheide braucht innen keine Pflege. Außen genügt Wasser.
       - type: number
         id: tampon-wechsel
-        text: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon darf höchstens 8 Stunden drin bleiben. Um wie viel Uhr morgens muss er spätestens raus?
+        text: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon soll möglichst nicht länger als 8 Stunden drin bleiben. Um wie viel Uhr morgens soll er spätestens raus?
         answer: 6
         tolerance: 0
         unit: Uhr

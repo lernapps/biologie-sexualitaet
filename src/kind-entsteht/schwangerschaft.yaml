@@ -37,15 +37,15 @@ blocks:
           - text: Nach drei Monaten ist es so groß wie eine Honigmelone.
             correct: false
             info: Eine Honigmelone ist es erst in der 20. Woche, also nach rund fünf Monaten.
-          - text: Nach drei Monaten ist es erst so groß wie eine Aprikose.
-            correct: true
-            info: Richtig. Drei Monate sind etwa 12 Wochen. Dann ist das Kind rund 20 Gramm schwer.
           - text: Nach drei Monaten ist es kaum größer als ein Mohnsamen.
             correct: false
             info: Das Mohnsamen-Stadium ist viel früher, etwa in der 4. Woche.
           - text: Nach drei Monaten ist es so groß wie ein Blumenkohl.
             correct: false
             info: Der Blumenkohl kommt erst in der 28. Woche.
+          - text: Nach drei Monaten ist es erst so groß wie eine Aprikose.
+            correct: true
+            info: Richtig. Drei Monate sind etwa 12 Wochen. Dann ist das Kind rund 20 Gramm schwer.
         explanation: Drei Monate sind etwa 12 Wochen. In der 12. Woche ist das Kind so groß wie eine Aprikose.
   - type: section
     id: erklaerung
@@ -102,6 +102,23 @@ blocks:
           - answer: 380
             message: 380 Gramm ist der Unterschied. Gefragt ist, wie oft 20 Gramm in 400 Gramm passen.
         explanation: 400 geteilt durch 20 sind 20. Das Kind ist in acht Wochen etwa 20-mal so schwer geworden.
+      - type: single-choice
+        id: halbes-gewicht
+        text: Mia sagt, in der 28. Woche wiege das Kind schon mehr als die Hälfte seines Geburtsgewichts. Stimmt das?
+        options:
+          - text: Nein, mit 1200 Gramm wiegt es noch nicht die Hälfte.
+            correct: true
+            info: Richtig. Bis zur Geburt nimmt das Kind noch viel zu.
+          - text: Ja, in der 28. Woche ist das Kind schon fast fertig.
+            correct: false
+            info: Es ist noch lange nicht fertig. Das Gewicht steigt danach stark.
+          - text: Ja, denn 1200 Gramm sind mehr als die Hälfte von 2000.
+            correct: false
+            info: Das Geburtsgewicht liegt bei 3000 bis 4000 Gramm, nicht bei 2000.
+          - text: Nein, denn das Kind wiegt erst nach der Geburt etwas.
+            correct: false
+            info: Auch im Bauch hat das Kind schon ein Gewicht.
+        explanation: Das Kind wiegt in der 28. Woche rund 1200 Gramm, bei der Geburt meist 3000 bis 4000 Gramm.
       - type: single-choice
         id: versorgung
         text: Selins Tante Aylin ist schwanger. Wie bekommt ihr Kind im Bauch Nahrung und Sauerstoff?

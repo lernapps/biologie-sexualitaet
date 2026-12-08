@@ -127,12 +127,12 @@ blocks:
         id: fall-vulva
         text: Mia hört, jemand sagt, die Scheide sei das, was man außen sieht. Was stimmt?
         options:
-          - text: Außen sieht man die Vulva. Die Scheide liegt innen.
-            correct: true
-            info: Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
           - text: Das stimmt. Scheide und Vulva sind dasselbe.
             correct: false
             info: Die beiden sind nicht dasselbe. Die Scheide ist ein Gang im Inneren.
+          - text: Außen sieht man die Vulva. Die Scheide liegt innen.
+            correct: true
+            info: Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
           - text: Außen sieht man die Gebärmutter, innen die Scheide.
             correct: false
             info: Die Gebärmutter liegt tief im Bauch und ist von außen nicht zu sehen.
@@ -147,15 +147,15 @@ blocks:
           - text: Sie werden jeden Monat in den Eierstöcken neu gebildet.
             correct: false
             info: Das ist ein Irrtum. Die Eizellen werden nicht jeden Monat neu gebildet.
-          - text: Sie waren schon vor der Pubertät unreif im Eierstock angelegt.
-            correct: true
-            info: Richtig. Aus diesem Vorrat reift ab der Pubertät meist eine pro Zyklus heran.
           - text: Sie wachsen aus der Gebärmutterschleimhaut nach.
             correct: false
             info: Die Schleimhaut hat mit der Bildung von Eizellen nichts zu tun.
-          - text: Sie kommen mit dem Blut aus den Eileitern.
+          - text: Sie kommen mit dem Blut aus den Eileitern dorthin.
             correct: false
             info: Die Eileiter fangen die Eizelle nur auf, sie bilden sie nicht.
+          - text: Sie waren schon vor der Pubertät im Eierstock angelegt.
+            correct: true
+            info: Richtig. Aus diesem Vorrat reift ab der Pubertät meist eine pro Zyklus heran.
         explanation: Die Eizellen sind schon vor der Pubertät unreif im Eierstock angelegt. Nur eine reift pro Zyklus.
   - type: section
     id: vergleich
