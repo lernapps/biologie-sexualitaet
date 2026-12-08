@@ -50,6 +50,12 @@ Strang `biologie/mensch` (Karte: https://lernapps.net/apps/map/biologie.json, ge
 
 Reihenfolge der Seiten folgt der Karte (Schritt 1 bis 4) und dem Auftrag.
 
+**Quellen (geöffnet, Stand 2026-12-08; Fakten übernommen, keine Sätze):** BIÖG (früher BZgA): loveline.de (Körper, Menstruation, Fruchtbarkeit, Samenerguss), familienplanung.de (Zyklus, Befruchtung, Schwangerschaftswochen, Geburt, Verhütungsmethoden, Pille danach, Pearl-Index), Kartenset „Facts about Sex“ (https://shop.bioeg.de/pdf/13066030.pdf), Handreichung „herzfroh 2.0“ (https://shop.bioeg.de/pdf/13200000.pdf); pro familia (profamilia.de/fuer-jugendliche); infektionsschutz.de (Händewaschen); § 176 StGB (gesetze-im-internet.de); Nummer gegen Kummer 116 111 und Hilfe-Telefon Sexueller Missbrauch 0800 22 55 530 (Zeiten vor Veröffentlichung noch einmal prüfen). Klexikon/MiniKlexikon sind nach Nachtrag 2 erlaubt (Sätze nur mit Nachweis; noch nicht geöffnet).
+
+**Entscheidungen zu abweichenden Quellen (Vorschlag, zur Bestätigung):** Zyklus „meist 25 bis 35 Tage, bei vielen etwa 4 Wochen“, ohne Median (Quellen: 25-32, 25-35, 21-34). Pubertätsbeginn als Spanne (Mädchen meist 9-14, Jungen meist 10-14), nie „13“. Tampon „alle 4 bis 6 Stunden, spätestens nach 8“. Verhütung ohne Pearl-Index-Zahlen; nur „sehr sicher“/„weniger sicher“ plus Schutz vor Infektionen (nur Kondom). Rezept/Altersgrenzen bei Verhütung: nur „Beratung, Schweigepflicht“. Keine Sexting-Details.
+
+**Ungeprüft:** Eizellgröße und Spermienlänge (keine Quelle gelesen), Einnistungstag, Folsäure/Impfungen, Fruchtwasser, Erdbeere als Größenvergleich (Quelle nennt Weintraube, Aprikose, Honigmelone, Blumenkohl, Mohnsamen), Kaiserschnitt, Sexting, Präventionsbotschaften „Mein Körper gehört mir“, Median 28.
+
 **Wie die Lernenden üben (Muster aus `lernapps-exercise-patterns`, Biologie):** benennen/zuordnen mit `labelled-figure` und `matching` (Organe, Verhütungsmethode ↔ Wirkung); Reihenfolge mit `ordering` (Zyklustage, Weg der Spermien, Geburtsphasen; „ordering+“ bei Seiten, die vom Ausbau profitieren); Urteilen mit `true-false` und Begründung in der Rückmeldung (Fehlvorstellungen); Ablesen am Zykluskalender und an der Zeitleiste (Größen, Monate); Fälle der Figuren mit `single-choice` (Ja, Nein, Hilfe holen: erwünschte Nähe oder Übergriff); `number` für Zyklus- und Schwangerschaftsrechnungen (Tage, Wochen). Keine Übung fragt nach dem eigenen Körper, eigenen Erfahrungen oder Gefühlen; immer die Figuren.
 
 ## Explore
