@@ -281,7 +281,7 @@ page, which a link. -->
 - [x] Komponente Zykluskalender (Test, nojs, Zeichnung im Komponente-Code, 20 kB) und Seite zyklus mit ordering der Phasen (ordering+); Prüfskript aller Antworten.
 - [x] Kapitel 3: Daten schwangerschaft.yaml und verhuetung.yaml; Bilder Befruchtung (Mikrofotos Commons mit Nachweis, Seeigel-Bildtext), Seite befruchtung (ordering+); Embryo-Zeichnungen (Fable).
 - [x] Komponente Schwangerschafts-Zeitleiste (Monatsregler, Test, nojs) und Seiten schwangerschaft und geburt-schutz (ordering+ bei Geburt); Kondom, Pille, Spirale als Zeichnung (Fable) und Seite verhuetung.
-- [ ] Medienübersicht, Glossar, Quellenliste in app.yaml, Hilfenummern bei Nummer gegen Kummer und Hilfe-Telefon auf den Seiten der Anbieter prüfen, Klexikon (Pubertät, Menstruation, Schwangerschaft) gegenlesen; Prüfen über Eigenschaften per Skript für alle Übungen.
+- [x] Medienübersicht, Glossar, Quellenliste in app.yaml, Hilfenummern bei Nummer gegen Kummer und Hilfe-Telefon auf den Seiten der Anbieter prüfen, Klexikon (Pubertät, Menstruation, Schwangerschaft) gegenlesen; Prüfen über Eigenschaften per Skript für alle Übungen.
 - [ ] Zwei Prüfer starten (Lernende 11 Jahre; Fachprüfer Biologie), beide über die Musterseite und die ganze App; Funde und Änderungen im PR; ungeprüfte Fakten mit Quelle klären.
 <!-- tasks: pages (7 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
