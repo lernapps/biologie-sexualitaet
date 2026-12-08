@@ -57,7 +57,7 @@ Bild: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände
 
 - **Hygiene**: Alles, was uns sauber und gesund hält, zum Beispiel Waschen und Händewaschen.
 
-- **Bakterien**: Winzige Lebewesen. Man sieht sie nur mit dem Mikroskop. Manche machen krank, viele sind harmlos.
+- **Bakterien**: Winzige Lebewesen.
 
 In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Die Karten zeigen, was du dafür brauchst.
 
@@ -105,12 +105,12 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Frischer Schweiß riecht kaum. Nach einiger Zeit riecht er aber. Woran liegt das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Der Schweiß wird in der Luft schnell sauer. – Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
+  - ✗ Der Schweiß wird in der Luft schnell sauer. – Die Luft verändert den Schweiß nicht.
   - ✓ Bakterien auf der Haut zersetzen den Schweiß. – Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
-  - ✗ Der Körper scheidet dabei Giftstoffe aus. – Schweiß ist kein Gift. Er kühlt den Körper.
-  - ✗ Der Schweiß vermischt sich mit Staub und Dreck. – Staub macht keinen Geruch. Es sind die Bakterien.
+  - ✗ Der Körper scheidet dabei Giftstoffe aus. – Schweiß ist kein Gift.
+  - ✗ Der Schweiß vermischt sich mit Staub und Dreck. – Staub macht keinen Geruch.
 - Lösung: Bakterien auf der Haut zersetzen den Schweiß.
-- Erklärung: Bakterien auf der Haut zersetzen den Schweiß. Dabei entsteht der Geruch.
+- Erklärung: Bakterien auf der Haut zersetzen den Schweiß.
 - Link: [../?via=tutor#schweissgeruch](../?via=tutor#schweissgeruch)
 
 ### Aufgabe situation-massnahme
@@ -118,7 +118,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Ordne jeder Situation zu, was jetzt hilft.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Jona kommt verschwitzt vom Fußball. – Duschen und frische Wäsche anziehen.; Mia hat gerade geniest und will Brot essen. – Hände mit Seife waschen.; Selins Haare sind schon nach einem Tag fettig. – Haare mit Shampoo waschen.; Selin trägt seit 7 Stunden denselben Tampon. – Den Tampon wechseln.
-- Erklärung: Zu jeder Situation gehört eine passende Pflege. Deo oder Seife in der Scheide helfen nicht.
+- Erklärung: Zu jeder Situation gehört eine passende Pflege.
 - Link: [../?via=tutor#situation-massnahme](../?via=tutor#situation-massnahme)
 
 ### Aufgabe haende-waschen
@@ -126,7 +126,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Bring das Händewaschen in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Hände unter dem Wasserhahn nass machen., 2. Seife auf beide Hände geben., 3. 20 bis 30 Sekunden einseifen, auch zwischen den Fingern., 4. Hände abspülen und gut abtrocknen.
-- Erklärung: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen. Feuchte Hände nehmen Keime leichter auf.
+- Erklärung: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen.
 - Link: [../?via=tutor#haende-waschen](../?via=tutor#haende-waschen)
 
 ### Aufgabe fall-deo
@@ -134,9 +134,9 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Tarek duscht jeden Tag und benutzt Deo. Nach dem Sport riecht er nach einigen Stunden trotzdem wieder nach Schweiß. Was kann der Grund sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Er duscht zu selten, einmal am Tag reicht nicht. – Einmal am Tag reicht normalerweise aus. Der Geruch kommt aus der Kleidung.
+  - ✗ Er duscht zu selten, einmal am Tag reicht nicht. – Einmal am Tag reicht normalerweise aus.
   - ✓ Er hat sein verschwitztes T-Shirt nicht gewechselt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
-  - ✗ Sein Deo wirkt bei Jungen nicht richtig. – Deo wirkt bei allen. Das Problem liegt an anderer Stelle.
+  - ✗ Sein Deo wirkt bei Jungen nicht richtig. – Deo wirkt bei allen.
   - ✗ Schweiß riecht nur bei Kranken stark. – Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
 - Lösung: Er hat sein verschwitztes T-Shirt nicht gewechselt.
 - Erklärung: Auch die Kleidung muss gewechselt werden, besonders nach dem Sport.
@@ -152,7 +152,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
   - ✗ Seife darf man im Gesicht gar nicht benutzen. – Man darf Seife benutzen, aber nicht zu oft und nicht zu fest.
   - ✗ Pickel gehen nur weg, wenn man sie ausdrückt. – Ausdrücken macht es meist schlimmer und kann Narben geben.
 - Lösung: Zu häufiges Waschen reizt die Haut, zweimal reicht.
-- Erklärung: Sanft reinigen reicht. Zu viel Waschen reizt die Haut.
+- Erklärung: Sanft reinigen reicht.
 - Link: [../?via=tutor#pickel-waschen](../?via=tutor#pickel-waschen)
 
 ### Aufgabe fall-scheide
@@ -160,12 +160,12 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Selin fragt, ob sie sich innen in der Scheide mit Seife waschen soll. Was antwortet Frau Berg?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, einmal pro Woche mit milder Seife und Wasser. – Seife innen stört den Schutz der Scheide. Auch milde Seife nicht.
+  - ✗ Ja, einmal pro Woche mit milder Seife und Wasser. – Seife innen stört den Schutz der Scheide.
   - ✗ Ja, mit einer Spülung nach der Regelblutung. – Spülungen sind überflüssig, denn die Scheide reinigt sich selbst.
   - ✓ Nein, außen reicht Wasser, innen reinigt sie sich. – Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
-  - ✗ Nein, aber ein Intimspray hilft gegen den Geruch. – Sprays können die Haut reizen. Sie sind nicht nötig.
+  - ✗ Nein, aber ein Intimspray hilft gegen den Geruch. – Sprays können die Haut reizen.
 - Lösung: Nein, außen reicht Wasser, innen reinigt sie sich.
-- Erklärung: Die Scheide braucht innen keine Pflege. Außen genügt Wasser.
+- Erklärung: Die Scheide braucht innen keine Pflege.
 - Link: [../?via=tutor#fall-scheide](../?via=tutor#fall-scheide)
 
 ### Aufgabe tampon-wechsel
@@ -173,7 +173,7 @@ Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernste
 - Aufgabe: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon soll möglichst nicht länger als 8 Stunden drin bleiben. Um wie viel Uhr morgens soll er spätestens raus?
 - Antwortformat: eine Zahl eintippen (Uhr)
 - Lösung: 6 Uhr
-- Erklärung: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen. Besser wechselt man schon früher, zum Beispiel vor dem Schlafen.
+- Erklärung: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen.
 - Typische Fehler und was die App sagt:
   - 30: 22 plus 8 sind 30. Das ist keine Uhrzeit. Nach 24 Uhr beginnt der nächste Tag, ziehe 24 ab.
 - Link: [../?via=tutor#tampon-wechsel](../?via=tutor#tampon-wechsel)

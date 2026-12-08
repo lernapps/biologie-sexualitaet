@@ -57,9 +57,9 @@ Bild: Die Klasse 6b im Klassenzimmer. Von links nach rechts sind Jona, Selin, Mi
 
 In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt.
 
-- **Pubertät**: Die Zeit, in der der Körper erwachsen wird. Sie dauert mehrere Jahre.
+- **Pubertät**: Die Zeit, in der der Körper erwachsen wird.
 
-- **Hormone**: Botenstoffe im Blut. Sie sagen dem Körper zum Beispiel, wann er wachsen soll.
+- **Hormone**: Botenstoffe im Blut.
 
 Gesteuert wird das von **Hormonen**. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
 
@@ -131,7 +131,7 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 - Aufgabe: Ordne jeder Beobachtung die passende Erklärung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Jan wäscht sich dreimal am Tag und hat trotzdem Pickel. – Die Haut bildet mehr Fett, das liegt an den Hormonen.; Bens Stimme quietscht plötzlich beim Sprechen. – Der Kehlkopf wächst, und die Stimme muss sich erst einstellen.; Anna schwitzt viel stärker als früher. – Die Schweißdrüsen arbeiten durch die Hormone mehr.
-- Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch. Die Ursachen liegen im Körper.
+- Erklärung: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
 - Link: [../?via=tutor#veraenderung-ursache](../?via=tutor#veraenderung-ursache)
 
 ### Aufgabe jungen-spanne
@@ -151,11 +151,11 @@ Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zw
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Lara ist gesünder, weil sie schon viel weiter ist. – Weiter zu sein heißt nicht gesünder zu sein.
-  - ✗ Eva ist gesünder, weil sie noch ganz ein Kind ist. – Auch Eva ist nicht gesünder. Sie ist nur noch nicht so weit.
+  - ✗ Eva ist gesünder, weil sie noch ganz ein Kind ist. – Auch Eva ist nicht gesünder.
   - ✓ Bei beiden kann alles gut sein, früh und spät sind normal. – Richtig. Reden mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111, hilft bei Sorgen.
-  - ✗ Bei einer von beiden stimmt bestimmt etwas nicht. – Das stimmt nicht. Der Beginn der Pubertät liegt bei vielen Kindern in dieser Zeit.
+  - ✗ Bei einer von beiden stimmt bestimmt etwas nicht. – Das stimmt nicht.
 - Lösung: Bei beiden kann alles gut sein, früh und spät sind normal.
-- Erklärung: Früh und spät sind beide normal. Wer sich Sorgen macht, kann mit jemandem reden.
+- Erklärung: Früh und spät sind beide normal.
 - Link: [../?via=tutor#fall-frueh](../?via=tutor#fall-frueh)
 
 ### Aufgabe fall-stimmung

@@ -101,8 +101,8 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Aufgabe: Mia hat ihre Tante gestern gern umarmt. Heute sagt sie "Lass das". Was gilt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Tante darf weitermachen, denn gestern war es ja in Ordnung. – Ein Ja von gestern gilt heute nicht automatisch. Jeder darf es sich anders überlegen.
-  - ✗ Mia muss erklären, warum sie es sich anders überlegt hat. – Mia muss sich nicht erklären. Ein Nein reicht.
+  - ✗ Die Tante darf weitermachen, denn gestern war es ja in Ordnung. – Ein Ja von gestern gilt heute nicht automatisch.
+  - ✗ Mia muss erklären, warum sie es sich anders überlegt hat. – Mia muss sich nicht erklären.
   - ✗ Die Tante darf weitermachen, weil sie Mia lieb hat. – Lieb haben ist kein Grund, ein Nein zu übergehen.
   - ✓ Die Tante muss aufhören, denn Mia darf ihre Meinung ändern. – Richtig. Grenzen können sich ändern, und ein Nein gilt auch bei Verwandten.
 - Lösung: Die Tante muss aufhören, denn Mia darf ihre Meinung ändern.
@@ -114,9 +114,9 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Aufgabe: Welche Situationen sind Übergriffe?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe. Selin will sie, und es fühlt sich gut an.
+  - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe.
   - ✓ Ein Onkel will Mia küssen, obwohl sie Nein sagt. – Richtig. Er achtet ihr Nein nicht.
-  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe. Beide wollen es.
+  - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe.
   - ✓ Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro. – Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
 - Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
 - Erklärung: Entscheidend ist, ob alle es wollen und ob niemand Druck macht.
@@ -127,9 +127,9 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Aufgabe: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis. Es macht Freude und bleibt nur kurz geheim.
+  - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis.
   - ✓ Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat. – Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
-  - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis. Es soll eine Überraschung bleiben.
+  - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis.
   - ✓ Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt. – Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
 - Lösung: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.; Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
 - Erklärung: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
@@ -141,9 +141,9 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Selin es nicht will.
-  - ✗ Ja, weil Mia das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Selin.
+  - ✗ Ja, weil Mia das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken.
   - ✓ Nein, nur Selin entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-  - ✗ Ja, wenn sie Selin vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht. Selin muss ausdrücklich Ja sagen dürfen.
+  - ✗ Ja, wenn sie Selin vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht.
 - Lösung: Nein, nur Selin entscheidet, wer das Foto sieht.
 - Erklärung: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
 - Link: [../?via=tutor#foto-weiterschicken](../?via=tutor#foto-weiterschicken)
@@ -154,8 +154,8 @@ Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Me
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Mia darf weitermachen, weil es nur ein Spiel ist. – Wenn einer Stopp sagt, ist es kein Spiel mehr.
-  - ✗ Mia darf weitermachen, wenn Selin dabei lacht. – Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
-  - ✗ Mia soll noch einmal fragen, ob Selin das wirklich meint. – Das Stopp war deutlich. Nachfragen ist nicht nötig.
+  - ✗ Mia darf weitermachen, wenn Selin dabei lacht. – Lachen kann auch Unwohlsein sein.
+  - ✗ Mia soll noch einmal fragen, ob Selin das wirklich meint. – Das Stopp war deutlich.
   - ✓ Mia muss sofort aufhören, auch wenn sie es lustig meint. – Richtig. Ein Stopp gilt immer, auch bei Freunden.
 - Lösung: Mia muss sofort aufhören, auch wenn sie es lustig meint.
 - Erklärung: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
