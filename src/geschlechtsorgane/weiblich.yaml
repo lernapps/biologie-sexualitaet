@@ -111,35 +111,53 @@ blocks:
         explanation: Die Schleimhaut kleidet das Innere der Gebärmutter aus. Sie ist kein eigenes Organ im Bild.
       - type: matching
         id: organ-aufgabe
-        text: Ordne jedem Organ seine Aufgabe zu.
+        text: Ordne jeder Beschreibung das passende Organ zu.
         pairs:
-          - left: Eierstock
-            right: Hier reifen die Eizellen.
-          - left: Eileiter
-            right: Er fängt die Eizelle auf.
-          - left: Gebärmutter
-            right: Hier kann ein Kind wachsen.
+          - left: Hier reift eine Eizelle heran, bevor sie den Eierstock verlässt.
+            right: Eierstock
+          - left: Hier wird die Eizelle nach dem Verlassen des Eierstocks aufgefangen.
+            right: Eileiter
+          - left: Hier wächst ein Kind, wenn eine Frau schwanger ist.
+            right: Gebärmutter
+          - left: So heißen die äußeren Teile, die man von außen sieht.
+            right: Vulva
         distractors:
-          - Hier entstehen die Spermienzellen.
-          - Hier fließt der Urin ab.
-        explanation: Jedes Organ hat seine Aufgabe. Spermienzellen entstehen in den Hoden, Urin fließt durch die Harnröhre.
+          - Gebärmutterhals
+        explanation: Eierstock, Eileiter und Gebärmutter liegen innen. Die Vulva ist das, was man außen sieht.
       - type: single-choice
         id: fall-vulva
-        text: Mia hört, jemand sagt, die Scheide sei das, was man außen sieht. Was stimmt?
+        text: Frau Berg sagt, man wäscht die Vulva außen mit Wasser, die Scheide reinigt sich selbst. Selin fragt, ob das nicht dasselbe sei. Was antwortet Frau Berg?
         options:
-          - text: Das stimmt. Scheide und Vulva sind dasselbe.
-            correct: false
-            info: Die beiden sind nicht dasselbe. Die Scheide ist ein Gang im Inneren.
-          - text: Außen sieht man die Vulva. Die Scheide liegt innen.
+          - text: Nein, die Vulva ist außen zu sehen, die Scheide ist ein Gang innen.
             correct: true
             info: Richtig. Zur Vulva gehören Schamlippen, Klitoris und die Öffnungen.
-          - text: Außen sieht man die Gebärmutter, innen die Scheide.
+          - text: Doch, Vulva ist nur ein anderes Wort für die Scheide.
             correct: false
-            info: Die Gebärmutter liegt tief im Bauch und ist von außen nicht zu sehen.
-          - text: Außen sieht man die Eileiter, innen die Eierstöcke.
+            info: Die beiden sind nicht dasselbe, die Scheide ist ein Gang im Inneren.
+          - text: Nein, die Vulva ist der Gang innen, die Scheide ist die Haut außen.
             correct: false
-            info: Beide liegen innen im Bauch.
+            info: Es ist umgekehrt. Außen liegt die Vulva, die Scheide ist innen.
+          - text: Doch, beide liegen außen, nur die Schamlippen gehören dazu.
+            correct: false
+            info: Die Scheide liegt innen und führt zur Gebärmutter.
         explanation: Die Vulva ist außen, die Scheide ist innen.
+      - type: single-choice
+        id: eierstock-fall
+        text: Bei Lena wurde wegen einer Krankheit der rechte Eierstock entfernt. Mia meint, dann könne Lena keine Eizellen mehr reifen lassen. Was stimmt?
+        options:
+          - text: Mia hat recht, weil alle Eizellen im rechten Eierstock lagen.
+            correct: false
+            info: Beide Eierstöcke enthalten unreife Eizellen.
+          - text: Mia hat recht, denn der Eileiter bildet dann neue Eizellen.
+            correct: false
+            info: Der Eileiter fängt Eizellen nur auf, er bildet keine.
+          - text: Mia irrt sich, denn der linke Eierstock hat ebenfalls Eizellen.
+            correct: true
+            info: Richtig. Es gibt zwei Eierstöcke, aus dem übrigen können Eizellen reifen.
+          - text: Mia irrt sich, denn die Gebärmutter übernimmt dann die Aufgabe.
+            correct: false
+            info: Die Gebärmutter bildet keine Eizellen. Sie ist der Ort, an dem ein Kind wächst.
+        explanation: Eierstöcke gibt es links und rechts. Aus jedem können Eizellen reifen.
       - type: single-choice
         id: eizellen-vierzig
         text: Mia fragt, woher die Eizellen einer 40 Jahre alten Frau stammen. Was stimmt?

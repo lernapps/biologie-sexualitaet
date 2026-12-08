@@ -20,21 +20,21 @@ blocks:
     blocks:
       - type: single-choice
         id: hoden-aussen
-        text: Tarek fragt, warum die Hoden bei Jungen außen am Körper hängen und nicht innen im Bauch. Was vermutest du?
+        text: Jona badet im kalten See. Sein Hodensack zieht sich zusammen und liegt eng am Körper. Im warmen Wasser hängt er wieder lockerer. Was erklärt das am besten?
         options:
-          - text: Weil die Hoden im Bauch zu wenig Platz hätten.
-            correct: false
-            info: Platz im Bauch gäbe es. Der Grund ist die Wärme.
-          - text: Weil Spermienzellen es etwas kühler brauchen.
+          - text: Er regelt, wie nah die Hoden am Körper sind, damit sie etwas kühler bleiben als der Körper.
             correct: true
-            info: Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper. Dort werden Spermienzellen gut gebildet.
-          - text: Weil die Hoden dort besser vor Kälte geschützt sind.
+            info: Richtig. Im Hodensack ist es etwa 2 Grad kühler als im Körper, dort werden Spermienzellen gut gebildet.
+          - text: Er schützt die Hoden vor Kälte, denn Spermienzellen brauchen es immer warm.
             correct: false
-            info: Es ist genau umgekehrt. Sie brauchen es etwas kühler.
-          - text: Weil sie dort mehr Platz zum Wachsen haben.
+            info: Es ist umgekehrt. Spermienzellen brauchen es etwas kühler als die Körperwärme.
+          - text: Er zieht sich zusammen, weil die Hoden im Wasser Platz zum Wachsen brauchen.
             correct: false
-            info: Das Wachsen hängt nicht vom Platz ab. Entscheidend ist die Temperatur.
-        explanation: Spermienzellen entstehen am besten bei einer Temperatur, die etwas unter der Körperwärme liegt.
+            info: Das Wachsen hängt nicht vom Platz ab, entscheidend ist die Temperatur.
+          - text: Er zeigt, dass Jona friert, mit den Spermienzellen hat das nichts zu tun.
+            correct: false
+            info: Der Hodensack passt die Lage der Hoden der Wärme an, das hat mit den Spermienzellen zu tun.
+        explanation: Der Hodensack hält die Hoden etwas kühler als den Körper.
   - type: section
     id: erklaerung
     title: Aufbau und Aufgaben
@@ -80,7 +80,7 @@ blocks:
           - ["Prostata und Bläschendrüse", "bilden Flüssigkeit, in der die Spermienzellen schwimmen"]
           - ["Harn-Samen-Röhre", "führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich"]
           - ["Penis", "bringt Urin und Samenflüssigkeit nach außen"]
-          - ["Hodensack", "hält die Hoden etwas kühler"]
+          - ["Hodensack", "hält die Hoden etwas kühler, er zieht sich bei Kälte zusammen und hängt bei Wärme lockerer"]
       - type: text
         text: |
           Bei einem Samenerguss kommen etwa 2 bis 6 Milliliter Samenflüssigkeit heraus, also ungefähr ein Teelöffel. Darin schwimmen viele Millionen Spermienzellen. Zum Zeugen eines Kindes braucht es nur eine einzige.
@@ -129,22 +129,22 @@ blocks:
           - Harn-Samen-Röhre
         explanation: Die Spermienzellen entstehen im Hoden, reifen im Nebenhoden, wandern durch den Samenleiter und verlassen den Körper durch die Harn-Samen-Röhre.
       - type: single-choice
-        id: fall-hoden-tiefer
-        text: Tarek behauptet, sein linker Hoden hänge tiefer, also sei er kleiner und bilde weniger Spermienzellen. Stimmt das?
+        id: samenleiter-fall
+        text: Bei einem Mann sind beide Samenleiter nach einer Operation verschlossen. Was kommt bei einem Samenerguss heraus?
         options:
-          - text: Nein, oft hängt ein Hoden tiefer, das ist normal.
+          - text: Nichts, denn die Samenflüssigkeit wird in den Hoden gebildet.
+            correct: false
+            info: Die Flüssigkeit stammt aus Prostata und Bläschendrüse, nicht aus den Hoden.
+          - text: Samenflüssigkeit mit Spermienzellen, denn die Nebenhoden bilden sie ohne Samenleiter.
+            correct: false
+            info: Ohne Samenleiter können die Spermienzellen nicht weiterwandern.
+          - text: Nur Urin, denn der Weg nach draußen ist gesperrt.
+            correct: false
+            info: Urin kommt aus der Harnblase, der Weg der Samenflüssigkeit ist ein anderer.
+          - text: Samenflüssigkeit ohne Spermienzellen, denn sie kommt aus anderen Drüsen.
             correct: true
-            info: Richtig. Wenn Tarek unsicher ist, kann er eine Ärztin oder einen Arzt fragen.
-          - text: Ja, ein tiefer hängender Hoden bildet weniger.
-            correct: false
-            info: Die Höhe sagt nichts über die Bildung der Spermienzellen.
-          - text: Ja, aber nur, solange er noch im Wachsen ist.
-            correct: false
-            info: Auch in der Pubertät bilden beide Hoden Spermienzellen.
-          - text: Nein, denn Hoden bilden gar keine Spermienzellen.
-            correct: false
-            info: Doch, die Hoden sind die Keimdrüsen, in denen Spermienzellen entstehen.
-        explanation: Dass ein Hoden tiefer hängt, ist normal und sagt nichts über die Spermienzellen.
+            info: Richtig. Prostata und Bläschendrüse bilden die Flüssigkeit, die Spermienzellen bleiben zurück.
+        explanation: Die Spermienzellen brauchen die Samenleiter. Die Flüssigkeit kommt aus Drüsen.
       - type: single-choice
         id: fall-aufgebraucht
         text: Ein Mann ist 20 Jahre nach der Pubertät. Was ist mit seinem Vorrat an Spermienzellen?

@@ -5,12 +5,12 @@ pages: [maennlich, weiblich, zyklus]
 selfAssessment:
   pages:
     - exercises:
-        - /geschlechtsorgane/maennlich/#fall-aufgebraucht
+        - /geschlechtsorgane/maennlich/#samenleiter-fall
         - /geschlechtsorgane/maennlich/#weg-der-spermien
     - exercises:
         - /geschlechtsorgane/weiblich/#organ-aufgabe
         - /geschlechtsorgane/weiblich/#eizellen-vierzig
     - exercises:
         - /geschlechtsorgane/zyklus/#phasen-ordnen
-        - /geschlechtsorgane/zyklus/#eisprung-32
+        - /geschlechtsorgane/zyklus/#eisprung-tag
         - /geschlechtsorgane/zyklus/#fall-unregelmaessig

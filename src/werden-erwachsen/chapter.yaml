@@ -5,8 +5,8 @@ pages: [veraenderungen, koerperpflege, nein-sagen]
 selfAssessment:
   pages:
     - exercises:
-        - /werden-erwachsen/veraenderungen/#jona-berichtigen
-        - /werden-erwachsen/veraenderungen/#zeichen-wer
+        - /werden-erwachsen/veraenderungen/#tim-spanne
+        - /werden-erwachsen/veraenderungen/#zeichen-kinder
         - /werden-erwachsen/veraenderungen/#veraenderung-ursache
     - exercises:
         - /werden-erwachsen/koerperpflege/#situation-massnahme
@@ -14,4 +14,4 @@ selfAssessment:
         - /werden-erwachsen/koerperpflege/#tampon-wechsel
     - exercises:
         - /werden-erwachsen/nein-sagen/#uebergriff-erkennen
-        - /werden-erwachsen/nein-sagen/#grenze-achten
+        - /werden-erwachsen/nein-sagen/#bekannter-erwachsener

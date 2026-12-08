@@ -132,6 +132,8 @@ function pick(value: number): void {
   font-weight: 600;
 }
 .zeit-slider {
+  box-sizing: border-box;
+  margin: 0;
   width: 100%;
   min-height: 2.75rem;
 }

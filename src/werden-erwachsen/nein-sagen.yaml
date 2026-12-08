@@ -22,23 +22,6 @@ blocks:
         caption: Mias Tante möchte Mia umarmen. Mia hat keine Lust darauf.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
-      - type: single-choice
-        id: tante-umarmung
-        text: Mia hat ihre Tante gestern gern umarmt. Heute sagt sie "Lass das". Was gilt?
-        options:
-          - text: Die Tante darf weitermachen, denn gestern war es ja in Ordnung.
-            correct: false
-            info: Ein Ja von gestern gilt heute nicht automatisch.
-          - text: Mia muss erklären, warum sie es sich anders überlegt hat.
-            correct: false
-            info: Mia muss sich nicht erklären.
-          - text: Die Tante darf weitermachen, weil sie Mia lieb hat.
-            correct: false
-            info: Lieb haben ist kein Grund, ein Nein zu übergehen.
-          - text: Die Tante muss aufhören, denn Mia darf ihre Meinung ändern.
-            correct: true
-            info: Richtig. Grenzen können sich ändern, und ein Nein gilt auch bei Verwandten.
-        explanation: Grenzen sind nicht für immer festgelegt. Ein Nein gilt, wann immer es kommt.
   - type: section
     id: erklaerung
     title: Grenzen und Nähe
@@ -83,97 +66,79 @@ blocks:
         id: uebergriff-erkennen
         text: Welche Situationen sind Übergriffe?
         options:
-          - text: Selin freut sich über eine Umarmung ihrer Oma.
+          - text: Mia lässt sich von ihrer Freundin umarmen, sagt später „heute nicht mehr“, und die Freundin hört auf.
             correct: false
-            info: Das ist gewollte Nähe, Selin will sie.
-          - text: Ein Onkel will Mia küssen, obwohl sie Nein sagt.
+            info: Die Freundin achtet Mias Nein, das ist kein Übergriff.
+          - text: Ein Onkel sagt zu Tarek, für einen Kuss gebe es 5 Euro, und fragt nach Tareks Nein erneut.
             correct: true
-            info: Richtig. Er achtet ihr Nein nicht.
-          - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
+            info: Richtig. Er übergeht das Nein und setzt Tarek unter Druck.
+          - text: Jona boxt Tarek beim Spiel an die Schulter, Tarek lacht und boxt zurück.
             correct: false
-            info: Das ist gewollte Nähe, beide wollen es.
-          - text: Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
+            info: Beide wollen es, es ist ein Spiel, bei dem keiner Stopp sagt.
+          - text: Ein Mitschüler hält Selin fest, obwohl sie „Lass los“ sagt, und lacht dabei.
             correct: true
-            info: Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
-        explanation: Entscheidend ist, ob alle es wollen und ob niemand Druck macht.
+            info: Richtig. Selins Stopp zählt, auch wenn er es lustig findet.
+        explanation: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
+      - type: matching
+        id: geheimnis-grenzfall
+        text: Ordne jedes Geheimnis zu. Alle drei hat Jona versprochen.
+        pairs:
+          - left: Die Überraschungsparty für Frau Berg.
+            right: Es darf ein gutes Geheimnis bleiben.
+          - left: Ein Mitschüler droht ihm, falls er verrät, dass er ihn festgehalten hat.
+            right: Er darf es erzählen, weil jemand droht.
+          - left: Ein Geheimnis macht ihm Angst, obwohl er Schweigen versprochen hat.
+            right: Er darf es erzählen, weil es ihm Angst macht.
+        distractors:
+          - Er muss es für sich behalten, weil er es versprochen hat.
+        explanation: Gute Geheimnisse machen Freude. Bei Drohung oder Angst darf man sie erzählen.
+      - type: single-choice
+        id: bekannter-erwachsener
+        text: Der Trainer von Mia ist freundlich, und alle mögen ihn. Beim Üben legt er die Hand auf Mias Oberschenkel und sagt, das sei normal. Mia fühlt sich dabei ungut. Was gilt?
+        options:
+          - text: Mia darf Stopp sagen und es einer Vertrauensperson erzählen, denn ihr Gefühl zählt.
+            correct: true
+            info: Richtig. Auch bei Erwachsenen, die man mag, bestimmt Mia über ihren Körper.
+          - text: Mia soll abwarten, denn ein Erwachsener, den alle mögen, meint es sicher gut.
+            correct: false
+            info: Nettigkeit zeigt nicht, ob er Grenzen achtet. Mias Gefühl ist wichtig.
+          - text: Mia soll es nur ihrer Freundin sagen, damit der Trainer keinen Ärger bekommt.
+            correct: false
+            info: Eine Freundin kann zuhören, aber Erwachsene müssen davon erfahren.
+          - text: Mia soll den Trainer erst dreimal fragen, ob er es noch einmal macht.
+            correct: false
+            info: Sie muss nichts testen. Schon beim ersten Mal darf sie Stopp sagen.
+        explanation: Auch bei Erwachsenen, die man mag, zählt das eigene Gefühl und das Nein.
+      - type: matching
+        id: foto-klassengruppe
+        text: Im Klassenchat steht ein Foto von Selin. Ordne jede Aussage der passenden Bewertung zu.
+        pairs:
+          - left: Selin schreibt „Bitte löscht es“.
+            right: Das gilt, das Foto wird gelöscht.
+          - left: Tarek schreibt „Ist doch nur Spaß“.
+            right: Das ändert nichts an Selins Bitte.
+          - left: Die meisten finden das Foto lustig.
+            right: Die Mehrheit bestimmt nicht über Selins Bild.
+        distractors:
+          - Selin muss ihre Bitte erst beweisen.
+        explanation: Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
       - type: multiple-choice
-        id: geheimnisse
-        text: Welche Geheimnisse darf man weitererzählen, auch wenn man Schweigen versprochen hat?
+        id: erster-hilft-nicht
+        text: Mia erzählt ihrer Lehrerin, dass ihr Cousin sie gegen ihren Willen festgehalten hat. Die Lehrerin sagt, das sei bestimmt nur Spaß gewesen. Mia fühlt sich weiter unwohl. Was kann sie als Nächstes tun?
         options:
-          - text: Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia.
-            correct: false
-            info: Das ist ein gutes Geheimnis, es macht Freude.
-          - text: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.
+          - text: Sie erzählt es einer anderen Person, der sie vertraut, zum Beispiel ihren Eltern.
             correct: true
-            info: Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
-          - text: Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten.
+            info: Richtig. Wenn die erste Person nicht hilft, sucht man weiter.
+          - text: Sie glaubt der Lehrerin, vergisst es und geht dem Cousin aus dem Weg.
             correct: false
-            info: Das ist ein gutes Geheimnis, es soll eine Überraschung bleiben.
-          - text: Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
+            info: Ihr Gefühl zählt. Die Lehrerin hat es nur anders eingeschätzt.
+          - text: Sie ruft das Hilfe-Telefon Sexueller Missbrauch an, 0800 22 55 530.
             correct: true
-            info: Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
-        explanation: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
-      - type: single-choice
-        id: foto-weiterschicken
-        text: Tarek hat ein peinliches Foto von Jona. Darf er es in den Klassenchat schicken?
-        options:
-          - text: Ja, es ist ja nur ein Spaß für die Klasse.
+            info: Richtig. Dort bekommt sie anonym und kostenlos Rat.
+          - text: Sie wartet, ob der Cousin es noch einmal macht, bevor sie es erzählt.
             correct: false
-            info: Auch ein Spaß ist ein Eingriff, wenn Jona es nicht will.
-          - text: Ja, weil Tarek das Foto selbst gemacht hat.
-            correct: false
-            info: Wer ein Foto macht, darf es nicht automatisch weiterschicken.
-          - text: Nein, nur Jona entscheidet, wer das Foto sieht.
-            correct: true
-            info: Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-          - text: Ja, wenn er Jona vorher kurz Bescheid sagt.
-            correct: false
-            info: Bescheid sagen reicht nicht.
-        explanation: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
-      - type: single-choice
-        id: grenze-achten
-        text: Selin sagt Nein zu einer Umarmung von Jona und lacht dabei verlegen. Jona sagt, wer lacht, meint es nicht ernst. Was gilt?
-        options:
-          - text: Jona darf umarmen, denn das Lachen zeigt, dass sie es eigentlich will.
-            correct: false
-            info: Lachen kann auch Unsicherheit sein. Das Nein zählt.
-          - text: Jona darf einmal nachfassen, ob sie es wirklich so meint.
-            correct: false
-            info: Das Nein war deutlich und braucht keine Wiederholung.
-          - text: Das Nein gilt, auch wenn Selin dabei lacht.
-            correct: true
-            info: Richtig. Auf das Nein kommt es an, nicht auf das Gesicht.
-          - text: Jona darf umarmen, wenn er es freundlich meint.
-            correct: false
-            info: Freundlich gemeint ist kein Grund, ein Nein zu übergehen.
-        explanation: Ein Nein gilt, auch wenn jemand dabei lacht.
-      - type: matching
-        id: situation-reaktion
-        text: Ordne jeder Situation die passende Reaktion zu.
-        pairs:
-          - left: Eine Mitschülerin sagt bei einem Spiel Stopp.
-            right: Sofort aufhören.
-          - left: Jemand übergeht dein Nein.
-            right: Weggehen und es einer Vertrauensperson erzählen.
-          - left: Ein Geheimnis macht dir Angst.
-            right: Es trotz des Versprechens erzählen.
-        distractors:
-          - Abwarten, bis es vorbei ist.
-          - Es für dich behalten.
-        explanation: Bei Stopp hört man auf, sonst holt man Hilfe.
-      - type: matching
-        id: hilfe-wofuer
-        text: Ordne jeder Person oder Stelle zu, wofür sie da ist.
-        pairs:
-          - left: Eltern, Lehrkräfte, Schulsozialarbeit
-            right: Erwachsene, denen du vertraust.
-          - left: Nummer gegen Kummer, 116 111
-            right: Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.
-          - left: Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530
-            right: Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
-        distractors:
-          - Nur für Erwachsene mit einem Anliegen.
-        explanation: Es gibt Hilfe in der Nähe und am Telefon.
+            info: Sie muss nicht warten. Sie darf schon jetzt Hilfe holen.
+        explanation: Hilft die erste Person nicht, sucht man andere Hilfe. Es ist nie Mias Schuld.
   - type: section
     id: ausblick
     title: Und jetzt?
