@@ -70,7 +70,7 @@ Was jedes Organ tut:
 - Gebärmutter | hier wächst ein Kind, wenn eine Frau schwanger ist
 - Gebärmutterhals | verbindet Gebärmutter und Scheide
 - Scheide | dehnbarer Gang zwischen Gebärmutter und außen
-- Vulva | die äußeren Teile mit Schamlippen, Klitoris und Harnröhrenöffnung
+- Vulva | die äußeren Teile mit Schamlippen und Klitoris
 
 Zur **Vulva** gehören Venushügel, äußere und innere Schamlippen, Klitoris, Harnröhrenöffnung und Scheideneingang. Aus der Harnröhre fließt der Urin. Schon zu Beginn der Pubertät liegen in den Eierstöcken etwa 400 000 unreife Eizellen. Es werden also nicht jeden Monat neue Eizellen gebildet. Pro Zyklus reift meist eine. Der Zyklus ist der Ablauf, der sich etwa alle 4 Wochen wiederholt. Genaueres folgt auf der nächsten Seite.
 
