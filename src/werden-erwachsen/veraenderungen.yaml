@@ -45,27 +45,27 @@ blocks:
     blocks:
       - type: text
         text: |
-          Die **Pubertät** ist die Zeit, in der aus einem Kind ein erwachsener Mensch wird. Sie dauert mehrere Jahre. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Manche fangen früher an, manche später. Das ist normal.
+          In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Manche fangen früher an, manche später. Das ist normal.
       - type: definition
         term: Pubertät
-        explanation: Die Zeit, in der der Körper erwachsen wird und sich verändert. Sie dauert mehrere Jahre.
+        explanation: Die Zeit, in der der Körper erwachsen wird. Sie dauert mehrere Jahre.
       - type: definition
         term: Hormone
         explanation: Botenstoffe im Blut. Sie sagen dem Körper zum Beispiel, wann er wachsen soll.
       - type: text
         text: |
-          Gesteuert wird die Pubertät von **Hormonen**. Das sind Botenstoffe im Blut. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
+          Gesteuert wird das von **Hormonen**. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
       - type: table
-        caption: Körperliche Veränderungen in der Pubertät
+        caption: Körperliche Veränderungen
         header: ["Veränderung", "Mädchen", "Jungen"]
         rowHeaders: true
         rows:
-          - ["Wachstumsschub", "ja", "ja"]
-          - ["Mehr Schweiß, Pickel, fettigere Haare", "ja", "ja"]
-          - ["Haare unter den Achseln und im Intimbereich", "ja", "ja"]
-          - ["Brüste wachsen", "ja", "nur manchmal ein kleiner Knoten"]
-          - ["Erste Regelblutung (Menstruation)", "ja", "nein"]
-          - ["Erster Samenerguss, Stimmbruch", "nein", "ja"]
+          - ["Wachstum", "ja", "ja"]
+          - ["Schweiß und Pickel", "ja", "ja"]
+          - ["Mehr Haare am Körper", "ja", "ja"]
+          - ["Brüste wachsen", "ja", "meist nein"]
+          - ["Regelblutung", "ja", "nein"]
+          - ["Stimmbruch", "kaum", "deutlich"]
       - type: text
         text: |
           Auch im Kopf und in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und manchmal wechselt die Stimmung schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu.
