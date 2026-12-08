@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Menstruationszyklus
+description: In Grundzügen erklären, was während eines Menstruationszyklus mit Eizelle und Gebärmutterschleimhaut geschieht.
+competencies: [menstruationszyklus]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der nächste Zettel lautet: „Was ist die Periode, und ist Bluten schlimm?“
+
+          Am Ende dieser Seite kannst du in Grundzügen erklären, was in einem **Menstruationszyklus** mit der Eizelle und der Gebärmutterschleimhaut geschieht.
+  - type: section
+    id: einstieg
+    title: Einen Monat ansehen
+    blocks:
+      - type: text
+        text: Selin trägt in einen Kalender einen Monat ein. Ziehe den Regler von Tag 1 bis Tag 28 und schau, was sich im Bild ändert.
+      - type: vue-component
+        id: kalender
+        component: Zykluskalender
+        props:
+          sliderLabel: Tag des Zyklus
+          dayLabel: "Tag {day} von {days}"
+          resetLabel: Zurück zu Tag 1
+          textBlutung: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen. Das ist die Regelblutung.
+          textAufbau: Im Eierstock reift eine Eizelle heran. Die Gebärmutterschleimhaut wächst wieder.
+          textEisprung: Die reife Eizelle springt aus dem Eierstock in den Eileiter. Das ist der Eisprung.
+          textVorbereitung: Die Schleimhaut ist dick und bereit. Wird die Eizelle nicht befruchtet, löst sie sich auf, und die Schleimhaut wird später abgestoßen.
+          schemaLabel: "Schema von Eierstock, Eileiter und Gebärmutter. {phase}"
+          legendEgg: Eizelle
+          legendLining: Gebärmutterschleimhaut
+          legendBleeding: Tage mit Blutung
+          legendOvulation: Tag des Eisprungs (Rahmen)
+          start: 1
+        nojs: |
+          Ein Kalender mit 28 Tagen. Tag 1 bis 5: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen, das ist die Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung, die Eizelle springt in den Eileiter. Tag 15 bis 28: Die Schleimhaut ist dick. Wird die Eizelle nicht befruchtet, löst sie sich auf, und am Ende wird die Schleimhaut abgestoßen.
+      - type: single-choice
+        id: schleimhaut-verlauf
+        text: Du ziehst den Regler von Tag 6 bis Tag 13. Was passiert mit der Gebärmutterschleimhaut?
+        options:
+          - text: Sie wird dicker.
+            correct: true
+            info: Richtig. Nach der Blutung baut sich die Schleimhaut wieder auf.
+          - text: Sie wird dünner.
+            correct: false
+            info: Dünn ist sie am Anfang des Zyklus, nach der Blutung.
+          - text: Sie bleibt gleich dick.
+            correct: false
+            info: Sie wächst in dieser Zeit, das zeigt das Bild.
+        explanation: Zwischen Tag 6 und Tag 13 wächst die Schleimhaut und bereitet sich auf eine mögliche Eizelle vor.
+  - type: section
+    id: erklaerung
+    title: Was im Zyklus geschieht
+    blocks:
+      - type: definition
+        term: Menstruationszyklus
+        explanation: Der Ablauf, der sich im Körper etwa jeden Monat wiederholt. Er beginnt am ersten Tag der Blutung.
+      - type: definition
+        term: Eisprung
+        explanation: Der Moment, in dem eine reife Eizelle aus dem Eierstock in den Eileiter springt.
+      - type: definition
+        term: Menstruation
+        explanation: Die Blutung am Anfang des Zyklus. Man sagt auch Regelblutung oder Periode dazu.
+      - type: text
+        text: |
+          Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen.
+      - type: table
+        caption: Die vier Phasen im Beispielzyklus
+        header: ["Phase", "Tage", "Was geschieht"]
+        rowHeaders: true
+        rows:
+          - ["Blutung", "1 bis 5", "Schleimhaut wird abgestoßen"]
+          - ["Aufbau", "6 bis 13", "Eizelle reift, Schleimhaut wächst"]
+          - ["Eisprung", "14", "Eizelle springt in den Eileiter"]
+          - ["Danach", "15 bis 28", "Schleimhaut ist dick und bereit"]
+      - type: text
+        text: |
+          Die Eizelle lebt nach dem Eisprung etwa 12 bis 24 Stunden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Jeder Zyklus ist anders
+        blocks:
+          - type: text
+            text: Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen weiter. Wie lang der Zyklus ist, ist bei jedem Mädchen anders, und die Tage im Bild sind nur ein Beispiel. Bei sehr starken Schmerzen fragt man eine Ärztin oder einen Arzt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: phasen-ordnen
+        text: Bring die Phasen des Zyklus in die richtige Reihenfolge.
+        items:
+          - Die Schleimhaut löst sich ab, die Blutung beginnt.
+          - Im Eierstock reift eine Eizelle, die Schleimhaut wächst.
+          - Die reife Eizelle springt in den Eileiter.
+          - Die Schleimhaut ist dick und bereit für eine Eizelle.
+        explanation: Der Zyklus beginnt mit der Blutung. Dann wächst die Schleimhaut, es folgt der Eisprung, und danach wartet die dicke Schleimhaut auf eine befruchtete Eizelle.
+      - type: single-choice
+        id: kalender-deuten
+        text: Selin hat am 3. Tag ihres Zyklus Blutung. Wann ist ungefähr ihr Eisprung, wenn der Zyklus wie im Kalender 28 Tage dauert?
+        options:
+          - text: An Tag 3, denn da beginnt der Zyklus.
+            correct: false
+            info: An Tag 3 ist noch die Blutung. Der Eisprung kommt erst später.
+          - text: Ungefähr an Tag 14, in der Mitte des Zyklus.
+            correct: true
+            info: Richtig. Bei 28 Tagen liegt er etwa in der Mitte, kann aber ein paar Tage früher oder später kommen.
+          - text: Ungefähr an Tag 28, am Ende des Zyklus.
+            correct: false
+            info: Am Ende des Zyklus wird die Schleimhaut abgestoßen.
+          - text: Immer genau an Tag 14.
+            correct: false
+            info: Auch bei 28 Tagen kann der Eisprung ein paar Tage früher oder später sein.
+        explanation: Der Eisprung liegt ungefähr in der Mitte des Zyklus, aber nicht bei jedem Zyklus am selben Tag.
+      - type: single-choice
+        id: fall-unregelmaessig
+        text: Mias Zyklus dauert einmal 26 Tage, dann 33 Tage. Sie hat erst seit einem Jahr ihre Regelblutung. Was stimmt?
+        options:
+          - text: Ein Zyklus muss immer genau 28 Tage dauern.
+            correct: false
+            info: Das stimmt nicht. Die Dauer ist bei jedem Menschen anders.
+          - text: Das ist am Anfang oft so und normal.
+            correct: true
+            info: Richtig. Der Rhythmus pendelt sich oft erst in ein bis zwei Jahren ein.
+          - text: Dann stimmt etwas mit Mias Körper nicht.
+            correct: false
+            info: Am Anfang sind schwankende Abstände normal.
+          - text: Mia hat sicher etwas falsch gemacht.
+            correct: false
+            info: Mia kann daran nichts falsch machen. Der Körper stellt sich erst ein.
+        explanation: In den ersten Jahren ist der Zyklus oft unregelmäßig. Das ist normal.
+      - type: true-false
+        id: alle-gleichzeitig
+        text: Selin sagt, in einer Klasse hätten alle Mädchen ihre Periode zur gleichen Zeit. Selin hat recht.
+        answer: false
+        explanation: Jeder Zyklus läuft für sich. Dass Freundinnen zur selben Zeit ihre Periode haben, ist Zufall.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Die nächste Frage aus der Fragenbox beginnt das nächste Kapitel: „Wie kommt das Baby in den Bauch?“"
