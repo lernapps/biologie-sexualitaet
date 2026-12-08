@@ -43,7 +43,7 @@ Körperliche und seelische Veränderungen in der Pubertät bei Mädchen und Jung
 
 ### Die Frage aus der Fragenbox
 
-Frau Berg zieht den ersten Zettel aus der Fragenbox: „Warum sind manche in unserer Klasse schon so groß und andere nicht?“
+Frau Berg, die Biologielehrerin der 6b, zieht den ersten Zettel aus der Fragenbox: „Warum sind manche in unserer Klasse schon so groß und andere nicht?“
 
 Die Antwort hat mit der **Pubertät** zu tun. Das ist die Zeit, in der aus Kindern Erwachsene werden. Am Ende dieser Seite kannst du die Veränderungen der Pubertät bei Mädchen und Jungen beschreiben. Du weißt dann auch, warum alle in ihrem eigenen Tempo wachsen.
 
@@ -74,7 +74,7 @@ Körperliche Veränderungen:
 - Erster Samenerguss | nein | ja
 - Stimmbruch | kaum | stark
 
-**Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei manchen Jungen schwellen die Brüste kurz an, das geht meist wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Samenzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
+**Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Bei manchen Jungen schwellen die Brüste für eine Weile an, das geht meist von allein wieder weg. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Spermienzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das etwa alle 4 Wochen aus dem Körper kommt. Beides zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
 
 Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Das gehört dazu, bei Mädchen und bei Jungen.
 
@@ -98,7 +98,7 @@ Die Zahlen 9 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. 
 
 ### Und jetzt?
 
-Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?“ Das klären wir auf der nächsten Seite.
+Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zweiten Zettel.
 
 ### Aufgabe groesse-sagt-nichts
 
@@ -136,12 +136,12 @@ Die zweite Frage aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?�
 
 ### Aufgabe jungen-spanne
 
-- Aufgabe: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre können zwischen dem frühesten und dem spätesten Beginn liegen?
+- Aufgabe: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre umfasst die Spanne, in der die Pubertät bei den meisten Jungen beginnt?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 4 Jahre
 - Erklärung: 14 minus 10 sind 4 Jahre.
 - Typische Fehler und was die App sagt:
-  - 14: 14 ist das späteste Alter. Gefragt ist der Abstand zwischen frühestem und spätestem Beginn.
+  - 14: 14 ist das obere Ende der Spanne. Gefragt ist ihre Länge, also der Abstand zwischen 10 und 14.
   - 24: Du hast die beiden Zahlen addiert. Gefragt ist der Abstand, also eine Differenz.
 - Link: [../?via=tutor#jungen-spanne](../?via=tutor#jungen-spanne)
 

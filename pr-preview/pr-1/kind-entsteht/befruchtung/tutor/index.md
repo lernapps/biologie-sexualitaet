@@ -57,13 +57,15 @@ Bild: Links eine große runde Eizelle mit hellem Rand. Rechts schwimmen fünf kl
 
 - **Befruchtung**: Eine Spermienzelle dringt in eine Eizelle ein und verschmilzt mit ihr. Dann kann ein Kind entstehen.
 
+- **Sex**: Zwei Erwachsene sind sich körperlich sehr nah, und der Penis kommt in die Scheide. Beim Samenerguss gelangen Spermienzellen hinein. Sex ist nur in Ordnung, wenn beide es wollen.
+
 Eizelle und Spermienzelle im Vergleich:
 - Merkmal | Eizelle | Spermium
 - Zahl | meist 1 pro Zyklus | viele Millionen
 - Bewegung | wird getragen | schwimmt selbst
 - Lebt | 12 bis 24 Stunden | bis 5 Tage
 
-Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben, weil beide es wollen. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
+Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
 
 Bild: Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg. Bildunterschrift: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung). Beschriftungen: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zwei Zellen, 4 Vier Zellen, 5 Kleine Zellkugel, 6 Einnistung in der Gebärmutter
 
@@ -87,7 +89,7 @@ Viele Millionen Spermienzellen sind unterwegs, aber nur eine befruchtet die Eize
 
 ### Und jetzt?
 
-Die nächste Frage aus der Fragenbox lautet: „Wie groß ist das Baby nach drei Monaten?“ Das siehst du auf der nächsten Seite.
+Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie groß das Kind nach drei Monaten ist.
 
 ### Aufgabe wer-schwimmt
 
@@ -120,12 +122,12 @@ Die nächste Frage aus der Fragenbox lautet: „Wie groß ist das Baby nach drei
 
 ### Aufgabe spermien-tage
 
-- Aufgabe: Spermienzellen leben im Körper einer Frau bis zu 5 Tage. Die Eizelle lebt nach dem Eisprung 12 bis 24 Stunden. Wie viele Tage vor dem Eisprung können Spermienzellen höchstens in den Körper gelangt sein und trotzdem noch befruchten?
+- Aufgabe: Sex war am Montag, der Eisprung ist am Samstag. Wie viele Tage liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Tage)
 - Lösung: 5 Tage
-- Erklärung: Spermienzellen überleben bis zu 5 Tage. Darum kann eine Befruchtung auch noch einige Tage nach dem Sex stattfinden.
+- Erklärung: Montag bis Samstag sind 5 Tage. So lange können Spermienzellen im Körper einer Frau leben. Eine Befruchtung ist also noch möglich, wenn die Eizelle am Samstag springt.
 - Typische Fehler und was die App sagt:
-  - 1: 1 Tag ist die Lebensdauer der Eizelle, nicht der Spermienzellen.
+  - 4: Zähle von Montag bis Samstag Tag für Tag weiter, der Samstag zählt mit als der fünfte Tag nach dem Montag.
 - Link: [../?via=tutor#spermien-tage](../?via=tutor#spermien-tage)
 
 ### Aufgabe kuessen

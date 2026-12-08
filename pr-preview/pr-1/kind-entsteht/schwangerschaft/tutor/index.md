@@ -49,9 +49,9 @@ Am Ende dieser Seite kannst du die Entwicklung vom **Embryo** zum **Fötus** bes
 
 ### Die Schwangerschaft in sechs Stufen
 
-Eine Schwangerschaft dauert etwa 40 Wochen, das sind rund 9 Monate. Ziehe den Regler und schau, womit sich die Größe des Kindes vergleichen lässt.
+Eine Schwangerschaft dauert etwa 40 Wochen, das sind rund 9 Monate. Ärztinnen zählen die Wochen ab dem ersten Tag der letzten Regelblutung. Die Befruchtung liegt dann etwa in Woche 2. Ziehe den Regler und schau, womit sich die Größe des Kindes vergleichen lässt.
 
-Interaktiv: Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohnsamen. 8. Woche: so groß wie eine mittelgroße Weintraube. 12. Woche: so groß wie eine Aprikose, rund 20 Gramm. 20. Woche: so groß wie eine Honigmelone, rund 400 Gramm, erste leichte Bewegungen spürbar. 28. Woche: etwa 35 Zentimeter lang, rund 1000 Gramm, so groß wie ein Blumenkohl. 40. Woche: zur Geburt meist 48 bis 54 Zentimeter lang und 3000 bis 4000 Gramm schwer.
+Interaktiv: Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohnsamen. 8. Woche: so groß wie eine mittelgroße Weintraube. 12. Woche: so groß wie eine Aprikose, rund 20 Gramm. 20. Woche: so groß wie eine Honigmelone, rund 400 Gramm, erste leichte Bewegungen spürbar. 28. Woche: etwa 35 Zentimeter lang, rund 1200 Gramm, so groß wie ein Blumenkohl. 40. Woche: zur Geburt meist 48 bis 54 Zentimeter lang und 3000 bis 4000 Gramm schwer.
 
 - Aufgabe `drei-monate` (unten)
 
@@ -59,13 +59,13 @@ Interaktiv: Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohns
 
 - **Embryo**: So heißt das Kind in den ersten Wochen, in denen sich seine Organe anlegen.
 
-- **Fötus**: So heißt das Kind ab etwa der 9. Woche nach der Befruchtung bis zur Geburt.
+- **Fötus**: So heißt das Kind ab etwa der 9. Woche nach der Befruchtung bis zur Geburt. In der Zählung der Zeitleiste ist das etwa die 11. Woche.
 
 - **Plazenta**: Das Organ in der Gebärmutter, das das Kind mit dem Blut der Mutter verbindet. Man sagt auch Mutterkuchen.
 
 - **Nabelschnur**: Die Schnur, die das Kind mit der Plazenta verbindet. Durch sie kommen Sauerstoff und Nährstoffe zum Kind.
 
-Bild: Sechs Zeichnungen, jede in einer hellblauen Fruchtblase, von links nach rechts immer größer. Marker: 1 Embryo in der 4. Woche, ein winziger gekrümmter Keim, 2 Embryo in der 8. Woche, 3 Fötus in der 12. Woche, 4 Fötus in der 20. Woche, 5 Fötus in der 28. Woche, 6 Kind in der 40. Woche, mit dem Kopf nach unten. Bildunterschrift: Das Kind in der 4., 8., 12., 20., 28. und 40. Woche, schematisch. Beschriftungen: 1 4. Woche, 2 8. Woche, 3 12. Woche, 4 20. Woche, 5 28. Woche, 6 40. Woche
+Bild: Sechs Zeichnungen, jede in einer hellblauen Fruchtblase, von links nach rechts immer größer. Marker: 1 Embryo in der 4. Woche, ein winziger gekrümmter Keim, 2 Embryo in der 8. Woche, 3 Fötus in der 12. Woche, 4 Fötus in der 20. Woche, 5 Fötus in der 28. Woche, 6 Kind in der 40. Woche, mit dem Kopf nach unten. Bildunterschrift: Das Kind in der 4., 8., 12., 20., 28. und 40. Woche, schematisch. Die Marker stehen über den Kreisen. Beschriftungen: 1 4. Woche, 2 8. Woche, 3 12. Woche, 4 20. Woche, 5 28. Woche, 6 40. Woche
 
 Das Kind liegt in der **Gebärmutter** in der Fruchtblase, die sich nach und nach mit Fruchtwasser füllt. Es isst und atmet nicht selbst. Über die **Plazenta** und die **Nabelschnur** bekommt es Sauerstoff und Nährstoffe aus dem Blut der Mutter.
 
@@ -83,11 +83,11 @@ Wovon sich das Kind ernährt, kommt über die Nabelschnur aus dem Blut der Mutte
 
 - Aufgabe `woche-vergleich` (unten)
 
-- Aufgabe `neugeboren-zwanzig` (unten)
+- Aufgabe `zwoelf-zwanzig` (unten)
 
 ### Und jetzt?
 
-Selin fragt weiter: „Wie kommt das Kind wieder heraus, und was darf Tante Aylin nicht tun?“ Darum geht es auf der nächsten Seite.
+Auf der nächsten Seite, „Geburt und Schutz in der Schwangerschaft“, geht es um den Zettel mit der Geburt.
 
 ### Aufgabe drei-monate
 
@@ -133,10 +133,10 @@ Selin fragt weiter: „Wie kommt das Kind wieder heraus, und was darf Tante Ayli
 - Erklärung: Die Vergleiche wachsen mit den Wochen, von der Traube bis zum Blumenkohl.
 - Link: [../?via=tutor#woche-vergleich](../?via=tutor#woche-vergleich)
 
-### Aufgabe neugeboren-zwanzig
+### Aufgabe zwoelf-zwanzig
 
-- Aufgabe: Jona meint, in der 20. Woche wiege das Kind schon etwa 3000 Gramm wie bei der Geburt. Jona hat recht.
+- Aufgabe: Jona meint, in der 12. Woche wiege das Kind schon rund 20 Gramm. Jona hat recht.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: In der 20. Woche wiegt das Kind erst rund 400 Gramm. Die 3000 Gramm erreicht es meist erst kurz vor der Geburt.
-- Link: [../?via=tutor#neugeboren-zwanzig](../?via=tutor#neugeboren-zwanzig)
+- Lösung: Die Aussage stimmt.
+- Erklärung: In der 12. Woche wiegt das Kind rund 20 Gramm und ist etwa so groß wie eine Aprikose. Das Gewicht wächst danach schnell.
+- Link: [../?via=tutor#zwoelf-zwanzig](../?via=tutor#zwoelf-zwanzig)

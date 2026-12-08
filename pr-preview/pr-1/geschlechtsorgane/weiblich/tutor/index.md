@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=paare`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=weiblich-benennen`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/geschlechtsorgane/weiblich/?via=tutor#paare`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/geschlechtsorgane/weiblich/?via=tutor#weiblich-benennen`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -43,7 +43,7 @@ Bau und Aufgaben der weiblichen Geschlechtsorgane beschreiben.
 
 ### Die Frage aus der Fragenbox
 
-Frau Berg bleibt bei der Frage von vorhin: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“ Jetzt sind die weiblichen Organe dran.
+Frau Berg bleibt bei der Frage von der Seite „Die männlichen Geschlechtsorgane“: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“ Jetzt sind die weiblichen Organe dran.
 
 Am Ende dieser Seite kannst du Bau und Aufgaben der weiblichen **Geschlechtsorgane** beschreiben und sie mit den männlichen vergleichen.
 
@@ -51,7 +51,7 @@ Am Ende dieser Seite kannst du Bau und Aufgaben der weiblichen **Geschlechtsorga
 
 Bild: Schema der inneren weiblichen Geschlechtsorgane von vorn. In der Mitte liegt die birnenförmige Gebärmutter, darunter der Gebärmutterhals und die Scheide. Links und rechts der Gebärmutter führt je ein Eileiter nach außen, daneben liegt je ein Eierstock. Bildunterschrift: Die inneren weiblichen Geschlechtsorgane, von vorn gesehen.
 
-- Aufgabe `paare` (unten)
+Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Die Namen lernst du gleich.
 
 ### Aufbau und Aufgaben
 
@@ -70,9 +70,9 @@ Was jedes Organ tut:
 - Gebärmutter | hier wächst ein Kind, wenn eine Frau schwanger ist
 - Gebärmutterhals | verbindet Gebärmutter und Scheide
 - Scheide | dehnbarer Gang zwischen Gebärmutter und außen
-- Vulva | die äußeren Teile, sie schützen den Eingang
+- Vulva | die äußeren Teile mit Schamlippen, Klitoris und Harnröhrenöffnung
 
-Schon zu Beginn der Pubertät liegen in den Eierstöcken etwa 400 000 unreife Eizellen. Es werden also nicht jeden Monat neue Eizellen gebildet. Pro Zyklus reift meist eine.
+Zur **Vulva** gehören Venushügel, äußere und innere Schamlippen, Klitoris, Harnröhrenöffnung und Scheideneingang. Aus der Harnröhre fließt der Urin. Schon zu Beginn der Pubertät liegen in den Eierstöcken etwa 400 000 unreife Eizellen. Es werden also nicht jeden Monat neue Eizellen gebildet. Pro Zyklus reift meist eine. Der Zyklus ist der Ablauf, der sich etwa alle 4 Wochen wiederholt. Genaueres folgt auf der nächsten Seite.
 
 Bild: Schematische Zeichnung der Vulva von vorn. Marker: 1 Venushügel oben, 2 äußere Schamlippen links, 3 innere Schamlippen, 4 Klitoris oben in der Mitte, 5 Harnröhrenöffnung, 6 Scheideneingang unten in der Mitte. Bildunterschrift: Die äußeren weiblichen Geschlechtsorgane (Vulva), stark vereinfacht. Jede Vulva sieht anders aus. Beschriftungen: 1 Venushügel, 2 Äußere Schamlippen, 3 Innere Schamlippen, 4 Klitoris, 5 Harnröhrenöffnung, 6 Scheideneingang
 
@@ -90,7 +90,7 @@ Die Vulva ist das, was man außen sieht. Die Scheide ist der Gang im Inneren. Je
 
 - Aufgabe `fall-vulva` (unten)
 
-- Aufgabe `eizellen-jeden-monat` (unten)
+- Aufgabe `eizellen-vierzig` (unten)
 
 ### Zum Vergleich
 
@@ -99,25 +99,11 @@ Vergleich der Geschlechtsorgane:
 - Drüse | Hoden | Eierstock
 - Zelle | Spermium | Eizelle
 - Weg | Samenleiter | Eileiter
-- Drüsen | Prostata | keine
 - Außen | Penis | Vulva
 
 ### Und jetzt?
 
-Die nächste Frage lautet: „Was ist die Periode, und ist Bluten schlimm?“ Dazu lernst du den Menstruationszyklus kennen.
-
-### Aufgabe paare
-
-- Aufgabe: Schau dir das Schema an. Welche Aussage über die Organe stimmt?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Eierstöcke gibt es zweimal, die Gebärmutter nur einmal. – Richtig. Links und rechts liegt je ein Eierstock, die Gebärmutter ist einzeln.
-  - ✗ Die Gebärmutter gibt es zweimal, die Eierstöcke nur einmal. – Es ist genau umgekehrt. Die Gebärmutter ist in der Mitte und einzeln.
-  - ✗ Alle Organe im Bild gibt es nur ein einziges Mal. – Eierstöcke und Eileiter gibt es links und rechts.
-  - ✗ Alle Organe im Bild gibt es genau zweimal, links und rechts. – Gebärmutter und Scheide gibt es nur einmal.
-- Lösung: Die Eierstöcke gibt es zweimal, die Gebärmutter nur einmal.
-- Erklärung: Eierstöcke und Eileiter liegen paarweise links und rechts. Gebärmutter und Scheide gibt es nur einmal.
-- Link: [../?via=tutor#paare](../?via=tutor#paare)
+Auf der nächsten Seite, „Der Menstruationszyklus“, geht es um den nächsten Zettel aus der Fragenbox.
 
 ### Aufgabe weiblich-benennen
 
@@ -148,10 +134,15 @@ Die nächste Frage lautet: „Was ist die Periode, und ist Bluten schlimm?“ Da
 - Erklärung: Die Vulva ist außen, die Scheide ist innen.
 - Link: [../?via=tutor#fall-vulva](../?via=tutor#fall-vulva)
 
-### Aufgabe eizellen-jeden-monat
+### Aufgabe eizellen-vierzig
 
-- Aufgabe: Selin meint, die Eierstöcke bilden jeden Monat neue Eizellen. Selin hat recht.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Die unreifen Eizellen sind schon vor der Pubertät im Eierstock angelegt, etwa 400 000. Jeden Monat reift davon meist eine.
-- Link: [../?via=tutor#eizellen-jeden-monat](../?via=tutor#eizellen-jeden-monat)
+- Aufgabe: Mia fragt, woher die Eizellen einer 40 Jahre alten Frau stammen. Was stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Sie werden jeden Monat in den Eierstöcken neu gebildet. – Das ist ein Irrtum. Die Eizellen werden nicht jeden Monat neu gebildet.
+  - ✓ Sie waren schon vor der Pubertät unreif im Eierstock angelegt. – Richtig. Aus diesem Vorrat reift ab der Pubertät meist eine pro Zyklus heran.
+  - ✗ Sie wachsen aus der Gebärmutterschleimhaut nach. – Die Schleimhaut hat mit der Bildung von Eizellen nichts zu tun.
+  - ✗ Sie kommen mit dem Blut aus den Eileitern. – Die Eileiter fangen die Eizelle nur auf, sie bilden sie nicht.
+- Lösung: Sie waren schon vor der Pubertät unreif im Eierstock angelegt.
+- Erklärung: Die Eizellen sind schon vor der Pubertät unreif im Eierstock angelegt. Nur eine reift pro Zyklus.
+- Link: [../?via=tutor#eizellen-vierzig](../?via=tutor#eizellen-vierzig)

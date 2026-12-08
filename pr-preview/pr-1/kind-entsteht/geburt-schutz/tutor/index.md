@@ -57,16 +57,16 @@ Am Ende dieser Seite kannst du die **Geburt** beschreiben und begründen, wie ei
 
 - **Muttermund**: Die Öffnung der Gebärmutter nach unten. Sie ist in der Schwangerschaft geschlossen und öffnet sich bei der Geburt.
 
-Die Geburt hat drei Phasen. Zuerst kommen die **Wehen**, und der **Muttermund** öffnet sich bis auf etwa 10 Zentimeter. Das ist die längste Phase, beim ersten Kind oft viele Stunden. Dann wird das Kind mit Presswehen geboren. Zuletzt löst sich die Plazenta und kommt als Nachgeburt heraus. Eine Hebamme oder eine Ärztin begleitet die Geburt. Manchmal ist ein **Kaiserschnitt** nötig, eine Operation, bei der das Kind durch die Bauchdecke geholt wird.
+Die Geburt hat drei Phasen. Zuerst kommen die **Wehen**, und der **Muttermund** öffnet sich bis auf etwa 10 Zentimeter. Das ist die längste Phase, beim ersten Kind oft viele Stunden. Dann presst die Mutter bei den Wehen mit, und das Kind wird geboren. Zuletzt löst sich die Plazenta und kommt als Nachgeburt heraus. Eine Hebamme, die bei Geburten hilft, oder eine Ärztin begleitet die Geburt. Manchmal ist ein **Kaiserschnitt** nötig, eine Operation, bei der Ärztinnen und Ärzte das Kind sicher durch einen Schnitt im Bauch holen.
 
 Wie sich eine Schwangere schützt:
 - Was | Warum
-- Kein Alkohol | Alkohol gelangt zum Kind, es hat denselben Spiegel
+- Kein Alkohol | Alkohol gelangt zum Kind, es hat so viel im Blut wie die Mutter
 - Nicht rauchen | Rauch enthält rund 250 giftige Stoffe, viele erreichen das Kind
 - Medikamente | Nur nach Rücksprache, auch rezeptfreie
 - Vorsorge | Regelmäßige Termine zeigen früh, ob alles gut ist
 
-Zur **Vorsorge** gehört der Mutterpass, in dem alle Untersuchungen stehen. Die Krankenkassen übernehmen die Kosten.
+Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen stehen. Die Krankenkassen bezahlen sie.
 
 ### Merke
 
@@ -86,7 +86,7 @@ Zur **Vorsorge** gehört der Mutterpass, in dem alle Untersuchungen stehen. Die 
 
 ### Und jetzt?
 
-Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, dass ein Kind entsteht?“
+Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frage aus der Fragenbox in diesem Kapitel.
 
 ### Aufgabe fall-wein
 
@@ -95,7 +95,7 @@ Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, 
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Sie trinkt das Glas, denn so wenig schadet nicht. – Auch wenig Alkohol gelangt zum Kind. Es gibt keine Menge, die sicher unbedenklich ist.
   - ✗ Sie nippt nur kurz, denn dann merkt das Kind es kaum. – Auch ein Nippen bringt Alkohol ins Blut und über die Plazenta zum Kind.
-  - ✓ Sie trinkt keinen, weil Alkohol zum Kind gelangt. – Richtig. Das Kind hat dann denselben Alkoholspiegel wie die Mutter.
+  - ✓ Sie trinkt keinen, weil Alkohol zum Kind gelangt. – Richtig. Das Kind hat dann so viel Alkohol im Blut wie die Mutter.
   - ✗ Sie trinkt ihn nur im ersten Monat nicht, danach geht es. – In der ganzen Schwangerschaft sollte sie auf Alkohol verzichten.
 - Lösung: Sie trinkt keinen, weil Alkohol zum Kind gelangt.
 - Erklärung: Alkohol gelangt über Plazenta und Nabelschnur zum Kind. Darum verzichten Schwangere ganz darauf.
@@ -117,7 +117,7 @@ Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, 
   - ✓ Alkohol gelangt über die Plazenta zum Kind. – Richtig. Das lässt sich nachprüfen und gilt für alle Schwangeren.
   - ✗ Wer in der Schwangerschaft trinkt, ist verantwortungslos. – Das ist eine Wertung über einen Menschen, kein nachprüfbarer Fakt.
   - ✓ Tabakrauch enthält rund 250 giftige Stoffe. – Richtig. Viele davon gelangen über die Nabelschnur zum Kind.
-  - ✗ Eine gute Mutter hört sofort mit allem auf, was Spaß macht. – Das ist eine Wertung, und sie trifft auch sachlich nicht zu.
+  - ✗ Wer in der Schwangerschaft Wein trinkt, ist eine schlechte Mutter. – Das ist eine Meinung über einen Menschen. Sie lässt sich nicht nachprüfen.
 - Lösung: Alkohol gelangt über die Plazenta zum Kind.; Tabakrauch enthält rund 250 giftige Stoffe.
 - Erklärung: Fakten kann man nachprüfen. Wertungen drücken eine Meinung über Menschen aus.
 - Link: [../?via=tutor#fakten-erkennen](../?via=tutor#fakten-erkennen)
@@ -128,10 +128,10 @@ Die letzte Frage der Fragenbox in diesem Kapitel lautet: „Wie verhindert man, 
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Rezeptfreie Tabletten sind immer harmlos, sie nimmt eine. – Auch rezeptfreie Medikamente können dem Kind schaden.
-  - ✓ Sie fragt vorher in der Apotheke, ob sie passen. – Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
+  - ✓ Sie fragt vorher die Ärztin oder in der Apotheke. – Richtig. Medikamente nimmt man in der Schwangerschaft nur nach Rücksprache.
   - ✗ Sie nimmt eine halbe, dann ist es nur halb so schlimm. – Auch eine halbe Tablette kann zum Kind gelangen. Der Rat bleibt, erst zu fragen.
   - ✗ Sie wartet, bis das Kind geboren ist, und hält Schmerzen aus. – Das muss sie nicht. Eine Ärztin kann sagen, was erlaubt ist.
-- Lösung: Sie fragt vorher in der Apotheke, ob sie passen.
+- Lösung: Sie fragt vorher die Ärztin oder in der Apotheke.
 - Erklärung: Medikamente nur nach Rücksprache, auch wenn sie rezeptfrei sind.
 - Link: [../?via=tutor#fall-tabletten](../?via=tutor#fall-tabletten)
 

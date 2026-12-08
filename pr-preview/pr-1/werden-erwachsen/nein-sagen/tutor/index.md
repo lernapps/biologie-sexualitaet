@@ -65,12 +65,12 @@ Gewollte Nähe oder Übergriff?:
 - Merkmal | Gewollt | Übergriff
 - Wer will es? | alle | nicht alle
 - Nein, Stopp | gilt | zählt nicht
-- Gefühl | gut | schlecht
-- Geheimnis | nein | wird verlangt
+- Gefühl | gut | ungut oder verwirrend
+- Schweigen | nicht verlangt | verlangt
 
 **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
-Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111.
+Du kannst es einer Person erzählen, der du vertraust, zum Beispiel Eltern, einer Lehrkraft oder der Schulsozialarbeit. Anonym und kostenlos erreichst du die **Nummer gegen Kummer** unter 116 111. Beim Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530, bekommst du anonym und kostenlos Rat, wenn dir jemand zu nahe gekommen ist.
 
 ### Merke
 
@@ -94,7 +94,7 @@ Wenn jemand Stopp sagt, hörst du sofort auf, auch wenn es nur Spaß sein sollte
 
 ### Und jetzt?
 
-Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
+Damit endet das erste Kapitel. Im nächsten Kapitel, „Geschlechtsorgane und Menstruationszyklus“, sieht sich die Klasse an, wie die Geschlechtsorgane aussehen und wozu sie da sind.
 
 ### Aufgabe tante-umarmung
 
@@ -117,8 +117,8 @@ Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwo
   - ✗ Selin freut sich über eine Umarmung ihrer Oma. – Das ist gewollte Nähe. Selin will sie, und es fühlt sich gut an.
   - ✓ Ein Onkel will Mia küssen, obwohl sie Nein sagt. – Richtig. Er achtet ihr Nein nicht.
   - ✗ Jona und ein Freund klatschen sich zur Begrüßung ab. – Das ist gewollte Nähe. Beide wollen es.
-  - ✓ Ein älterer Junge hält Tarek fest, obwohl der wegwill. – Richtig. Er übergeht Tareks Willen.
-- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein älterer Junge hält Tarek fest, obwohl der wegwill.
+  - ✓ Ein älterer Junge hält Selin fest, obwohl sie wegwill. – Richtig. Er übergeht Tareks Willen.
+- Lösung: Ein Onkel will Mia küssen, obwohl sie Nein sagt.; Ein älterer Junge hält Selin fest, obwohl sie wegwill.
 - Erklärung: Entscheidend ist, ob alle es wollen und ob ein Nein gilt.
 - Link: [../?via=tutor#uebergriff-erkennen](../?via=tutor#uebergriff-erkennen)
 
@@ -128,36 +128,36 @@ Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwo
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia. – Das ist ein gutes Geheimnis. Es macht Freude und bleibt nur kurz geheim.
-  - ✓ Jonas Cousin verlangt, dass Jona verschweigt, wie er ihn gegen seinen Willen festgehalten hat. – Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
+  - ✓ Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat. – Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
   - ✗ Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten. – Das ist ein gutes Geheimnis. Es soll eine Überraschung bleiben.
   - ✓ Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt. – Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
-- Lösung: Jonas Cousin verlangt, dass Jona verschweigt, wie er ihn gegen seinen Willen festgehalten hat.; Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
+- Lösung: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.; Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
 - Erklärung: Gute Geheimnisse machen Freude. Geheimnisse, bei denen man sich schlecht fühlt oder bedroht wird, darf man immer erzählen.
 - Link: [../?via=tutor#geheimnisse](../?via=tutor#geheimnisse)
 
 ### Aufgabe foto-weiterschicken
 
-- Aufgabe: Jona hat ein peinliches Foto von Tarek. Darf er es in den Klassenchat schicken?
+- Aufgabe: Mia hat ein peinliches Foto von Selin. Darf sie es in den Klassenchat schicken?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Tarek es nicht will.
-  - ✗ Ja, weil Jona das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Tarek.
-  - ✓ Nein, nur Tarek entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
-  - ✗ Ja, wenn er Tarek vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht. Tarek muss ausdrücklich Ja sagen dürfen.
-- Lösung: Nein, nur Tarek entscheidet, wer das Foto sieht.
-- Erklärung: Jeder entscheidet selbst, ob Bilder von ihm weitergeschickt werden.
+  - ✗ Ja, es ist ja nur ein Spaß für die Klasse. – Auch ein Spaß ist ein Eingriff, wenn Selin es nicht will.
+  - ✗ Ja, weil Mia das Foto selbst gemacht hat. – Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Selin.
+  - ✓ Nein, nur Selin entscheidet, wer das Foto sieht. – Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
+  - ✗ Ja, wenn sie Selin vorher kurz Bescheid sagt. – Bescheid sagen reicht nicht. Selin muss ausdrücklich Ja sagen dürfen.
+- Lösung: Nein, nur Selin entscheidet, wer das Foto sieht.
+- Erklärung: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
 - Link: [../?via=tutor#foto-weiterschicken](../?via=tutor#foto-weiterschicken)
 
 ### Aufgabe grenze-achten
 
-- Aufgabe: Jona kitzelt Tarek. Tarek ruft Stopp, Jona lacht und macht weiter. Was ist richtig?
+- Aufgabe: Mia kitzelt Selin. Selin ruft Stopp, Mia lacht und macht weiter. Was ist richtig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Jona darf weitermachen, weil es nur ein Spiel ist. – Wenn einer Stopp sagt, ist es kein Spiel mehr.
-  - ✗ Jona darf weitermachen, wenn Tarek dabei lacht. – Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
-  - ✗ Jona soll noch einmal fragen, ob Tarek das wirklich meint. – Das Stopp war deutlich. Nachfragen ist nicht nötig.
-  - ✓ Jona muss sofort aufhören, auch wenn er es lustig meint. – Richtig. Ein Stopp gilt immer, auch bei Freunden.
-- Lösung: Jona muss sofort aufhören, auch wenn er es lustig meint.
+  - ✗ Mia darf weitermachen, weil es nur ein Spiel ist. – Wenn einer Stopp sagt, ist es kein Spiel mehr.
+  - ✗ Mia darf weitermachen, wenn Selin dabei lacht. – Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
+  - ✗ Mia soll noch einmal fragen, ob Selin das wirklich meint. – Das Stopp war deutlich. Nachfragen ist nicht nötig.
+  - ✓ Mia muss sofort aufhören, auch wenn sie es lustig meint. – Richtig. Ein Stopp gilt immer, auch bei Freunden.
+- Lösung: Mia muss sofort aufhören, auch wenn sie es lustig meint.
 - Erklärung: Ein Nein oder Stopp wird geachtet, auch wenn es als Spaß gedacht war.
 - Link: [../?via=tutor#grenze-achten](../?via=tutor#grenze-achten)
 
@@ -173,6 +173,6 @@ Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwo
 
 - Aufgabe: Ordne jeder Person oder Stelle zu, wofür sie da ist.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust und die du kennst.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Beratung für Kinder und Jugendliche.; Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530 – Anonyme Beratung nach Übergriffen, kostenlos.
+- Lösung: Eltern, Lehrkräfte, Schulsozialarbeit – Erwachsene, denen du vertraust und die du kennst.; Nummer gegen Kummer, 116 111 – Kostenlose, anonyme Hilfe bei allen Sorgen von Kindern und Jugendlichen.; Hilfe-Telefon Sexueller Missbrauch, 0800 22 55 530 – Anonyme Beratung, wenn dir jemand zu nahe gekommen ist, auch für Erwachsene.
 - Erklärung: Es gibt Hilfe in der Nähe und anonym am Telefon.
 - Link: [../?via=tutor#hilfe-wofuer](../?via=tutor#hilfe-wofuer)

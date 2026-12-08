@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=pille-eisprung`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=methode-wirkung`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kind-entsteht/verhuetung/?via=tutor#pille-eisprung`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/kind-entsteht/verhuetung/?via=tutor#methode-wirkung`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -49,15 +49,17 @@ Am Ende dieser Seite kannst du **Methoden der Verhütung** beschreiben und erkl�
 
 ### Wo kann man eingreifen?
 
-Ein Kind kann nur entstehen, wenn eine Spermienzelle auf eine Eizelle trifft und sich die Zellkugel einnistet. Im Kalender kennst du den Eisprung. Ziehe den Regler zum Eisprung und schau, was dann passiert.
+Ein Kind kann nur entstehen, wenn eine Spermienzelle auf eine Eizelle trifft und sich die Zellkugel einnistet. Im Kalender kennst du den Eisprung. Ziehe den Regler zum Eisprung und schau, was dann passiert. Bei jeder Frau liegt der Eisprung an einem anderen Tag. Tag 14 ist nur ein Beispiel.
 
 Interaktiv: Ein Kalender mit 28 Tagen. Tag 1 bis 5: Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung. Tag 15 bis 28: Die Schleimhaut ist dick, danach wird sie abgestoßen, wenn keine Eizelle befruchtet wurde.
-
-- Aufgabe `pille-eisprung` (unten)
 
 ### Methoden der Verhütung
 
 - **Verhütung**: Alles, was eine Schwangerschaft verhindert.
+
+- **Pille**: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Sie verhindert den Eisprung.
+
+- **Kupferspirale**: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein.
 
 - **Kondom**: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Samenflüssigkeit bleibt darin.
 
@@ -67,10 +69,10 @@ Wie die drei Methoden wirken:
 - Methode | Wirkung | Schutz
 - Kondom | Spermien kommen nicht zur Eizelle | ja
 - Pille | kein Eisprung | nein
-- Spirale | Spermien weniger beweglich, Einnistung schwerer | nein
+- Kupferspirale | Spermien weniger beweglich, Einnistung schwerer | nein
 
-Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Spirale verhindern nur eine Schwangerschaft. Die Pille und die Spirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher.
-Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia. Die Beratung unterliegt der Schweigepflicht.
+Die Spalte „Schutz“ sagt, ob die Methode auch vor **Infektionen** schützt. Krankheitserreger können beim Sex über Schleimhäute und Körperflüssigkeiten übertragen werden. Nur das Kondom verhindert diesen Kontakt. Pille und Kupferspirale verhindern nur eine Schwangerschaft. Pille und Kupferspirale gelten bei richtiger Anwendung als sehr sicher. Das Kondom ist etwas weniger sicher.
+Welche Methode passt, bespricht man in einer **Beratung**, zum Beispiel bei einer Frauenärztin oder bei pro familia, einer Beratungsstelle für Fragen zu Körper, Liebe und Verhütung. Die Beratung unterliegt der Schweigepflicht, das heißt, die Beraterin darf nichts weitererzählen.
 
 ### Merke
 
@@ -90,20 +92,7 @@ Verhütung hat zwei Ziele, nämlich keine Schwangerschaft und kein Ansteckungsri
 
 ### Und jetzt?
 
-Damit sind alle Zettel dieses Kapitels beantwortet. Später lernst du mehr: Hormone im Zyklus, Verhütungsmethoden im Vergleich und der Schutz vor Infektionen.
-
-### Aufgabe pille-eisprung
-
-- Aufgabe: Die Pille verhindert den Eisprung. Welcher Tag im Kalender fällt damit weg?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Tag 3, weil dann die Blutung ist. – An Tag 3 ist die Regelblutung. Sie kommt bei der Pille meist weiter, nur der Eisprung fehlt.
-  - ✓ Tag 14, weil dann die Eizelle springt. – Richtig. Ohne Eisprung gibt es keine Eizelle, die befruchtet werden kann.
-  - ✗ Tag 20, weil dann die Schleimhaut dick ist. – Die dicke Schleimhaut ist nicht das, was die Pille verhindert.
-  - ✗ Tag 28, weil dann der Zyklus endet. – Der Zyklus endet immer. Die Pille greift beim Eisprung ein.
-- Lösung: Tag 14, weil dann die Eizelle springt.
-- Erklärung: Die Pille verhindert den Eisprung. Ohne Eizelle kann kein Kind entstehen.
-- Link: [../?via=tutor#pille-eisprung](../?via=tutor#pille-eisprung)
+Damit sind alle Zettel dieses Kapitels beantwortet.
 
 ### Aufgabe methode-wirkung
 
@@ -141,12 +130,12 @@ Damit sind alle Zettel dieses Kapitels beantwortet. Später lernst du mehr: Horm
 
 ### Aufgabe beratung
 
-- Aufgabe: Wohin kann sich Mia wenden, wenn sie Fragen zu Verhütung hat?
+- Aufgabe: Wohin kann sich eine Jugendliche wenden, wenn sie Fragen zu Verhütung hat?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Zu einer Frauenärztin oder einem Frauenarzt. – Richtig. Die Beratung ist vertraulich.
   - ✓ Zu pro familia, einer Beratungsstelle. – Richtig. Dort wird kostenlos beraten, und alles bleibt vertraulich.
-  - ✗ In irgendein Internetforum, dort weiß jeder Bescheid. – Im Forum kann jeder schreiben, auch ohne Fachwissen. Das ist nicht verlässlich.
+  - ✗ Zu einer Freundin, die schon Erfahrung damit hat. – Eine Freundin kann zuhören, hat aber kein Fachwissen und weiß nicht alles.
   - ✗ Nur zu den Eltern, sonst darf niemand beraten. – Beratungsstellen dürfen beraten und müssen schweigen. Die Eltern sind eine Möglichkeit, aber nicht die einzige.
 - Lösung: Zu einer Frauenärztin oder einem Frauenarzt.; Zu pro familia, einer Beratungsstelle.
 - Erklärung: Fachleute beraten vertraulich. Eltern sind eine gute Wahl, aber nicht die einzige.

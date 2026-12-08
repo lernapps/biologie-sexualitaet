@@ -57,7 +57,9 @@ Interaktiv: Ein Kalender mit 28 Tagen. Tag 1 bis 5: Die Gebärmutterschleimhaut 
 
 ### Was im Zyklus geschieht
 
-- **Menstruationszyklus**: Der Ablauf, der sich im Körper etwa jeden Monat wiederholt. Er beginnt am ersten Tag der Blutung.
+- **Menstruationszyklus**: Der Ablauf, der sich im Körper etwa alle 4 Wochen wiederholt. Er beginnt am ersten Tag der Blutung.
+
+- **Gebärmutterschleimhaut**: Die weiche Schicht, die das Innere der Gebärmutter auskleidet. Sie baut sich in jedem Zyklus neu auf.
 
 - **Eisprung**: Der Moment, in dem eine reife Eizelle aus dem Eierstock in den Eileiter springt.
 
@@ -84,7 +86,7 @@ Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen 
 
 - Aufgabe `phasen-ordnen` (unten)
 
-- Aufgabe `kalender-deuten` (unten)
+- Aufgabe `eisprung-32` (unten)
 
 - Aufgabe `fall-unregelmaessig` (unten)
 
@@ -92,7 +94,7 @@ Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen 
 
 ### Und jetzt?
 
-Die nächste Frage aus der Fragenbox beginnt das nächste Kapitel: „Wie kommt das Baby in den Bauch?“
+Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der Eizelle zum Kind“ mit dem nächsten Zettel.
 
 ### Aufgabe schleimhaut-verlauf
 
@@ -114,18 +116,16 @@ Die nächste Frage aus der Fragenbox beginnt das nächste Kapitel: „Wie kommt 
 - Erklärung: Der Zyklus beginnt mit der Blutung. Dann wächst die Schleimhaut, es folgt der Eisprung, und danach wartet die dicke Schleimhaut auf eine befruchtete Eizelle.
 - Link: [../?via=tutor#phasen-ordnen](../?via=tutor#phasen-ordnen)
 
-### Aufgabe kalender-deuten
+### Aufgabe eisprung-32
 
-- Aufgabe: Selin hat am 3. Tag ihres Zyklus Blutung. Wann ist ungefähr ihr Eisprung, wenn der Zyklus wie im Kalender 28 Tage dauert?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ An Tag 3, denn da beginnt der Zyklus. – An Tag 3 ist noch die Blutung. Der Eisprung kommt erst später.
-  - ✓ Ungefähr an Tag 14, in der Mitte des Zyklus. – Richtig. Bei 28 Tagen liegt er etwa in der Mitte, kann aber ein paar Tage früher oder später kommen.
-  - ✗ Ungefähr an Tag 28, am Ende des Zyklus. – Am Ende des Zyklus wird die Schleimhaut abgestoßen.
-  - ✗ Immer genau an Tag 14, nie früher oder später. – Auch bei 28 Tagen kann der Eisprung ein paar Tage früher oder später sein.
-- Lösung: Ungefähr an Tag 14, in der Mitte des Zyklus.
-- Erklärung: Der Eisprung liegt ungefähr in der Mitte des Zyklus, aber nicht bei jedem Zyklus am selben Tag.
-- Link: [../?via=tutor#kalender-deuten](../?via=tutor#kalender-deuten)
+- Aufgabe: Selins Zyklus dauert 32 Tage statt 28. Nimm an, dass der Eisprung 14 Tage vor der nächsten Blutung liegt. An welchem Tag des Zyklus ist er dann?
+- Antwortformat: eine Zahl eintippen (Tag)
+- Lösung: 18 Tag
+- Erklärung: 32 minus 14 sind 18. Bei einem längeren Zyklus liegt der Eisprung später. Der Tag 14 im Kalender ist nur ein Beispiel.
+- Typische Fehler und was die App sagt:
+  - 14: Tag 14 gilt für einen Zyklus mit 28 Tagen. Hier ist der Zyklus länger, der Eisprung rückt mit.
+  - 16: 16 ist die Mitte von 32 Tagen. Gerechnet wird aber vom Ende des Zyklus aus, 14 Tage zurück.
+- Link: [../?via=tutor#eisprung-32](../?via=tutor#eisprung-32)
 
 ### Aufgabe fall-unregelmaessig
 

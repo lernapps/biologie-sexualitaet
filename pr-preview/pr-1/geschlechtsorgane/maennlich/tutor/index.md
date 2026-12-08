@@ -43,7 +43,7 @@ Bau und Aufgaben der männlichen Geschlechtsorgane beschreiben.
 
 ### Die Frage aus der Fragenbox
 
-Frau Berg zieht den Zettel: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
+Frau Berg zieht den nächsten Zettel: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
 
 Sie sagt: „Wir schauen uns beide an. Wir fangen in alphabetischer Reihenfolge an, also mit den männlichen. Dann folgen die weiblichen, und am Ende vergleichen wir.“
 
@@ -57,11 +57,11 @@ Am Ende dieser Seite kannst du Bau und Aufgaben der männlichen **Geschlechtsorg
 
 - **Geschlechtsorgane**: Die Organe, mit denen Menschen Kinder zeugen oder bekommen können.
 
-- **Spermienzelle**: Die männliche Keimzelle. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt.
+- **Spermienzelle**: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
 
 - **Keimdrüse**: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
 
-Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
+Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
 
 Bild: Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack. Bildunterschrift: Die männlichen Geschlechtsorgane von der Seite. Beschriftungen: 1 Hoden, 2 Nebenhoden, 3 Samenleiter, 4 Bläschendrüse, 5 Prostata, 6 Harn-Samen-Röhre, 7 Penis, 8 Hodensack
 
@@ -71,7 +71,7 @@ Was jedes Organ tut:
 - Nebenhoden | hier reifen die Spermienzellen und warten
 - Samenleiter | leiten die Spermienzellen weiter
 - Prostata und Bläschendrüse | bilden Flüssigkeit, in der die Spermienzellen schwimmen
-- Harn-Samen-Röhre | führt Urin oder Samenflüssigkeit nach außen, nie beides zugleich
+- Harn-Samen-Röhre | führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich
 - Penis | bringt Urin und Samenflüssigkeit nach außen
 - Hodensack | hält die Hoden etwas kühler
 
@@ -95,7 +95,7 @@ Hoden und Penis sehen bei jedem Jungen anders aus. Es gibt keine Norm. Oft häng
 
 ### Und jetzt?
 
-Jetzt sind die weiblichen Geschlechtsorgane dran. Dort liegt vieles innen im Bauch.
+Auf der nächsten Seite, „Die weiblichen Geschlechtsorgane“, geht es weiter. Dort liegt vieles innen im Bauch.
 
 ### Aufgabe hoden-aussen
 

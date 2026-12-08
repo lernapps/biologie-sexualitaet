@@ -59,18 +59,18 @@ Bild: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände
 
 - **Bakterien**: Winzige Lebewesen. Man sieht sie nur mit dem Mikroskop. Manche machen krank, viele sind harmlos.
 
-In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Die Tafel zeigt, was du dafür brauchst.
+In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Die Karten zeigen, was du dafür brauchst.
 
-Bild: Eine Tafel mit acht Gegenständen in zwei Reihen. Obere Reihe von links: 1 Seife, 2 Zahnbürste mit Zahnpasta, 3 Shampoo, 4 Handtuch. Untere Reihe von links: 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse. Bildunterschrift: Acht Gegenstände für die Körperpflege. Beschriftungen: 1 Seife, 2 Zahnbürste, 3 Shampoo, 4 Handtuch, 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse
+Bild: Eine Tafel mit acht Gegenständen in zwei Reihen. Obere Reihe von links: 1 Seife, 2 Zahnbürste mit Zahnpasta, 3 Shampoo, 4 Handtuch. Untere Reihe von links: 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse. Bildunterschrift: Acht Gegenstände für die Körperpflege, jeder auf einer Karte. Beschriftungen: 1 Seife, 2 Zahnbürste, 3 Shampoo, 4 Handtuch, 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse
 
 Was dafür gebraucht wird:
 - Gegenstand | Wofür
 - Seife | Hände und Körper waschen
 - Shampoo | Haare waschen, auch fettige
 - Deo | Schweißgeruch mindern, nach dem Waschen
-- Binde, Tampon, Tasse | Blut der Regelblutung auffangen
+- Binde, Tampon, Tasse | Blut der Regelblutung auffangen. Die Tasse ist ein kleiner Becher aus weichem Material
 
-**Hände waschen** schützt vor Ansteckung. Keime gelangen von den Händen in Mund, Nase und Augen. Seife und 20 bis 30 Sekunden Waschen unterbrechen diesen Weg. Wasch dir die Hände nach dem Heimkommen, nach der Toilette, nach Husten oder Niesen und vor dem Essen.
+**Hände waschen** schützt vor Ansteckung. Keime, also winzige Krankheitserreger, gelangen von den Händen in Mund, Nase und Augen und können ansteckend sein. Seife und 20 bis 30 Sekunden Waschen unterbrechen diesen Weg. Wasch dir die Hände nach dem Heimkommen, nach der Toilette, nach Husten oder Niesen und vor dem Essen.
 
 **Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst, dort braucht es weder Seife noch Spülung. Bei Jungen wird die Vorhaut vorsichtig zurückgezogen und die Eichel mit Wasser gewaschen.
 
@@ -80,7 +80,7 @@ Was dafür gebraucht wird:
 
 **Merke: Deo ersetzt kein Waschen**
 
-Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut. Wichtig ist, Gesicht, Achseln, Intimbereich und Füße regelmäßig zu waschen, nach dem Sport auch zu duschen. Ob du jeden Tag duschst, ist deine Entscheidung. Hände waschen gehört immer dazu.
+Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut. Zur Frage vom Zettel gilt: Du musst nicht jeden Tag duschen. Gesicht, Achseln, Intimbereich und Füße wäschst du am besten täglich, nach dem Sport duschst du. Hände waschen gehört immer dazu.
 
 ### Übung
 
@@ -96,7 +96,7 @@ Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut
 
 ### Und jetzt?
 
-Die dritte Frage aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Verwandten?“ Darum geht es auf der nächsten Seite.
+Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernsten Zettel.
 
 ### Aufgabe schweissgeruch
 
@@ -129,15 +129,15 @@ Die dritte Frage aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Ve
 
 ### Aufgabe fall-deo
 
-- Aufgabe: Tarek riecht nach dem Sport. Er sprüht viel Deo auf, duscht aber nicht. Warum ist das keine gute Lösung?
+- Aufgabe: Tarek duscht jeden Tag und benutzt Deo. Nach dem Sport riecht er nach einigen Stunden trotzdem wieder nach Schweiß. Was kann der Grund sein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Deo deckt den Geruch nur zu, Waschen fehlt. – Richtig. Erst Waschen entfernt Schweiß und Bakterien.
-  - ✗ Deo macht die Haut dauerhaft sehr fettig. – Deo macht die Haut nicht dauerhaft fettig. Der Grund ist ein anderer.
-  - ✗ Deo darf man nur in der Pubertät nicht benutzen. – Deo darf man auch in der Pubertät benutzen, am besten nach dem Waschen.
-  - ✗ Deo wirkt nur bei Mädchen, nicht bei Jungen. – Deo wirkt bei allen. Nur Waschen fehlt hier.
-- Lösung: Deo deckt den Geruch nur zu, Waschen fehlt.
-- Erklärung: Deo mindert Geruch. Waschen reinigt die Haut.
+  - ✓ Er hat sein verschwitztes T-Shirt nicht gewechselt. – Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
+  - ✗ Er duscht zu selten, einmal am Tag reicht nicht. – Einmal am Tag reicht normalerweise aus. Der Geruch kommt aus der Kleidung.
+  - ✗ Sein Deo wirkt bei Jungen nicht richtig. – Deo wirkt bei allen. Das Problem liegt an anderer Stelle.
+  - ✗ Schweiß riecht nur bei Kranken stark. – Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
+- Lösung: Er hat sein verschwitztes T-Shirt nicht gewechselt.
+- Erklärung: Auch die Kleidung muss gewechselt werden, besonders nach dem Sport.
 - Link: [../?via=tutor#fall-deo](../?via=tutor#fall-deo)
 
 ### Aufgabe fall-scheide
@@ -155,10 +155,10 @@ Die dritte Frage aus der Fragenbox ist ernst: „Darf ich Nein sagen, auch zu Ve
 
 ### Aufgabe tampon-wechsel
 
-- Aufgabe: Selin setzt um 8 Uhr morgens einen Tampon ein. Ein Tampon darf höchstens 8 Stunden drin bleiben. Um wie viel Uhr muss er spätestens raus?
+- Aufgabe: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon darf höchstens 8 Stunden drin bleiben. Um wie viel Uhr morgens muss er spätestens raus?
 - Antwortformat: eine Zahl eintippen (Uhr)
-- Lösung: 16 Uhr
-- Erklärung: 8 Uhr plus 8 Stunden sind 16 Uhr. Besser wechselt man schon alle 4 bis 6 Stunden.
+- Lösung: 6 Uhr
+- Erklärung: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen. Besser wechselt man schon früher, zum Beispiel vor dem Schlafen.
 - Typische Fehler und was die App sagt:
-  - 14: 14 Uhr wäre nach 6 Stunden. Die Grenze liegt bei 8 Stunden, besser aber schon früher wechseln.
+  - 30: 22 plus 8 sind 30. Das ist keine Uhrzeit. Nach 24 Uhr beginnt der nächste Tag, ziehe 24 ab.
 - Link: [../?via=tutor#tampon-wechsel](../?via=tutor#tampon-wechsel)
