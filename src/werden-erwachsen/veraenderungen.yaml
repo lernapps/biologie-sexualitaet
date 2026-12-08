@@ -11,41 +11,41 @@ blocks:
         text: |
           Frau Berg zieht den ersten Zettel aus der Fragenbox: „Warum sind manche in unserer Klasse schon so groß und andere nicht?“
 
-          Am Ende dieser Seite kannst du die **Veränderungen der Pubertät** bei Mädchen und Jungen beschreiben. Du weißt dann auch, warum alle in ihrem eigenen Tempo wachsen.
+          Die Antwort hat mit der **Pubertät** zu tun. Das ist die Zeit, in der aus Kindern Erwachsene werden. Am Ende dieser Seite kannst du die Veränderungen der Pubertät bei Mädchen und Jungen beschreiben. Du weißt dann auch, warum alle in ihrem eigenen Tempo wachsen.
   - type: section
     id: einstieg
-    title: Genau hinsehen
+    title: Die Klasse 6b
     blocks:
       - type: figure
         image: images/szene-klasse.svg
-        alt: Die Klasse 6b im Klassenzimmer. Frau Berg hält einen Zettel aus der Fragenbox. Jona und Selin stehen neben der Tafel, Mia und Tarek sitzen am Tisch.
-        caption: Die Klasse 6b mit Frau Berg und der Fragenbox. Jona, Selin, Mia und Tarek sind 11 oder 12 Jahre alt.
+        alt: Die Klasse 6b im Klassenzimmer. Von links nach rechts sind Jona, Selin, Mia, Tarek und Frau Berg zu sehen. Jona und Selin stehen links, Mia und Tarek sitzen an einem Tisch. Frau Berg steht rechts hinter ihrem Tisch mit der Fragenbox und hält einen Zettel.
+        caption: "Von links: Jona, Selin, Mia und Tarek (11 oder 12 Jahre alt) und Frau Berg mit der Fragenbox."
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
       - type: single-choice
         id: groesse-sagt-nichts
-        text: Mia ist 12 und deutlich größer als Tarek, der 11 ist. Jona sagt, deshalb sei Mia in der Pubertät schon viel weiter. Was stimmt?
+        text: "Zwei Kinder aus der 5b sind beide 11. Lena ist 1,55 m groß und merkt noch nichts von der Pubertät. Karim ist 1,40 m groß, schwitzt schon stärker und hat Pickel. Wer ist in der Pubertät schon weiter?"
         options:
-          - text: Das lässt sich daraus nicht sagen. Wie groß jemand ist, zeigt nicht, wie weit die Pubertät ist.
+          - text: Lena, weil sie größer ist.
+            correct: false
+            info: Die Größe verrät das nicht. Sie hängt auch von der Familie ab. Lena kann einfach schon als Kind groß sein.
+          - text: Beide gleich weit, weil sie gleich alt sind.
+            correct: false
+            info: Gleich alt heißt nicht gleich weit. Die Pubertät beginnt bei jedem zu einer anderen Zeit.
+          - text: Karim, weil bei ihm schon Zeichen der Pubertät zu sehen sind.
             correct: true
-            info: Richtig. Die Größe hängt auch von der Familie ab. Die Pubertät hat viele Zeichen, und kein einzelnes verrät, wie weit jemand ist.
-          - text: Ja, wer größer ist, ist immer weiter in der Pubertät.
+            info: Richtig. Mehr Schweiß und Pickel sind Zeichen der Pubertät. Wie groß jemand ist, sagt dagegen wenig.
+          - text: Das kann niemand sagen, weil es keine Zeichen gibt.
             correct: false
-            info: So einfach ist es nicht. Zwei gleich alte Kinder können verschieden groß sein, ohne dass eines früher dran ist.
-          - text: Mia ist sicher älter als Tarek.
-            correct: false
-            info: Auch das lässt sich nicht sagen. Das Bild zeigt Kinder von 11 und 12 Jahren, die verschieden groß sind.
-          - text: Tarek ist krank, weil er so klein ist.
-            correct: false
-            info: Kleiner zu sein heißt nicht krank zu sein. Jeder Körper wächst in seinem Tempo.
-        explanation: Die Pubertät beginnt bei jedem Menschen zu einer anderen Zeit, und die Größe allein sagt darüber wenig.
+            info: Doch, die Zeichen der Pubertät kann man erkennen. Man muss nur wissen, welche es gibt. Das lernst du jetzt.
+        explanation: Wie weit jemand in der Pubertät ist, erkennt man an ihren Zeichen, nicht an Alter oder Größe allein.
   - type: section
     id: erklaerung
     title: Was in der Pubertät passiert
     blocks:
       - type: text
         text: |
-          In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Manche fangen früher an, manche später. Das ist normal.
+          In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt. Manche fangen früher an, manche später.
       - type: definition
         term: Pubertät
         explanation: Die Zeit, in der der Körper erwachsen wird. Sie dauert mehrere Jahre.
@@ -68,7 +68,10 @@ blocks:
           - ["Stimmbruch", "kaum", "deutlich"]
       - type: text
         text: |
-          Auch im Kopf und in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und manchmal wechselt die Stimmung schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu.
+          **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger, die Stimme wird tiefer und kippt manchmal. Die **Regelblutung** ist Blut, das alle paar Wochen aus dem Körper kommt. Sie zeigt, dass der Körper erwachsen wird. Mehr dazu lernst du im nächsten Kapitel.
+      - type: text
+        text: |
+          Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freundinnen und Freunde werden wichtiger. Mancher will mehr selbst entscheiden und streitet öfter mit den Eltern. Das gehört dazu, bei Mädchen und bei Jungen.
   - type: section
     id: merke
     title: Merke
@@ -77,75 +80,72 @@ blocks:
         title: Es gibt kein „richtiges“ Alter
         blocks:
           - type: text
-            text: Ein Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch oder krank.
+            text: Die Zahlen 9 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch.
   - type: section
     id: uebung
     title: Übung
     blocks:
       - type: multiple-choice
         id: jona-berichtigen
-        text: Jona behauptet, in der Pubertät passiere bei allen alles gleichzeitig und in der gleichen Reihenfolge. Welche Aussagen berichtigen ihn?
+        text: Jona behauptet, in der Pubertät verändere sich bei allen alles gleichzeitig und gleich. Welche Beobachtungen zeigen, dass er sich irrt?
         options:
-          - text: Jede Veränderung beginnt bei jedem Menschen zu einer anderen Zeit.
-            correct: true
-            info: Richtig. Ob zuerst die Haare wachsen oder zuerst die Stimme tiefer wird, ist bei jedem anders.
-          - text: Einige Veränderungen gibt es nur bei Mädchen oder nur bei Jungen.
-            correct: true
-            info: Richtig. Die erste Regelblutung zum Beispiel gibt es nur bei Mädchen, der Stimmbruch ist bei Jungen deutlicher.
-          - text: Die Pubertät dauert mehrere Jahre, nicht einen Tag.
-            correct: true
-            info: Richtig. Der Körper verändert sich Schritt für Schritt über viele Monate.
-          - text: Nach einem Jahr ist die Pubertät bei allen vorbei.
+          - text: Tarek und Jona sind beide 11 und gleich groß.
             correct: false
-            info: Das stimmt nicht. Sie dauert bei den meisten mehrere Jahre, und die Körperentwicklung ist erst mit etwa 17 Jahren oder später abgeschlossen.
-        explanation: Beginn, Reihenfolge und Tempo sind individuell. Das ist gerade das Normale an der Pubertät.
-      - type: true-false
-        id: selin-muss-zum-arzt
-        text: Selin ist 13 und merkt noch kaum Veränderungen. Mia sagt, sie müsse zur Ärztin, weil die Pubertät längst begonnen haben müsste. Mia hat recht.
-        answer: false
-        explanation: Ein festes Alter für den Beginn gibt es nicht. Bei Mädchen beginnt die Pubertät meist zwischen 9 und 14 Jahren, bei manchen etwas später. Wer sich Sorgen macht, darf trotzdem fragen.
+            info: Das widerspricht Jona nicht. Zwei Kinder können gleich groß sein, auch wenn sich ihr Körper später verschieden entwickelt.
+          - text: Ben und Jan sind beide 14. Bei Ben ist der Stimmbruch vorbei, bei Jan fängt er gerade an.
+            correct: true
+            info: Richtig. Gleich alt, aber nicht gleich weit. Der Zeitpunkt ist bei jedem anders.
+          - text: Anna hat mit 10 schon Pickel, ihre Freundin Lisa mit 12 noch nicht.
+            correct: true
+            info: Richtig. Auch Pickel beginnen bei jedem zu einer anderen Zeit.
+          - text: Mia wuchs zuerst und schwitzte später mehr. Bei Selin war es umgekehrt.
+            correct: true
+            info: Richtig. Auch die Reihenfolge der Veränderungen ist nicht bei allen gleich.
+        explanation: Beginn, Reihenfolge und Tempo sind bei jedem anders. Gleich alt zu sein heißt nicht, gleich weit zu sein.
       - type: matching
         id: veraenderung-ursache
         text: Ordne jede Veränderung dem zu, was dahinter steckt.
         pairs:
           - left: Stimmbruch
-            right: Der Kehlkopf wächst und die Stimmbänder werden länger.
+            right: Der Kehlkopf wächst, die Stimmbänder werden länger.
           - left: Mehr Schweiß
             right: Die Schweißdrüsen arbeiten mehr.
           - left: Pickel
             right: Die Haut bildet mehr Fett.
-          - left: Erste Regelblutung
-            right: Der Körper bereitet sich auf eine mögliche Schwangerschaft vor.
         distractors:
-          - Die Knochen werden weich.
-        explanation: Jede Veränderung hat eine Ursache im Körper. Hormone setzen sie in Gang.
+          - Man hat sich zu wenig gewaschen.
+          - Man hat zu viel geschrien.
+        explanation: Jede Veränderung hat eine Ursache im Körper. Pickel sind kein Zeichen von Schmutz, und Schreien macht keinen Stimmbruch.
       - type: single-choice
-        id: fall-regelblutung
-        text: Mia hatte ihre erste Regelblutung schon. Selin noch nicht, und sie fragt Frau Berg, ob sie zu spät dran ist. Was antwortet Frau Berg?
+        id: fall-frueh
+        text: Lara aus der 5b ist 10 und hat schon Brüste bekommen. Sie schämt sich und trägt immer ein weites Shirt. Was kann Frau Berg ihr sagen, das hilft?
         options:
-          - text: Die erste Regelblutung kommt bei jedem Mädchen zu einer anderen Zeit, früher oder später.
+          - text: Das geht bald wieder weg, dann ist alles wie vorher.
+            correct: false
+            info: Das stimmt nicht. Die Veränderung bleibt, denn sie gehört zum Erwachsenwerden.
+          - text: Bei manchen Mädchen beginnt die Pubertät früh. Das ist normal, und mit jemandem darüber zu reden hilft.
             correct: true
-            info: Richtig. Der Körper bestimmt den Zeitpunkt. Dass eine Freundin früher dran ist, sagt nichts über Selin.
-          - text: Ja, sie sollte inzwischen auch schon ihre Regelblutung haben.
+            info: Richtig. Zwischen 9 und 14 ist ein früher Beginn nicht ungewöhnlich. Reden mit Eltern, Lehrkräften oder der Nummer gegen Kummer, 116 111, kann helfen.
+          - text: Sie sollte sofort zum Arzt, weil sie viel zu früh dran ist.
             correct: false
-            info: So ein „sollte“ gibt es nicht. Auch gleich alte Mädchen sind verschieden weit.
-          - text: Die Regelblutung kommt immer genau ein Jahr nach der Freundin.
+            info: Mit 10 ist es nicht zu früh. Zur Ärztin kann man gehen, wenn man sich Sorgen macht, aber nötig ist es hier nicht.
+          - text: Sie soll warten, bis die anderen auch so weit sind.
             correct: false
-            info: Auch das stimmt nicht. Die Abstände sind bei jedem Mädchen anders.
-        explanation: Die erste Regelblutung kommt innerhalb von mehreren Jahren Pubertät zu ganz unterschiedlichen Zeiten.
+            info: Dieses Warten kann Lara nicht beeinflussen. Hilfreich ist, dass sie sich nicht allein fühlt.
+        explanation: Ein früher Beginn ist normal. Wichtig ist, dass Lara sich nicht schämen muss und mit jemandem reden kann.
       - type: single-choice
         id: fall-stimmung
-        text: Tarek ist seit Wochen oft traurig oder gereizt und streitet mit seiner Mutter. Jona sagt, das sei nur etwas für Mädchen. Was stimmt?
+        text: Tarek ist seit Wochen oft traurig oder gereizt und streitet mit seiner Mutter. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?
         options:
-          - text: Das gehört bei vielen Jungen und Mädchen zur Pubertät. Wenn es ihn sehr belastet, kann Tarek mit jemandem reden.
-            correct: true
-            info: Richtig. Stimmungswechsel kommen bei allen vor. Hilfe gibt es zum Beispiel bei Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
+          - text: Er muss sich zusammenreißen, dann geht es weg.
+            correct: false
+            info: Zusammenreißen löst es meist nicht. Reden hilft mehr.
           - text: Stimmungsschwankungen gibt es nur bei Mädchen.
             correct: false
             info: Das ist ein Irrtum. Auch bei Jungen ändern sich Hormone und Gefühle.
-          - text: Er muss sich einfach zusammenreißen, dann geht es weg.
-            correct: false
-            info: Zusammenreißen löst es nicht. Reden hilft meist mehr.
+          - text: Das gehört bei vielen Jungen und Mädchen zur Pubertät. Wenn es ihn sehr belastet, kann er mit jemandem reden.
+            correct: true
+            info: Richtig. Stimmungswechsel kommen bei allen vor. Hilfe gibt es bei Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111.
         explanation: Die Pubertät verändert auch die Gefühle, bei Jungen genauso wie bei Mädchen.
   - type: section
     id: ausblick
