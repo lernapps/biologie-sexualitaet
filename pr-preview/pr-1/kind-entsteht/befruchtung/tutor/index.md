@@ -63,7 +63,7 @@ Eizelle und Spermienzelle im Vergleich:
 - Bewegung | wird getragen | schwimmt selbst
 - Zeit | 12 bis 24 Stunden | bis zu 5 Tage
 
-Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Sie schwimmen durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Danach nimmt die Eizelle keine weitere auf.
+Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Es sind viele Millionen, weil auf dem langen Weg die meisten verloren gehen. Sie schwimmen mit ihrem Schwanz durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Im Kopf der Spermienzelle liegt der Bauplan des Vaters, in der Eizelle der der Mutter. Danach schließt sich die Hülle der Eizelle, darum nimmt sie keine weitere auf. Die Eizelle selbst ist groß, denn sie hat den Vorrat für den Start. Feine Härchen im Eileiter schieben sie weiter, denn sie kann nicht schwimmen.
 
 Bild: Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg. Bildunterschrift: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung). Beschriftungen: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zwei Zellen, 4 Vier Zellen, 5 Kleine Zellkugel, 6 Einnistung in der Gebärmutter
 
@@ -82,6 +82,8 @@ Viele Millionen Spermienzellen sind unterwegs, aber nur eine befruchtet die Eize
 - Aufgabe `weg-benennen` (unten)
 
 - Aufgabe `zwei-faelle` (unten)
+
+- Aufgabe `eileiter-haerchen` (unten)
 
 - Aufgabe `befruchtung-aussagen` (unten)
 
@@ -117,6 +119,19 @@ Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie gro
 - Lösung: In Fall A, denn Spermienzellen warten bis zu 5 Tage, die Eizelle lebt kürzer.
 - Erklärung: Spermienzellen leben bis zu 5 Tage, die Eizelle nur 12 bis 24 Stunden.
 - Link: [../?via=tutor#zwei-faelle](../?via=tutor#zwei-faelle)
+
+### Aufgabe eileiter-haerchen
+
+- Aufgabe: Bei einer Frau sind die feinen Härchen im Eileiter durch eine Krankheit kaum noch beweglich. Welche Folge ist wahrscheinlich?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Spermienzellen können nicht mehr schwimmen, weil die Härchen sie antreiben. – Spermienzellen schwimmen mit ihrem eigenen Schwanz, die Härchen schieben die Eizelle.
+  - ✓ Die Eizelle wird nur schlecht zur Gebärmutter geschoben, weil sie nicht selbst schwimmt. – Richtig. Die Eizelle bleibt dann leicht im Eileiter hängen.
+  - ✗ Die Schleimhaut der Gebärmutter baut sich nicht mehr auf, weil die Härchen fehlen. – Die Schleimhaut baut sich im Zyklus auf, das geschieht unabhängig von den Härchen.
+  - ✗ Die Eizelle reift im Eierstock nicht mehr, weil der Eileiter sie nicht holt. – Die Eizelle reift im Eierstock, der Eileiter fängt sie danach auf.
+- Lösung: Die Eizelle wird nur schlecht zur Gebärmutter geschoben, weil sie nicht selbst schwimmt.
+- Erklärung: Die Härchen schieben die Eizelle, weil sie sich nicht selbst bewegen kann.
+- Link: [../?via=tutor#eileiter-haerchen](../?via=tutor#eileiter-haerchen)
 
 ### Aufgabe befruchtung-aussagen
 

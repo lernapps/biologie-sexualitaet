@@ -57,11 +57,11 @@ Interaktiv: Ein Kalender mit 28 Tagen. Tag 1 bis 5: Regelblutung. Tag 6 bis 13: 
 
 - **Verhütung**: Alles, was eine Schwangerschaft verhindert.
 
-- **Pille**: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Sie verhindert den Eisprung.
+- **Pille**: Eine Tablette mit Hormonen, die eine Frau regelmäßig einnimmt. Ohne Eisprung gibt es keine Eizelle, die befruchtet werden kann.
 
-- **Kupferspirale**: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein.
+- **Kupferspirale**: Ein kleines T aus Kunststoff mit Kupfer. Eine Ärztin setzt es in die Gebärmutter ein. Das Kupfer macht die Spermienzellen langsamer und erschwert die Einnistung.
 
-- **Kondom**: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Samenflüssigkeit bleibt darin.
+- **Kondom**: Eine dünne Hülle aus Gummi, die über den Penis gezogen wird. Die Hülle lässt weder Spermienzellen noch Krankheitserreger hindurch.
 
 Bild: Drei Karten nebeneinander. Links ein Kondom in blauer Verpackung, in der Mitte eine Pillenpackung mit Tabletten, rechts eine Spirale in T-Form mit zwei Fäden. Bildunterschrift: Kondom, Pille und Spirale.
 

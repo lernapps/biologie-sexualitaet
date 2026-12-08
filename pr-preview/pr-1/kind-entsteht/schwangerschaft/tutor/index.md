@@ -67,7 +67,7 @@ Interaktiv: Sechs Stufen einer Schwangerschaft. 4. Woche: so groß wie ein Mohns
 
 Bild: Sechs Zeichnungen, jede in einer hellblauen Fruchtblase, von links nach rechts immer größer. Marker: 1 Embryo in der 4. Woche, ein winziger gekrümmter Keim, 2 Embryo in der 8. Woche, 3 Fötus in der 12. Woche, 4 Fötus in der 20. Woche, 5 Fötus in der 28. Woche, 6 Kind in der 40. Woche, mit dem Kopf nach unten. Bildunterschrift: Das Kind in der 4., 8., 12., 20., 28. und 40. Woche, schematisch. Die Marker stehen über den Kreisen. Beschriftungen: 1 4. Woche, 2 8. Woche, 3 12. Woche, 4 20. Woche, 5 28. Woche, 6 40. Woche
 
-Das Kind liegt in der **Gebärmutter** in der Fruchtblase, die sich nach und nach mit Fruchtwasser füllt. Es isst und atmet nicht selbst. Über die **Plazenta** und die **Nabelschnur** bekommt es Sauerstoff und Nährstoffe aus dem Blut der Mutter.
+Das Kind liegt in der **Gebärmutter** in der Fruchtblase, die sich nach und nach mit Fruchtwasser füllt. Das Fruchtwasser federt Stöße ab und hält es warm, wie ein weiches Wasserbett. Es isst und atmet nicht selbst. Über die **Plazenta** und die **Nabelschnur** bekommt es Sauerstoff und Nährstoffe aus dem Blut der Mutter. Die Plazenta liegt dicht an der Gebärmutterwand. Dort geben die Blutgefäße der Mutter Stoffe ab, ohne dass sich das Blut mischt, und die Nabelschnur bringt sie zum Kind und Abfall zurück.
 
 ### Merke
 

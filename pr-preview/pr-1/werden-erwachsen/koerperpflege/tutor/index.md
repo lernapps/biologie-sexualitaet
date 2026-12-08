@@ -59,7 +59,7 @@ Bild: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände
 
 - **Bakterien**: Winzige Lebewesen.
 
-In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Frischer Schweiß riecht kaum. Erst Bakterien auf der Haut und in der Kleidung zersetzen ihn, dann riecht er. Die Karten zeigen, was du dafür brauchst.
+In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Frischer Schweiß riecht kaum. Erst Bakterien auf der Haut und in der Kleidung zersetzen ihn, dann riecht er.
 
 Bild: Eine Tafel mit acht Gegenständen in zwei Reihen. Obere Reihe von links: 1 Seife, 2 Zahnbürste mit Zahnpasta, 3 Shampoo, 4 Handtuch. Untere Reihe von links: 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse. Bildunterschrift: Acht Gegenstände für die Körperpflege, jeder auf einer Karte. Beschriftungen: 1 Seife, 2 Zahnbürste, 3 Shampoo, 4 Handtuch, 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse
 
@@ -70,11 +70,11 @@ Was dafür gebraucht wird:
 - Deo | Schweißgeruch mindern, nach dem Waschen
 - Binde, Tampon, Tasse | Blut der Regelblutung auffangen. Die Tasse ist ein kleiner Becher aus weichem Material
 
-**Hände waschen** schützt vor Ansteckung. Keime, also winzige Krankheitserreger, gelangen von den Händen in Mund, Nase und Augen und können ansteckend sein. Seife und 20 bis 30 Sekunden Waschen unterbrechen diesen Weg. Wasch dir die Hände nach dem Heimkommen, nach der Toilette, nach Husten oder Niesen und vor dem Essen.
+**Hände waschen** schützt vor Ansteckung. Keime, also winzige Krankheitserreger, gelangen von den Händen in Mund, Nase und Augen und können ansteckend sein. Seife löst Fett und Schmutz, das Wasser spült sie samt den Keimen weg. 20 bis 30 Sekunden Waschen unterbrechen so diesen Weg. Wasch dir die Hände nach dem Heimkommen, nach der Toilette, nach Husten oder Niesen und vor dem Essen.
 
-**Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst, dort braucht es weder Seife noch Spülung. Bei Jungen wird die Vorhaut, die Haut über der Spitze des Penis, vorsichtig und nur so weit, wie es leicht geht, zurückgezogen. Dann wird die Eichel, die Spitze, mit Wasser gewaschen.
+**Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst: Nützliche Bakterien und eine dünne Schleimschicht schützen sie. Seife oder Spülung stören diesen Schutz. Bei Jungen schützt die Vorhaut, die Haut über der Spitze des Penis, die empfindliche Eichel. Sie wird vorsichtig und nur so weit, wie es leicht geht, zurückgezogen. Dann wird die Eichel, die Spitze, mit Wasser gewaschen.
 
-**Regelblutung:** Einen Tampon wechselt man alle 4 bis 6 Stunden und lässt ihn möglichst nicht länger als 8 Stunden drin. Eine Binde wechselt man, wenn sie voll ist.
+**Regelblutung:** Ein Tampon saugt das Blut in der Scheide auf. Bleibt er zu lange, können sich Bakterien vermehren. Darum wechselt man ihn alle 4 bis 6 Stunden und lässt ihn möglichst nicht länger als 8 Stunden drin. Eine Binde wechselt man, wenn sie voll ist.
 
 ### Merke
 

@@ -49,9 +49,11 @@ Sie sagt: „Wir schauen uns beide an. Wir fangen in alphabetischer Reihenfolge 
 
 Am Ende dieser Seite kannst du Bau und Aufgaben der männlichen **Geschlechtsorgane** beschreiben.
 
-### Eine Vermutung
+### Eine Frage
 
-- Aufgabe `hoden-aussen` (unten)
+Tarek fragt: „Warum hängen die Hoden bei Jungen außen am Körper und nicht innen im Bauch?“ Die Antwort steht gleich in der Erklärung.
+
+Bild: Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack. Bildunterschrift: Die männlichen Geschlechtsorgane von der Seite. Beschriftungen: 1 Hoden, 2 Nebenhoden, 3 Samenleiter, 4 Bläschendrüse, 5 Prostata, 6 Harn-Samen-Röhre, 7 Penis, 8 Hodensack
 
 ### Aufbau und Aufgaben
 
@@ -59,23 +61,19 @@ Am Ende dieser Seite kannst du Bau und Aufgaben der männlichen **Geschlechtsorg
 
 - **Spermienzelle**: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
 
-Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
+Die Abbildung oben zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
 
-Bild: Seitenschnitt durch die männlichen Geschlechtsorgane, vereinfacht. Marker: 1 Hoden unten im Hodensack, 2 Nebenhoden hinter dem Hoden, 3 Samenleiter, der in einer großen Schleife über die graue Harnblase führt, 4 Bläschendrüse rechts hinter der Blase, 5 Prostata unter der Blase, 6 Harn-Samen-Röhre, die durch den Penis läuft, 7 Penis, 8 Hodensack. Bildunterschrift: Die männlichen Geschlechtsorgane von der Seite. Beschriftungen: 1 Hoden, 2 Nebenhoden, 3 Samenleiter, 4 Bläschendrüse, 5 Prostata, 6 Harn-Samen-Röhre, 7 Penis, 8 Hodensack
-
-- **Drüse**: Ein Organ, das einen Stoff bildet, zum Beispiel eine Flüssigkeit.
-
-- **Keimdrüse**: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
+- **Keimdrüse**: Eine Drüse bildet einen Stoff, zum Beispiel eine Flüssigkeit. Eine Keimdrüse bildet Keimzellen. Bei Jungen sind es die Hoden.
 
 Was jedes Organ tut:
 - Organ | Aufgabe
 - Hoden | bilden ab der Pubertät laufend Spermienzellen
-- Nebenhoden | hier reifen die Spermienzellen und warten
-- Samenleiter | leiten die Spermienzellen weiter
-- Prostata und Bläschendrüse | bilden Flüssigkeit, in der die Spermienzellen schwimmen
-- Harn-Samen-Röhre | führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich
-- Penis | bringt Urin und Samenflüssigkeit nach außen
-- Hodensack | hält die Hoden etwas kühler, er zieht sich bei Kälte zusammen und hängt bei Wärme lockerer
+- Nebenhoden | ein langer, eng gewundener Schlauch am Hoden, in dem die Spermienzellen reifen und warten
+- Samenleiter | dünne Röhren mit Muskeln, die die Spermienzellen weiterschieben
+- Prostata und Bläschendrüse | bilden Flüssigkeit, in der die Spermienzellen schwimmen und Energie bekommen
+- Harn-Samen-Röhre | führt Urin (Pipi) oder Samenflüssigkeit nach außen, nie beides zugleich, weil sich beim Samenerguss der Weg aus der Blase verschließt
+- Penis | bringt Urin und Samenflüssigkeit nach außen, beim Sex wird er mit Blut gefüllt und steif, so kann er in die Scheide
+- Hodensack | hängt außen, denn bei Körperwärme entstehen weniger gute Spermienzellen, etwa 2 Grad kühler ist besser. Bei Kälte zieht er sich zusammen, bei Wärme hängt er lockerer
 
 Bei einem Samenerguss kommen etwa 2 bis 6 Milliliter Samenflüssigkeit heraus, also ungefähr ein Teelöffel. Darin schwimmen viele Millionen Spermienzellen. Zum Zeugen eines Kindes braucht es nur eine einzige.
 
@@ -86,6 +84,8 @@ Bei einem Samenerguss kommen etwa 2 bis 6 Milliliter Samenflüssigkeit heraus, a
 Hoden und Penis sehen bei jedem Jungen anders aus. Es gibt keine Norm. Oft hängt ein Hoden etwas tiefer als der andere. Das ist normal. Spermienzellen werden ab der Pubertät ständig neu gebildet, sie gehen nicht aus.
 
 ### Übung
+
+- Aufgabe `hoden-aussen` (unten)
 
 - Aufgabe `marker-benennen` (unten)
 

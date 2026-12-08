@@ -47,21 +47,23 @@ Der Zettel lautet: „Wie kommt das Baby wieder heraus, und was darf eine Schwan
 
 Am Ende dieser Seite kannst du die **Geburt** beschreiben und begründen, wie eine Schwangere ihr Kind vor Gesundheitsrisiken schützt.
 
-### Ein Fall
+### Ein Anfang
 
-- Aufgabe `geburtsphase-fall` (unten)
+Bild: Sechs Zeichnungen des Kindes im Bauch, jede in einer hellblauen Fruchtblase, von links nach rechts immer größer. Ganz rechts liegt das Kind kurz vor der Geburt mit dem Kopf nach unten. Bildunterschrift: Das Kind im Bauch wächst. Zuletzt liegt es mit dem Kopf nach unten, bereit für die Geburt.
+
+Selins Tante Aylin ist schwanger. Eines Tages beginnen bei ihr die Wehen. Was dann im Körper geschieht, siehst du gleich.
 
 ### Geburt und Schutz
 
-- **Wehen**: Die Gebärmutter zieht sich zusammen. Sie helfen, das Kind auf die Welt zu bringen.
+- **Wehen**: Die Gebärmutter ist ein kräftiger Muskel. Bei den Wehen zieht sie sich zusammen und drückt das Kind nach unten.
 
-- **Muttermund**: Die Öffnung der Gebärmutter nach unten. Sie ist in der Schwangerschaft geschlossen und öffnet sich bei der Geburt.
+- **Muttermund**: Der feste Ring am unteren Ende der Gebärmutter. In der Schwangerschaft ist er geschlossen und schützt das Kind. Bei der Geburt öffnet er sich, damit der Kopf des Kindes hindurchpasst.
 
 Die Geburt hat drei Phasen. Zuerst kommen die **Wehen**, und der **Muttermund** öffnet sich bis auf etwa 10 Zentimeter. Das ist die längste Phase, beim ersten Kind meist 8 bis 14 Stunden. Dann presst die Mutter bei den Wehen mit, und das Kind wird geboren. Zuletzt löst sich die Plazenta und kommt als Nachgeburt heraus. Eine Hebamme, die bei Geburten hilft, oder eine Ärztin begleitet die Geburt. Manchmal ist ein **Kaiserschnitt** nötig, eine Operation, bei der Ärztinnen und Ärzte das Kind sicher durch einen Schnitt im Bauch holen.
 
 Wie sich eine Schwangere schützt:
 - Was | Warum
-- Kein Alkohol | Alkohol gelangt zum Kind, es hat so viel im Blut wie die Mutter
+- Kein Alkohol | Die Plazenta lässt Stoffe aus dem Blut der Mutter zum Kind. So hat es so viel Alkohol im Blut wie die Mutter
 - Nicht rauchen | Rauch enthält rund 250 giftige Stoffe, viele erreichen das Kind
 - Medikamente | Nur nach Rücksprache, auch rezeptfreie
 - Vorsorge | Regelmäßige Termine zeigen früh, ob alles gut ist
@@ -76,7 +78,11 @@ Zur **Vorsorge** gehört der Mutterpass, ein Heft, in dem alle Untersuchungen st
 
 ### Übung
 
+- Aufgabe `geburtsphase-fall` (unten)
+
 - Aufgabe `geburtsphasen` (unten)
+
+- Aufgabe `muttermund-frueh` (unten)
 
 - Aufgabe `fakten-erkennen` (unten)
 
@@ -90,7 +96,7 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
 
 ### Aufgabe geburtsphase-fall
 
-- Aufgabe: Selins Tante Aylin hat Wehen alle 5 Minuten. Die Hebamme tastet und sagt, der Muttermund sei erst 4 Zentimeter offen. Das Kind ist noch nicht da. In welcher Phase der Geburt ist Aylin?
+- Aufgabe: Tante Aylin hat Wehen alle 5 Minuten. Der Muttermund ist erst 4 Zentimeter offen. Das Kind ist noch nicht da. In welcher Phase ist Aylin?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ In der zweiten Phase, denn bei Wehen im Abstand von 5 Minuten wird das Kind geboren. – Das Kind wird erst geboren, wenn der Muttermund etwa 10 Zentimeter offen ist.
@@ -98,7 +104,7 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
   - ✗ In der dritten Phase, denn die Wehen sind schon so stark. – Die dritte Phase ist erst nach der Geburt des Kindes, wenn die Plazenta herauskommt.
   - ✗ Noch gar nicht in der Geburt, denn Wehen allein gehören nicht dazu. – Die Wehen und das Öffnen des Muttermunds sind der Anfang der Geburt.
 - Lösung: In der ersten Phase, denn der Muttermund öffnet sich noch bis etwa 10 Zentimeter.
-- Erklärung: Bei 4 Zentimetern öffnet sich der Muttermund noch. Das ist die erste und längste Phase.
+- Erklärung: Bei 4 Zentimetern öffnet sich der Muttermund noch, das ist die erste Phase.
 - Link: [../?via=tutor#geburtsphase-fall](../?via=tutor#geburtsphase-fall)
 
 ### Aufgabe geburtsphasen
@@ -108,6 +114,19 @@ Auf der nächsten Seite, „Verhütung“, beantwortet Frau Berg die letzte Frag
 - Lösung: 1. Die Wehen beginnen, der Muttermund öffnet sich langsam., 2. Die Mutter presst mit, und das Kind wird geboren., 3. Die Plazenta löst sich und kommt heraus.
 - Erklärung: Zuerst öffnet sich der Muttermund, dann wird das Kind geboren, zuletzt kommt die Plazenta als Nachgeburt.
 - Link: [../?via=tutor#geburtsphasen](../?via=tutor#geburtsphasen)
+
+### Aufgabe muttermund-frueh
+
+- Aufgabe: Bei Tante Aylin öffnet sich der Muttermund in der 20. Woche schon etwas. Die Ärztin nimmt das ernst. Warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Der Muttermund schützt das Kind und soll bis zur Geburt geschlossen bleiben. – Richtig. Öffnet er sich zu früh, kann das Kind zu früh kommen.
+  - ✗ Der Muttermund ist der Weg, über den das Kind in der Schwangerschaft Nahrung bekommt. – Die Nahrung kommt über Plazenta und Nabelschnur, der Muttermund ist ein Verschluss.
+  - ✗ Der Muttermund hält die Plazenta fest, und ohne sie fehlt dem Kind der Platz. – Die Plazenta sitzt an der Wand der Gebärmutter, nicht am Muttermund.
+  - ✗ Der Muttermund erzeugt die Wehen, und zu frühe Wehen wären ein Zeichen für Schmerzen. – Die Wehen entstehen im Muskel der Gebärmutter, der Muttermund ist der Verschluss.
+- Lösung: Der Muttermund schützt das Kind und soll bis zur Geburt geschlossen bleiben.
+- Erklärung: Der Muttermund ist der Verschluss der Gebärmutter und bleibt geschlossen, bis die Geburt beginnt.
+- Link: [../?via=tutor#muttermund-frueh](../?via=tutor#muttermund-frueh)
 
 ### Aufgabe fakten-erkennen
 

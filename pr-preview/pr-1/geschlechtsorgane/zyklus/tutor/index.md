@@ -72,7 +72,7 @@ Die vier Phasen im Beispielzyklus:
 
 Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen. Der Eisprung liegt etwa 14 Tage vor dem Ende des Zyklus, also vor der nächsten Blutung. Bei 28 Tagen ist das Tag 14. Dauert der Zyklus länger, liegt auch der Eisprung später.
 
-Die Eizelle kann nach dem Eisprung nur etwa 12 bis 24 Stunden befruchtet werden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Wird sie befruchtet, kann sie sich in der dicken Schleimhaut einnisten. Mehr dazu auf einer späteren Seite.
+Die Eizelle kann nach dem Eisprung nur etwa 12 bis 24 Stunden befruchtet werden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Die Schleimhaut ist weich und gut durchblutet, so kann eine befruchtete Eizelle sich einnisten und Nahrung bekommen. Darum baut sich die Schleimhaut jeden Zyklus auf. Wird die Eizelle nicht befruchtet, braucht der Körper sie nicht, darum wird sie mit etwas Blut abgestoßen. Mehr dazu auf einer späteren Seite.
 
 ### Merke
 
