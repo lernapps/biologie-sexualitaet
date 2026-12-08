@@ -74,8 +74,9 @@ BIÖG (früher BZgA): loveline.de, familienplanung.de, „Facts about Sex“ (`h
 2. Seitenaufbau wie oben (Abschnitts-ids), Figuren und Fragenbox von der Vorseite fortsetzen.
 3. Übungen aus den Mustern, `examples`, Rückmeldung mit Grund; Daten in `src/data/`.
 4. Bilder: Vorlage prüfen, Nachweis in `src/images/`; Komponenten wiederverwenden (`Zykluskalender` bekommt in Welle 2 Hormonkurven).
-5. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
-6. Welle 2 (Kapitel 4, 5): Branch `increment/7-8`.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (jede Seite des Kapitels mit 2 bis 3 Übungen, die ohne Seite und Bild verständlich sind).
+6. `npx vp check --fix`, `npx vp build`, `npx --no -- lernapps check`, Commit.
+7. Welle 2 (Kapitel 4, 5): Branch `increment/7-8`.
 
 ## Rules learned from mistakes
 

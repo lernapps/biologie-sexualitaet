@@ -2,3 +2,15 @@
 title: Geschlechtsorgane und Menstruationszyklus
 summary: Du lernst die männlichen und die weiblichen Geschlechtsorgane mit ihren Aufgaben kennen und erfährst, was sich im Menstruationszyklus abspielt.
 pages: [maennlich, weiblich, zyklus]
+selfAssessment:
+  pages:
+    - exercises:
+        - /geschlechtsorgane/maennlich/#fall-aufgebraucht
+        - /geschlechtsorgane/maennlich/#weg-der-spermien
+    - exercises:
+        - /geschlechtsorgane/weiblich/#organ-aufgabe
+        - /geschlechtsorgane/weiblich/#eizellen-vierzig
+    - exercises:
+        - /geschlechtsorgane/zyklus/#phasen-ordnen
+        - /geschlechtsorgane/zyklus/#eisprung-32
+        - /geschlechtsorgane/zyklus/#fall-unregelmaessig

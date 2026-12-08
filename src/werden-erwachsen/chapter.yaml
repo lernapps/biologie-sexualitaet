@@ -2,3 +2,16 @@
 title: Ich werde erwachsen
 summary: Du lernst, was sich in der Pubertät verändert, wie du deinen Körper pflegst und dass du über deinen Körper selbst bestimmst.
 pages: [veraenderungen, koerperpflege, nein-sagen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /werden-erwachsen/veraenderungen/#jona-berichtigen
+        - /werden-erwachsen/veraenderungen/#jungen-spanne
+        - /werden-erwachsen/veraenderungen/#veraenderung-ursache
+    - exercises:
+        - /werden-erwachsen/koerperpflege/#situation-massnahme
+        - /werden-erwachsen/koerperpflege/#fall-scheide
+        - /werden-erwachsen/koerperpflege/#tampon-wechsel
+    - exercises:
+        - /werden-erwachsen/nein-sagen/#uebergriff-erkennen
+        - /werden-erwachsen/nein-sagen/#grenze-achten
