@@ -48,10 +48,10 @@ blocks:
           In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 9 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind keine Vorschriften, sondern Spannen, in denen es bei den meisten anfängt.
       - type: definition
         term: Pubertät
-        explanation: Die Zeit, in der der Körper erwachsen wird. Sie dauert mehrere Jahre.
+        explanation: Die Zeit, in der der Körper erwachsen wird.
       - type: definition
         term: Hormone
-        explanation: Botenstoffe im Blut. Sie sagen dem Körper zum Beispiel, wann er wachsen soll.
+        explanation: Botenstoffe im Blut.
       - type: text
         text: |
           Gesteuert wird das von **Hormonen**. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
@@ -117,7 +117,7 @@ blocks:
         distractors:
           - Jan hat sich zu wenig gewaschen.
           - Ben hat zu viel geschrien.
-        explanation: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch. Die Ursachen liegen im Körper.
+        explanation: Pickel kommen nicht von Schmutz, und Schreien macht keinen Stimmbruch.
       - type: number
         id: jungen-spanne
         text: Bei Jungen beginnt die Pubertät meist zwischen 10 und 14 Jahren. Wie viele Jahre umfasst die Spanne, in der die Pubertät bei den meisten Jungen beginnt?
@@ -139,14 +139,14 @@ blocks:
             info: Weiter zu sein heißt nicht gesünder zu sein.
           - text: Eva ist gesünder, weil sie noch ganz ein Kind ist.
             correct: false
-            info: Auch Eva ist nicht gesünder. Sie ist nur noch nicht so weit.
+            info: Auch Eva ist nicht gesünder.
           - text: Bei beiden kann alles gut sein, früh und spät sind normal.
             correct: true
             info: Richtig. Reden mit Eltern, Lehrkräften oder bei der Nummer gegen Kummer, 116 111, hilft bei Sorgen.
           - text: Bei einer von beiden stimmt bestimmt etwas nicht.
             correct: false
-            info: Das stimmt nicht. Der Beginn der Pubertät liegt bei vielen Kindern in dieser Zeit.
-        explanation: Früh und spät sind beide normal. Wer sich Sorgen macht, kann mit jemandem reden.
+            info: Das stimmt nicht.
+        explanation: Früh und spät sind beide normal.
       - type: single-choice
         id: fall-stimmung
         text: Tarek ist seit Wochen oft traurig oder gereizt. Jona sagt, das gebe es nur bei Mädchen. Was stimmt?

@@ -28,10 +28,10 @@ blocks:
         options:
           - text: Die Tante darf weitermachen, denn gestern war es ja in Ordnung.
             correct: false
-            info: Ein Ja von gestern gilt heute nicht automatisch. Jeder darf es sich anders überlegen.
+            info: Ein Ja von gestern gilt heute nicht automatisch.
           - text: Mia muss erklären, warum sie es sich anders überlegt hat.
             correct: false
-            info: Mia muss sich nicht erklären. Ein Nein reicht.
+            info: Mia muss sich nicht erklären.
           - text: Die Tante darf weitermachen, weil sie Mia lieb hat.
             correct: false
             info: Lieb haben ist kein Grund, ein Nein zu übergehen.
@@ -85,13 +85,13 @@ blocks:
         options:
           - text: Selin freut sich über eine Umarmung ihrer Oma.
             correct: false
-            info: Das ist gewollte Nähe. Selin will sie, und es fühlt sich gut an.
+            info: Das ist gewollte Nähe.
           - text: Ein Onkel will Mia küssen, obwohl sie Nein sagt.
             correct: true
             info: Richtig. Er achtet ihr Nein nicht.
           - text: Jona und ein Freund klatschen sich zur Begrüßung ab.
             correct: false
-            info: Das ist gewollte Nähe. Beide wollen es.
+            info: Das ist gewollte Nähe.
           - text: Ein Opa sagt zu Tarek, für einen Kuss gebe es 5 Euro.
             correct: true
             info: Richtig. Er will Nähe erkaufen, und Tarek wird unter Druck gesetzt.
@@ -102,13 +102,13 @@ blocks:
         options:
           - text: Ein Mitschüler plant mit Jona eine Überraschungsparty für Mia.
             correct: false
-            info: Das ist ein gutes Geheimnis. Es macht Freude und bleibt nur kurz geheim.
+            info: Das ist ein gutes Geheimnis.
           - text: Mias Cousin verlangt, dass Mia verschweigt, wie er sie gegen ihren Willen festgehalten hat.
             correct: true
             info: Richtig. Das Geheimnis schützt den, der die Grenze verletzt hat.
           - text: Selin und Mia wollen niemandem das Geschenk für Frau Berg verraten.
             correct: false
-            info: Das ist ein gutes Geheimnis. Es soll eine Überraschung bleiben.
+            info: Das ist ein gutes Geheimnis.
           - text: Ein Jugendlicher droht Tarek, es werde ihm etwas passieren, wenn er etwas sagt.
             correct: true
             info: Richtig. Wer droht, dem muss man nicht gehorchen. Erzähl es einer Vertrauensperson.
@@ -122,13 +122,13 @@ blocks:
             info: Auch ein Spaß ist ein Eingriff, wenn Selin es nicht will.
           - text: Ja, weil Mia das Foto selbst gemacht hat.
             correct: false
-            info: Wer ein Foto macht, darf es nicht automatisch weiterschicken. Es zeigt Selin.
+            info: Wer ein Foto macht, darf es nicht automatisch weiterschicken.
           - text: Nein, nur Selin entscheidet, wer das Foto sieht.
             correct: true
             info: Richtig. Bilder von anderen schickt man nicht ohne deren Erlaubnis weiter.
           - text: Ja, wenn sie Selin vorher kurz Bescheid sagt.
             correct: false
-            info: Bescheid sagen reicht nicht. Selin muss ausdrücklich Ja sagen dürfen.
+            info: Bescheid sagen reicht nicht.
         explanation: Jeder entscheidet selbst, ob Bilder von ihm oder ihr weitergeschickt werden.
       - type: single-choice
         id: grenze-achten
@@ -139,10 +139,10 @@ blocks:
             info: Wenn einer Stopp sagt, ist es kein Spiel mehr.
           - text: Mia darf weitermachen, wenn Selin dabei lacht.
             correct: false
-            info: Lachen kann auch Unwohlsein sein. Entscheidend ist das Stopp.
+            info: Lachen kann auch Unwohlsein sein.
           - text: Mia soll noch einmal fragen, ob Selin das wirklich meint.
             correct: false
-            info: Das Stopp war deutlich. Nachfragen ist nicht nötig.
+            info: Das Stopp war deutlich.
           - text: Mia muss sofort aufhören, auch wenn sie es lustig meint.
             correct: true
             info: Richtig. Ein Stopp gilt immer, auch bei Freunden.

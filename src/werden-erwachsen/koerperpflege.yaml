@@ -28,17 +28,17 @@ blocks:
         options:
           - text: Der Schweiß wird in der Luft schnell sauer.
             correct: false
-            info: Die Luft verändert den Schweiß nicht. Es sind die Bakterien.
+            info: Die Luft verändert den Schweiß nicht.
           - text: Bakterien auf der Haut zersetzen den Schweiß.
             correct: true
             info: Richtig. Erst die Bakterien machen aus dem Schweiß den Geruch.
           - text: Der Körper scheidet dabei Giftstoffe aus.
             correct: false
-            info: Schweiß ist kein Gift. Er kühlt den Körper.
+            info: Schweiß ist kein Gift.
           - text: Der Schweiß vermischt sich mit Staub und Dreck.
             correct: false
-            info: Staub macht keinen Geruch. Es sind die Bakterien.
-        explanation: Bakterien auf der Haut zersetzen den Schweiß. Dabei entsteht der Geruch.
+            info: Staub macht keinen Geruch.
+        explanation: Bakterien auf der Haut zersetzen den Schweiß.
   - type: section
     id: erklaerung
     title: Was brauche ich wofür?
@@ -48,7 +48,7 @@ blocks:
         explanation: Alles, was uns sauber und gesund hält, zum Beispiel Waschen und Händewaschen.
       - type: definition
         term: Bakterien
-        explanation: Winzige Lebewesen. Man sieht sie nur mit dem Mikroskop. Manche machen krank, viele sind harmlos.
+        explanation: Winzige Lebewesen.
       - type: text
         text: |
           In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Die Karten zeigen, was du dafür brauchst.
@@ -114,7 +114,7 @@ blocks:
         distractors:
           - Mehr Deo benutzen.
           - Die Scheide mit Seife auswaschen.
-        explanation: Zu jeder Situation gehört eine passende Pflege. Deo oder Seife in der Scheide helfen nicht.
+        explanation: Zu jeder Situation gehört eine passende Pflege.
       # ordering+
       - type: ordering
         id: haende-waschen
@@ -124,20 +124,20 @@ blocks:
           - Seife auf beide Hände geben.
           - 20 bis 30 Sekunden einseifen, auch zwischen den Fingern.
           - Hände abspülen und gut abtrocknen.
-        explanation: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen. Feuchte Hände nehmen Keime leichter auf.
+        explanation: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen.
       - type: single-choice
         id: fall-deo
         text: Tarek duscht jeden Tag und benutzt Deo. Nach dem Sport riecht er nach einigen Stunden trotzdem wieder nach Schweiß. Was kann der Grund sein?
         options:
           - text: Er duscht zu selten, einmal am Tag reicht nicht.
             correct: false
-            info: Einmal am Tag reicht normalerweise aus. Der Geruch kommt aus der Kleidung.
+            info: Einmal am Tag reicht normalerweise aus.
           - text: Er hat sein verschwitztes T-Shirt nicht gewechselt.
             correct: true
             info: Richtig. Bakterien sitzen auch im Stoff und zersetzen den Schweiß dort weiter.
           - text: Sein Deo wirkt bei Jungen nicht richtig.
             correct: false
-            info: Deo wirkt bei allen. Das Problem liegt an anderer Stelle.
+            info: Deo wirkt bei allen.
           - text: Schweiß riecht nur bei Kranken stark.
             correct: false
             info: Schweiß riecht bei gesunden Menschen, wenn Bakterien ihn zersetzen.
@@ -158,14 +158,14 @@ blocks:
           - text: Pickel gehen nur weg, wenn man sie ausdrückt.
             correct: false
             info: Ausdrücken macht es meist schlimmer und kann Narben geben.
-        explanation: Sanft reinigen reicht. Zu viel Waschen reizt die Haut.
+        explanation: Sanft reinigen reicht.
       - type: single-choice
         id: fall-scheide
         text: Selin fragt, ob sie sich innen in der Scheide mit Seife waschen soll. Was antwortet Frau Berg?
         options:
           - text: Ja, einmal pro Woche mit milder Seife und Wasser.
             correct: false
-            info: Seife innen stört den Schutz der Scheide. Auch milde Seife nicht.
+            info: Seife innen stört den Schutz der Scheide.
           - text: Ja, mit einer Spülung nach der Regelblutung.
             correct: false
             info: Spülungen sind überflüssig, denn die Scheide reinigt sich selbst.
@@ -174,8 +174,8 @@ blocks:
             info: Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
           - text: Nein, aber ein Intimspray hilft gegen den Geruch.
             correct: false
-            info: Sprays können die Haut reizen. Sie sind nicht nötig.
-        explanation: Die Scheide braucht innen keine Pflege. Außen genügt Wasser.
+            info: Sprays können die Haut reizen.
+        explanation: Die Scheide braucht innen keine Pflege.
       - type: number
         id: tampon-wechsel
         text: Selin setzt abends um 22 Uhr einen Tampon ein. Ein Tampon soll möglichst nicht länger als 8 Stunden drin bleiben. Um wie viel Uhr morgens soll er spätestens raus?
@@ -185,7 +185,7 @@ blocks:
         mistakes:
           - answer: 30
             message: 22 plus 8 sind 30. Das ist keine Uhrzeit. Nach 24 Uhr beginnt der nächste Tag, ziehe 24 ab.
-        explanation: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen. Besser wechselt man schon früher, zum Beispiel vor dem Schlafen.
+        explanation: 22 Uhr plus 8 Stunden ergibt 30, das ist 6 Uhr am nächsten Morgen.
   - type: section
     id: ausblick
     title: Und jetzt?
