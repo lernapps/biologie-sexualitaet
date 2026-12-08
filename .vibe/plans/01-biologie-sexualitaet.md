@@ -166,6 +166,9 @@ Behoben nach der Messung: Fachangaben (Pubertät Mädchen meist 8 bis 14, Jungen
 
 Quellenlage Schweigepflicht-Ausnahme: § 4 KKG nur über buzer.de vom Fachprüfer geöffnet (Berufsgeheimnisträger „dürfen“ das Jugendamt informieren, Absatz 3, Befugnis, keine Pflicht); gesetze-im-internet.de lieferte 503. Als Quelle nicht eigenhändig geprüft.
 
+
+Quellen Nachtrag 7 (geöffnet über Sub-Agent, 2026-12-08): familienplanung.de „Kupferspirale“ (Spermien „in ihrer Beweglichkeit und Befruchtungsfähigkeit eingeschränkt“; Einnistung einer befruchteten Eizelle nicht möglich), „Männliche Geschlechtsorgane“ (Bläschendrüse: Sekret „versorgt die Spermien mit Energie“; Prostata: Sekret „sorgt für die Beweglichkeit der Spermien“). Fruchtzucker dort nicht genannt, darum in der App nicht erwähnt.
+
 ## Explore
 
 <!--
