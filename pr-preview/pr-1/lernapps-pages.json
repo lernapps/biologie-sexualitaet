@@ -23,6 +23,27 @@
       "competencies": [
         "sexuelle-selbstbestimmung"
       ]
+    },
+    {
+      "path": "geschlechtsorgane/maennlich/",
+      "title": "Die männlichen Geschlechtsorgane",
+      "competencies": [
+        "geschlechtsorgane"
+      ]
+    },
+    {
+      "path": "geschlechtsorgane/weiblich/",
+      "title": "Die weiblichen Geschlechtsorgane",
+      "competencies": [
+        "geschlechtsorgane"
+      ]
+    },
+    {
+      "path": "geschlechtsorgane/zyklus/",
+      "title": "Der Menstruationszyklus",
+      "competencies": [
+        "menstruationszyklus"
+      ]
     }
   ]
 }

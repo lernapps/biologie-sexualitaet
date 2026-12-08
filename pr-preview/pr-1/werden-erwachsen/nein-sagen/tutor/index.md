@@ -61,12 +61,12 @@ Bild: Im Wohnzimmer breitet Mias Tante die Arme zu einer Umarmung aus und läche
 
 Jeder Mensch hat Grenzen. Sie sind bei allen verschieden, und sie können sich ändern. Nähe ist schön, wenn beide sie wollen. Sie ist ein Übergriff, wenn eine Person sie nicht will.
 
-Erwünschte Nähe oder Übergriff?:
-- Merkmal | Erwünschte Nähe | Übergriff
-- Wer will? | alle | nicht alle
-- Nein oder Stopp | wird geachtet | wird übergangen
-- Gefühl danach | gut | schlecht oder Angst
-- Geheimnis | darf erzählt werden | soll verschwiegen werden
+Gewollte Nähe oder Übergriff?:
+- Merkmal | Gewollt | Übergriff
+- Wer will es? | alle | nicht alle
+- Nein, Stopp | gilt | zählt nicht
+- Gefühl | gut | schlecht
+- Geheimnis | nein | wird verlangt
 
 **Hilfe holen:** Wenn dich jemand berührt, obwohl du es nicht willst, ist das nie deine Schuld. Erwachsene und ältere Jugendliche dürfen Kinder nicht sexuell berühren. Das ist verboten. Ein Geheimnis, das dir Angst macht oder bei dem du dich schlecht fühlst, darfst du immer erzählen, auch wenn du etwas versprochen hast.
 
@@ -90,7 +90,7 @@ Wenn jemand Stopp sagt, hörst du sofort auf, auch wenn es nur Spaß sein sollte
 
 ### Und jetzt?
 
-Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sieht es in mir drinnen aus?“
+Damit endet die Reihe zu Frau Bergs ersten Zetteln. Im nächsten Kapitel beantwortet sie die nächste Frage aus der Fragenbox: „Wie sehen die Geschlechtsorgane aus, und wozu sind sie da?“
 
 ### Aufgabe tante-umarmung
 
