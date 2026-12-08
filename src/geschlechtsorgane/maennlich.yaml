@@ -45,12 +45,6 @@ blocks:
       - type: definition
         term: Spermienzelle
         explanation: Die männliche Keimzelle, auch Spermium genannt. Sie ist winzig und hat einen Schwanz, mit dem sie schwimmt. Die weibliche Keimzelle ist die Eizelle.
-      - type: definition
-        term: Drüse
-        explanation: Ein Organ, das einen Stoff bildet, zum Beispiel eine Flüssigkeit.
-      - type: definition
-        term: Keimdrüse
-        explanation: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
       - type: text
         text: |
           Die Abbildung zeigt die männlichen Organe von der Seite. Die Farben und Muster zeigen die Art: **Keimdrüsen** sind violett mit Punkten, **Wege** (hier wandern Zellen entlang) orange mit Streifen, **Drüsen** türkis mit Gitter und **äußere Organe** rosa. Das graue Organ ist die Harnblase. Sie gehört zu den Harnorganen.
@@ -69,6 +63,12 @@ blocks:
           - { marker: "6", x: 31.3, y: 58.4, text: Harn-Samen-Röhre }
           - { marker: "7", x: 40, y: 55.5, text: Penis }
           - { marker: "8", x: 40.6, y: 91, text: Hodensack }
+      - type: definition
+        term: Drüse
+        explanation: Ein Organ, das einen Stoff bildet, zum Beispiel eine Flüssigkeit.
+      - type: definition
+        term: Keimdrüse
+        explanation: Ein Organ, das Keimzellen bildet. Bei Jungen sind es die Hoden.
       - type: table
         caption: Was jedes Organ tut
         header: ["Organ", "Aufgabe"]
