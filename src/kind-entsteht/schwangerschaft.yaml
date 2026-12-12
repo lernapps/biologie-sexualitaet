@@ -69,6 +69,7 @@ blocks:
         caption: Das Kind in der 4., 8., 12., 20., 28. und 40. Woche, schematisch. Die Marker stehen über den Kreisen.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
         labels:
           - { marker: "1", x: 8.3, y: 10, text: 4. Woche }
           - { marker: "2", x: 25, y: 10, text: 8. Woche }

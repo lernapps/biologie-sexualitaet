@@ -22,6 +22,7 @@ blocks:
         caption: Die inneren weiblichen Geschlechtsorgane, von vorn gesehen.
         source: "Vereinfachte Neuzeichnung nach Scheme female reproductive system-de-2.svg (CDC, Mysid, Hic et nunc; gemeinfrei; Wikimedia Commons), Bearbeitung Oliver Jägle"
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle, nach CDC, Mysid und Hic et nunc
       - type: text
         text: Schau genau hin. Was liegt links und rechts, und was nur einmal in der Mitte? Gleich siehst du die Namen.
   - type: section
@@ -43,6 +44,7 @@ blocks:
         caption: Die inneren weiblichen Geschlechtsorgane mit ihren Namen.
         source: "Vereinfachte Neuzeichnung nach Scheme female reproductive system-de-2.svg (CDC, Mysid, Hic et nunc; gemeinfrei; Wikimedia Commons), Bearbeitung Oliver Jägle"
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle, nach CDC, Mysid und Hic et nunc
         labels:
           - { marker: "1", x: 28.8, y: 50.2, text: Eierstock }
           - { marker: "2", x: 27.1, y: 36.2, text: Eileiter }
@@ -81,6 +83,7 @@ blocks:
         caption: Die äußeren weiblichen Geschlechtsorgane (Vulva), stark vereinfacht. Jede Vulva sieht anders aus.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
         labels:
           - { marker: "1", x: 50, y: 16.7, text: Venushügel }
           - { marker: "2", x: 35, y: 62.2, text: Äußere Schamlippen }
@@ -113,6 +116,7 @@ blocks:
             legend: false
             source: "Vereinfachte Neuzeichnung nach Scheme female reproductive system-de-2.svg (CDC, Mysid, Hic et nunc; gemeinfrei; Wikimedia Commons), Bearbeitung Oliver Jägle"
             licence: CC-BY-SA-4.0
+            author: Oliver Jägle, nach CDC, Mysid und Hic et nunc
             labels:
               - { marker: "1", x: 28.8, y: 50.2, text: Eierstock }
               - { marker: "2", x: 27.1, y: 36.2, text: Eileiter }

@@ -22,6 +22,7 @@ blocks:
         caption: Mias Tante möchte Mia umarmen. Mia hat keine Lust darauf.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
   - type: section
     id: erklaerung
     title: Grenzen und Nähe

@@ -59,6 +59,7 @@ blocks:
         caption: Kondom, Pille und Spirale.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
       - type: table
         caption: Wie die drei Methoden wirken
         header: ["Methode", "Wirkung", "Schutz"]

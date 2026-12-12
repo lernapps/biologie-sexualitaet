@@ -22,6 +22,7 @@ blocks:
         caption: Frau Berg wäscht ihre Hände mit Seife. Tarek schaut zu.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
   - type: section
     id: erklaerung
     title: Was brauche ich wofür?
@@ -44,6 +45,7 @@ blocks:
         caption: Acht Gegenstände für die Körperpflege, jeder auf einer Karte.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
         labels:
           - { marker: "1", x: 5.5, y: 8, text: Seife }
           - { marker: "2", x: 30.5, y: 8, text: Zahnbürste }

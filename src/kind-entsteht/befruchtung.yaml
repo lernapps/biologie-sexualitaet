@@ -22,6 +22,7 @@ blocks:
         caption: Eine Eizelle und mehrere Spermienzellen, schematisch. Die Eizelle ist viel größer.
         source: eigene Zeichnung
         licence: CC-BY-SA-4.0
+        author: Oliver Jägle
   - type: section
     id: erklaerung
     title: Wie es zur Befruchtung kommt
@@ -49,6 +50,7 @@ blocks:
         caption: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung).
         source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
         licence: CC-BY-SA-4.0
+        author: scientificanimations.com (Manu5)
         labels:
           - { marker: "1", x: 16, y: 62, text: Eizelle nach dem Eisprung }
           - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
@@ -94,6 +96,7 @@ blocks:
             legend: false
             source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
             licence: CC-BY-SA-4.0
+            author: scientificanimations.com (Manu5)
             labels:
               - { marker: "1", x: 16, y: 62, text: Eizelle nach dem Eisprung }
               - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
