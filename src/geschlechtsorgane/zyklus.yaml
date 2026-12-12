@@ -1,0 +1,195 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Menstruationszyklus
+description: In Grundzügen erklären, was während eines Menstruationszyklus mit Eizelle und Gebärmutterschleimhaut geschieht.
+competencies: [menstruationszyklus]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der nächste Zettel lautet: „Was ist die Periode, und ist Bluten schlimm?“
+
+          Am Ende dieser Seite kannst du in Grundzügen erklären, was in einem **Menstruationszyklus** mit der Eizelle und der Gebärmutterschleimhaut geschieht.
+  - type: section
+    id: einstieg
+    title: Einen Monat ansehen
+    blocks:
+      - type: text
+        text: Selin trägt in einen Kalender einen Monat ein. Ziehe den Regler von Tag 1 bis Tag 28 und schau, was sich im Bild ändert.
+      - type: vue-component
+        id: kalender
+        component: Zykluskalender
+        props:
+          sliderLabel: Tag des Zyklus
+          dayLabel: "Tag {day} von {days}"
+          resetLabel: Zurück zu Tag 1
+          textBlutung: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen. Das ist die Regelblutung.
+          textAufbau: Im Eierstock reift eine Eizelle heran. Die Gebärmutterschleimhaut wächst wieder.
+          textEisprung: Die reife Eizelle springt aus dem Eierstock in den Eileiter. Das ist der Eisprung.
+          textVorbereitung: Die Schleimhaut ist dick und bereit. Wird die Eizelle nicht befruchtet, löst sie sich auf, und die Schleimhaut wird später abgestoßen.
+          schemaLabel: "Schema von Eierstock, Eileiter und Gebärmutter. {phase}"
+          legendEgg: Eizelle
+          legendLining: Gebärmutterschleimhaut
+          legendBleeding: Tage mit Blutung
+          legendOvulation: Tag des Eisprungs (Rahmen)
+          start: 1
+        nojs: |
+          Ein Kalender mit 28 Tagen. Tag 1 bis 5: Die Gebärmutterschleimhaut löst sich und wird mit etwas Blut abgestoßen, das ist die Regelblutung. Tag 6 bis 13: Im Eierstock reift eine Eizelle, die Schleimhaut wächst. Tag 14: Eisprung, die Eizelle springt in den Eileiter. Tag 15 bis 28: Die Schleimhaut ist dick. Wird die Eizelle nicht befruchtet, löst sie sich auf, und am Ende wird die Schleimhaut abgestoßen.
+  - type: section
+    id: erklaerung
+    title: Was im Zyklus geschieht
+    blocks:
+      - type: definition
+        term: Menstruationszyklus
+        explanation: Der Ablauf, der sich im Körper etwa alle 4 Wochen wiederholt. Er beginnt am ersten Tag der Blutung.
+      - type: definition
+        term: Gebärmutterschleimhaut
+        explanation: Die weiche Schicht, die das Innere der Gebärmutter auskleidet. Sie baut sich in jedem Zyklus neu auf.
+      - type: definition
+        term: Eisprung
+        explanation: Der Moment, in dem eine reife Eizelle aus dem Eierstock in den Eileiter springt.
+      - type: definition
+        term: Menstruation
+        explanation: Die Blutung am Anfang des Zyklus. Man sagt auch Regelblutung oder Periode dazu.
+      - type: table
+        caption: Die vier Phasen im Beispielzyklus
+        header: ["Phase", "Tage", "Was geschieht"]
+        rowHeaders: true
+        rows:
+          - ["Blutung", "1 bis 5", "Schleimhaut wird abgestoßen"]
+          - ["Aufbau", "6 bis 13", "Eizelle reift, Schleimhaut wächst"]
+          - ["Eisprung", "14", "Eizelle springt in den Eileiter"]
+          - ["Danach", "15 bis 28", "Schleimhaut ist dick und bereit"]
+      - type: text
+        text: |
+          Der Zyklus zählt vom ersten Tag der Blutung bis zum Tag vor der nächsten. Er dauert meist etwa 4 Wochen, oft 25 bis 35 Tage. In der Pubertät ist er oft unregelmäßig, das ist normal. Der Kalender zeigt ein Beispiel mit 28 Tagen. Der Eisprung liegt etwa 14 Tage vor dem Ende des Zyklus, also vor der nächsten Blutung. Bei 28 Tagen ist das Tag 14. Dauert der Zyklus länger, liegt auch der Eisprung später.
+      - type: text
+        text: |
+          Die Eizelle kann nach dem Eisprung nur etwa 12 bis 24 Stunden befruchtet werden. Wird sie nicht befruchtet, löst sie sich auf. Dann beginnt mit der nächsten Blutung ein neuer Zyklus. Die Schleimhaut ist weich und gut durchblutet, so kann eine befruchtete Eizelle sich einnisten und Nahrung bekommen. Darum baut sich die Schleimhaut jeden Zyklus auf. Wird die Eizelle nicht befruchtet, braucht der Körper sie nicht, darum wird sie mit etwas Blut abgestoßen. Mehr dazu auf einer späteren Seite.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Jeder Zyklus ist anders
+        blocks:
+          - type: text
+            text: Die Regelblutung ist normal und kein Grund zur Scham. Sport und Schwimmen gehen weiter. Wie lang der Zyklus ist, ist bei jedem Mädchen anders, und die Tage im Bild sind nur ein Beispiel. Bei sehr starken Schmerzen fragt man eine Ärztin oder einen Arzt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: schleimhaut-grund
+        text: Mia sagt, die Schleimhaut werde dicker, damit sie bluten kann. Was stimmt?
+        options:
+          - text: Sie wird dicker, damit sich eine Eizelle einnisten kann.
+            correct: true
+            info: Richtig. Gibt es keine Befruchtung, wird die Schleimhaut abgestoßen.
+          - text: Sie wird dicker, damit die Eizelle besser schwimmen kann.
+            correct: false
+            info: Die Eizelle schwimmt nicht, sie wird vom Eileiter weitertransportiert.
+          - text: Sie wird dicker, damit sich dort Blut sammeln kann.
+            correct: false
+            info: Das Blut ist ein Nebenprodukt beim Abstoßen, nicht der Zweck.
+          - text: Sie wird dicker, damit der Eisprung stattfinden kann.
+            correct: false
+            info: Der Eisprung findet im Eierstock statt und hat mit der Schleimhaut nichts zu tun.
+        explanation: Die Schleimhaut bereitet sich auf eine mögliche befruchtete Eizelle vor. Ohne sie wird sie abgestoßen.
+      # ordering+
+      - type: ordering
+        id: phasen-ordnen
+        text: Bring die Phasen des Zyklus in die richtige Reihenfolge.
+        items:
+          - Die Schleimhaut löst sich ab, die Blutung beginnt.
+          - Im Eierstock reift eine Eizelle, die Schleimhaut wächst.
+          - Die reife Eizelle springt in den Eileiter.
+          - Die Schleimhaut ist dick und bereit für eine Eizelle.
+        explanation: Der Zyklus beginnt mit der Blutung. Dann wächst die Schleimhaut, es folgt der Eisprung, und danach wartet die dicke Schleimhaut auf eine befruchtete Eizelle.
+      - type: vue-component
+        id: zyklus-tag
+        component: ZyklusTag
+        props:
+          tasks:
+            - "Stelle den Regler auf einen Tag, an dem die Eizelle den Eierstock gerade verlassen hat."
+            - "Stelle den Regler auf einen Tag, an dem die Blutung vorbei ist und die Eizelle noch im Eierstock reift."
+            - "Stelle den Regler auf einen Tag nach dem Eisprung, an dem die Schleimhaut dick ist."
+            - "Stelle den Regler auf einen Tag, an dem die Eizelle nicht befruchtet wurde und sich schon aufgelöst hat."
+          from: [14, 6, 15, 16]
+          to: [15, 13, 28, 28]
+          mistakeEarly: "Dieser Tag ist zu früh. Auf diesem Tag ist im Bild noch nicht das passiert, was die Aufgabe beschreibt."
+          mistakeLate: "Dieser Tag ist zu spät. Das, was die Aufgabe beschreibt, ist auf diesem Tag schon vorbei oder noch nicht da."
+          sliderLabel: Tag des Zyklus
+          dayLabel: "Tag {day} von {days}"
+          schemaLabel: "Schema von Eierstock, Eileiter und Gebärmutter an Tag {day}"
+          legendEgg: Eizelle
+          legendLining: Gebärmutterschleimhaut
+          legendBleeding: Tage mit Blutung
+        examples:
+          accepted:
+            - { answer: 14, seed: 7 }
+            - { answer: 8, seed: 12 }
+            - { answer: 20, seed: 1 }
+            - { answer: 20, seed: 4 }
+          rejected:
+            - { answer: 13, seed: 7 }
+            - { answer: 5, seed: 12 }
+            - { answer: 14, seed: 1 }
+            - { answer: 10, seed: 4 }
+      - type: generated
+        id: eisprung-tag
+        given:
+          n: { oneOf: [26, 30, 32, 35] }
+        task:
+          text: "Selins Zyklus dauert {{n}} Tage. An welchem Tag ihres Zyklus liegt der Eisprung nach der Regel der Seite?"
+        answer: { value: "n - 14", compare: { number: { format: integer } } }
+        mistakes:
+          - {
+              value: "14",
+              message: "Tag 14 gilt nur für einen Zyklus mit 28 Tagen. Bei einem anderen Zyklus rückt der Eisprung mit.",
+            }
+          - {
+              value: "round(n / 2, 0)",
+              message: "Die Mitte des Zyklus stimmt nur ungefähr. Gerechnet wird vom Ende des Zyklus aus, 14 Tage zurück.",
+            }
+        hint: "Auf der Seite steht, wie viele Tage vor dem Ende des Zyklus der Eisprung liegt."
+        steps:
+          - "Der Eisprung liegt etwa 14 Tage vor dem Ende des Zyklus: {{n}} - 14 = {{answer}}."
+        examples:
+          accepted: ["answer"]
+          rejected: ["14"]
+      - type: single-choice
+        id: fall-unregelmaessig
+        text: Mias Zyklen dauerten 26, 33 und 29 Tage. Lenas dauerten 19, 47 und 24 Tage. Beide sind seit einem Jahr in der Pubertät. Wer von beiden hat Abstände, die zu dem passen, was über den Zyklus gesagt wird?
+        options:
+          - text: Lena, denn ihre Abstände sind unterschiedlich und das gehört dazu.
+            correct: false
+            info: Lenas Abstände von 19 und 47 Tagen liegen weit außerhalb von 25 bis 35 Tagen, bei Sorgen lässt sie sich beraten.
+          - text: Mia, denn ihre Abstände liegen alle im üblichen Bereich von 25 bis 35.
+            correct: true
+            info: Richtig. Kleine Schwankungen sind normal. Bei Sorgen fragt man eine Ärztin oder einen Arzt.
+          - text: Beide gleich, denn in der Pubertät ist jeder Abstand normal.
+            correct: false
+            info: Unregelmäßig ist normal, sehr große Sprünge wie 19 und 47 Tage aber nicht ohne Weiteres.
+          - text: Keine von beiden, denn nur ein Zyklus von genau 28 Tagen ist richtig.
+            correct: false
+            info: Die 28 Tage sind nur ein Beispiel, die meisten liegen irgendwo zwischen 25 und 35.
+        explanation: Üblich sind 25 bis 35 Tage. Kleine Schwankungen sind normal, sehr große Sprünge sollte man abklären lassen.
+      - type: number
+        id: naechste-blutung
+        text: Selins Blutung beginnt am 3. März. Ihr Zyklus dauert 28 Tage. An welchem Tag im März beginnt die nächste Blutung?
+        answer: 31
+        tolerance: 0
+        unit: März
+        mistakes:
+          - answer: 30
+            message: Der Zyklus zählt den ersten Tag der Blutung mit. Dann ist der 28. Tag der 30. März und die nächste Blutung beginnt einen Tag später.
+        explanation: Der Zyklus reicht vom 3. März bis zum 30. März, 28 Tage. Am 31. März beginnt der nächste.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Im nächsten Kapitel, „Wie ein Kind entsteht“, beginnt die Seite „Von der Eizelle zum Kind“ mit dem nächsten Zettel."

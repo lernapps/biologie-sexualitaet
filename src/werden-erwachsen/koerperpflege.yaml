@@ -1,0 +1,171 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Körperpflege und Hygiene
+description: Erklären, warum Körperpflege und Hygiene in der Pubertät wichtig sind und wie sie vor Ansteckung schützen.
+competencies: [hygiene]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der zweite Zettel aus der Fragenbox lautet: „Muss ich jetzt jeden Tag duschen?“
+
+          Am Ende dieser Seite kannst du erklären, warum **Körperpflege** und **Hygiene** in der Pubertät wichtig sind und wie sie dich vor Ansteckung schützen.
+  - type: section
+    id: einstieg
+    title: Frau Berg zeigt es
+    blocks:
+      - type: figure
+        image: images/szene-haende.svg
+        alt: Im Waschraum der Schule zeigt Frau Berg am Waschbecken, wie man die Hände mit Seife wäscht. Tarek schaut zu. Auf den Händen von Frau Berg ist Seifenschaum.
+        caption: Frau Berg wäscht ihre Hände mit Seife. Tarek schaut zu.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+  - type: section
+    id: erklaerung
+    title: Was brauche ich wofür?
+    blocks:
+      - type: definition
+        term: Hygiene
+        explanation: Alles, was uns sauber und gesund hält, zum Beispiel Waschen und Händewaschen.
+      - type: definition
+        term: Intimbereich
+        explanation: Die Stelle zwischen den Beinen, wo Scheide oder Penis liegen.
+      - type: definition
+        term: Bakterien
+        explanation: Winzige Lebewesen.
+      - type: text
+        text: |
+          In der Pubertät schwitzt du mehr, und die Haut und die Haare werden fettiger. Darum brauchst du jetzt mehr Pflege. Frischer Schweiß riecht kaum. Erst Bakterien auf der Haut und in der Kleidung zersetzen ihn, dann riecht er. 
+      - type: labelled-figure
+        image: images/hygiene-tafel.svg
+        alt: "Eine Tafel mit acht Gegenständen in zwei Reihen. Obere Reihe von links: 1 Seife, 2 Zahnbürste mit Zahnpasta, 3 Shampoo, 4 Handtuch. Untere Reihe von links: 5 Deo, 6 Binde, 7 Tampon, 8 Menstruationstasse."
+        caption: Acht Gegenstände für die Körperpflege, jeder auf einer Karte.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+        labels:
+          - { marker: "1", x: 5.5, y: 8, text: Seife }
+          - { marker: "2", x: 30.5, y: 8, text: Zahnbürste }
+          - { marker: "3", x: 55.5, y: 8, text: Shampoo }
+          - { marker: "4", x: 80.5, y: 8, text: Handtuch }
+          - { marker: "5", x: 5.5, y: 58, text: Deo }
+          - { marker: "6", x: 30.5, y: 58, text: Binde }
+          - { marker: "7", x: 55.5, y: 58, text: Tampon }
+          - { marker: "8", x: 80.5, y: 58, text: Menstruationstasse }
+      - type: table
+        caption: Was dafür gebraucht wird
+        header: ["Gegenstand", "Wofür"]
+        rowHeaders: true
+        rows:
+          - ["Seife", "Hände und Körper waschen"]
+          - ["Shampoo", "Haare waschen, auch fettige"]
+          - ["Deo", "Schweißgeruch mindern, nach dem Waschen"]
+          - [
+              "Binde, Tampon, Tasse",
+              "Blut der Regelblutung auffangen. Die Tasse ist ein kleiner Becher aus weichem Material",
+            ]
+      - type: text
+        text: |
+          **Hände waschen** schützt vor Ansteckung. Keime, also winzige Krankheitserreger, gelangen von den Händen in Mund, Nase und Augen und können ansteckend sein. Seife löst Fett und Schmutz, das Wasser spült sie samt den Keimen weg. 20 bis 30 Sekunden Waschen unterbrechen so diesen Weg. Wasch dir die Hände nach dem Heimkommen, nach der Toilette, nach Husten oder Niesen und vor dem Essen.
+
+          **Intimbereich:** Wasch ihn außen mit lauwarmem Wasser. Die Scheide reinigt sich innen selbst: Nützliche Bakterien und eine dünne Schleimschicht schützen sie. Seife oder Spülung stören diesen Schutz. Bei Jungen schützt die Vorhaut, die Haut über der Spitze des Penis, die empfindliche Eichel. Sie wird vorsichtig und nur so weit, wie es leicht geht, zurückgezogen. Dann wird die Eichel, die Spitze, mit Wasser gewaschen.
+
+          **Regelblutung:** Ein Tampon saugt das Blut in der Scheide auf. Bleibt er zu lange, können sich Bakterien vermehren. Darum wechselt man ihn alle 4 bis 6 Stunden und lässt ihn möglichst nicht länger als 8 Stunden drin. Eine Binde wechselt man, wenn sie voll ist.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Deo ersetzt kein Waschen
+        blocks:
+          - type: text
+            text: "Deo mindert den Geruch, aber der Schweiß und die Bakterien bleiben auf der Haut. Zur Frage vom Zettel gilt: Du musst nicht jeden Tag duschen. Gesicht, Achseln, Intimbereich und Füße wäschst du am besten täglich, nach dem Sport duschst du. Hände waschen gehört immer dazu."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: situation-massnahme
+        text: Ordne jeder Situation zu, was jetzt hilft.
+        pairs:
+          - left: Jona kommt verschwitzt vom Fußball.
+            right: Duschen und frische Wäsche anziehen.
+          - left: Mia hat gerade geniest und will Brot essen.
+            right: Hände mit Seife waschen.
+          - left: Selins Haare sind schon nach einem Tag fettig.
+            right: Haare mit Shampoo waschen.
+          - left: Selin trägt seit 7 Stunden denselben Tampon.
+            right: Den Tampon wechseln.
+        distractors:
+          - Mehr Deo benutzen.
+          - Die Scheide mit Seife auswaschen.
+        explanation: Zu jeder Situation gehört eine passende Pflege.
+      # ordering+
+      - type: ordering
+        id: haende-waschen
+        text: Jona will sich richtig die Hände waschen. Bring die Schritte in die richtige Reihenfolge.
+        items:
+          - Hände unter dem Wasserhahn nass machen.
+          - Seife auf beide Hände geben.
+          - 20 bis 30 Sekunden einseifen, auch zwischen den Fingern.
+          - Hände abspülen und gut abtrocknen.
+        explanation: Erst nass machen, dann einseifen und lange genug waschen, am Ende abspülen und abtrocknen.
+      - type: multiple-choice
+        id: fall-deo
+        text: Jona hat nach dem Fußball Deo benutzt, riecht aber nach einer Stunde wieder nach Schweiß. Was kann der Grund sein? Mehrere Antworten sind richtig.
+        options:
+          - text: Sein Körper bildet nach dem Duschen sofort neuen Schweißgeruch.
+            correct: false
+            info: Schweiß selbst riecht kaum, erst Bakterien auf Haut und Stoff machen den Geruch.
+          - text: Er hat sich nicht gewaschen und nur das Deo aufgetragen.
+            correct: true
+            info: Richtig. Deo mindert den Geruch nur, Schweiß und Bakterien bleiben auf der Haut.
+          - text: Deo wirkt bei Jungen schwächer als bei Mädchen.
+            correct: false
+            info: Deo wirkt bei allen gleich, es hängt davon ab, wie man sich vorher pflegt.
+          - text: Er hat das verschwitzte Trikot wieder angezogen.
+            correct: true
+            info: Richtig. Auch im Stoff sitzen Bakterien und zersetzen den Schweiß weiter.
+        explanation: Waschen und frische Kleidung gehören zum Deo dazu.
+      - type: single-choice
+        id: fall-scheide
+        text: Selin hat gehört, man müsse die Scheide auch innen gründlich waschen, sonst werde sie schmutzig. Was stimmt?
+        options:
+          - text: Einmal pro Woche innen mit milder Seife und Wasser waschen ist gut.
+            correct: false
+            info: Seife innen stört den Schutz der Scheide.
+          - text: Ein Intimspray gegen den Geruch hilft, wenn man es nur nach der Regel nimmt.
+            correct: false
+            info: Sprays können die Haut reizen und sind unnötig.
+          - text: Mit einer Spülung nach der Regelblutung wird sie am besten sauber.
+            correct: false
+            info: Spülungen sind überflüssig, die Scheide reinigt sich selbst.
+          - text: Innen braucht sie keine Pflege, außen reicht Wasser, sie reinigt sich selbst.
+            correct: true
+            info: Richtig. Bei starkem Geruch, Jucken oder Brennen geht man zur Ärztin oder zum Arzt.
+        explanation: Die Scheide braucht innen keine Pflege.
+      - type: generated
+        id: tampon-wechsel
+        given:
+          h: { oneOf: [7, 8, 9, 10] }
+        task:
+          text: "Selin setzt um {{h}} Uhr einen Tampon ein. Bis zu welcher vollen Uhrzeit sollte er spätestens gewechselt sein? Gib nur die Stunde an, zum Beispiel 13."
+        answer: { value: "h + 8", compare: { number: { format: integer } } }
+        mistakes:
+          - { value: "h + 4", message: "Nach 4 Stunden kann man wechseln, das ist aber nicht die Höchstdauer." }
+          - { value: "h + 6", message: "Nach 6 Stunden endet die empfohlene Zeit, die Höchstdauer ist etwas länger." }
+        hint: "Auf der Seite steht, wie lange ein Tampon höchstens drin bleiben soll."
+        steps:
+          - "Ein Tampon bleibt möglichst nicht länger als 8 Stunden drin: {{h}} + 8 = {{answer}} Uhr."
+        examples:
+          accepted: ["answer", "answer"]
+          rejected: ["h + 4"]
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Auf der nächsten Seite, „Mein Körper gehört mir“, geht es um einen ernsten Zettel."
