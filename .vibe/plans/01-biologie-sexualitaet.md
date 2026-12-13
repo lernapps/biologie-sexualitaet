@@ -369,14 +369,15 @@ page, which a link. -->
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version, Feedback danach
+- [x] (skipped: Merge nach main macht der Orchestrator nach dem Ja des Menschen, nicht diese Session) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] (skipped: Deploy-Adresse liefert der Orchestrator nach dem Merge) Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
+- [x] Fill the retrospective.
 - [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
@@ -387,7 +388,29 @@ page, which a link. -->
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Pubertät, Sexualität und Fortpflanzung
+subject: biologie
+strand: biologie/mensch
+grades: [5, 6]
+summary: >-
+  Die Klasse 6b hat eine Fragenbox. Mit Jona, Selin, Mia und Tarek lernst du, was in der Pubertät passiert, wie du
+  deinen Körper pflegst und dass du über ihn selbst bestimmst. Du siehst Bilder der Geschlechtsorgane, schiebst den
+  Regler durch den Zyklus und die Schwangerschaft und löst Aufgaben mit Rückmeldung.
+url: https://lernapps.net/biologie-sexualitaet/   # UNGEPRÜFT: die Adresse, die der Job deploy meldet, einsetzen
+keywords: [Pubertät, Aufklärung, Menstruation, Verhütung, Schwangerschaft, Geschlechtsorgane, Biologie Klasse 5, Biologie Klasse 6]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-sexualitaet
+commit: "0000000000000000000000000000000000000000"   # nach dem Merge: git rev-parse HEAD von main, 40 Zeichen
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
+
+Dieselbe Datei liegt unter `.vibe/listing/biologie-sexualitaet.yaml`. Offen bis zum Merge: `url` (die Adresse, die der Job `deploy` meldet) und die volle `commit`-Id. Fachliche Angaben `limits` entfallen (die App hält WCAG 2.1 AA und 360 px).
 
 ## Retrospective
 
@@ -395,12 +418,19 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Commit. Checkpoints passed: Recherche, Plan, Musterseite, Veröffentlichen (Ja des Menschen, erste Version ohne Runde 5, Feedback nach der Veröffentlichung). Nicht erledigt von mir und beim Orchestrator: Merge nach `main`, Deploy, Katalogeintrag, Issue schließen.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Direkte Nachrichten des Menschen an mich: keine; alles lief über den Orchestrator. Eingriffe des Menschen über den Orchestrator nach der Plan-Bestätigung: mehr als 3 (Ziel verfehlt): Klexikon als Quelle, Vorrang freier Bilder vor neuen Zeichnungen, Anspruch der Übungen (keine trivialen Übungen), 3D-Modelle und neue Tooling-Version, Struktur und Funktion vor den Übungen (Nachtrag 7), Entscheidung für Weg A (Übungen tief umschreiben), Veröffentlichung als erste Version ohne Runde 5, Anhebung auf Tooling 0.26.1.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Erst eigene Zeichnungen gebaut, dann Vorlagen nach Nachtrag 3 geprüft: Organbilder als Bearbeitung der Vorlagen, Rest eigene Zeichnung (Guess: nur wo keine gute Vorlage passte).
+- Der Name der Urheberin/des Urhebers in `licence`/`author` und in der LICENSE stammt aus dem Auftrag.
+- Pubertätsspanne Mädchen 8 bis 14, Jungen 10 bis 14: pro familia (10 bis 16), AOK, MSD und BIÖG-Heft nennen leicht verschiedene Zahlen; die Mitte ist meine Wahl.
+- Schweigepflicht der Beratung: „in der Regel vertraulich, bei Gefahr darf sie Hilfe holen“; § 4 KKG habe ich selbst nicht geöffnet (503), nur ein Prüfer über buzer.de.
+- Seitenfolge in Kapitel 2 alphabetisch (männlich, weiblich, Zyklus) und Größenvergleiche der Zeitleiste (Frucht-Reihe) nach den Angaben im Plan.
+- Die Anzahl der Übungen je Seite (4 bis 6) und die vier Aufgaben der Komponente `ZyklusTag` habe ich selbst festgelegt.
+- Ziel der Runde 4 (mindestens die Hälfte je Seite über Wiedergabe, keine erratbar) ist verfehlt: 44 % bzw. 56 % über Wiedergabe, etwa zwei Drittel der 48 Übungen gelten als lösbar ohne die Seite. Das habe ich gemeldet, der Mensch hat so entschieden.
+- `url` und `commit` des Katalogeintrags sind Platzhalter bis zum Merge.
