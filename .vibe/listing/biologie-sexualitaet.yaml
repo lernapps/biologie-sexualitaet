@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: Pubertät, Sexualität und Fortpflanzung
+subject: biologie
+strand: biologie/mensch
+grades: [5, 6]
+summary: >-
+  Die Klasse 6b hat eine Fragenbox. Mit Jona, Selin, Mia und Tarek lernst du, was in der Pubertät passiert, wie du
+  deinen Körper pflegst und dass du über ihn selbst bestimmst. Du siehst Bilder der Geschlechtsorgane, schiebst den
+  Regler durch den Zyklus und die Schwangerschaft und löst Aufgaben mit Rückmeldung.
+url: https://lernapps.net/biologie-sexualitaet/ # UNGEPRÜFT: die Adresse, die der Job deploy meldet, einsetzen
+keywords:
+  [
+    Pubertät,
+    Aufklärung,
+    Menstruation,
+    Verhütung,
+    Schwangerschaft,
+    Geschlechtsorgane,
+    Biologie Klasse 5,
+    Biologie Klasse 6,
+  ]
+creator: { name: "Oliver Jägle" }
+source: https://github.com/lernapps/biologie-sexualitaet
+commit: "0000000000000000000000000000000000000000" # nach dem Merge: git rev-parse HEAD von main, 40 Zeichen
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false

@@ -1,0 +1,163 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Von der Eizelle zum Kind
+description: Eizelle und Spermienzelle vergleichen und beschreiben, wie es zur Befruchtung kommt.
+competencies: [befruchtung]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Der nächste Zettel lautet: „Wie kommt das Baby in den Bauch?“
+
+          Am Ende dieser Seite kannst du **Eizelle** und **Spermienzelle** vergleichen und beschreiben, wie es zur **Befruchtung** kommt.
+  - type: section
+    id: einstieg
+    title: Zwei sehr verschiedene Zellen
+    blocks:
+      - type: figure
+        image: images/eizelle-spermium.svg
+        alt: Links eine große runde Eizelle mit hellem Rand. Rechts schwimmen fünf kleine Spermienzellen, jede mit einem Kopf und einem langen Schwanz, auf die Eizelle zu.
+        caption: Eine Eizelle und mehrere Spermienzellen, schematisch. Die Eizelle ist viel größer.
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+  - type: section
+    id: erklaerung
+    title: Wie es zur Befruchtung kommt
+    blocks:
+      - type: definition
+        term: Befruchtung
+        explanation: Eine Spermienzelle dringt in eine Eizelle ein und verschmilzt mit ihr. Dann kann ein Kind entstehen.
+      - type: definition
+        term: Sex
+        explanation: Zwei Erwachsene sind sich körperlich sehr nah, und der Penis kommt in die Scheide. Beim Samenerguss gelangen Spermienzellen hinein. Sex ist nur in Ordnung, wenn beide es wollen.
+      - type: table
+        caption: Eizelle und Spermienzelle im Vergleich
+        header: ["Merkmal", "Eizelle", "Spermium"]
+        rowHeaders: true
+        rows:
+          - ["Zahl", "meist 1 pro Zyklus", "viele Millionen"]
+          - ["Bewegung", "wird getragen", "schwimmt selbst"]
+          - ["Zeit", "12 bis 24 Stunden", "bis zu 5 Tage"]
+      - type: text
+        text: |
+          Eine Befruchtung kann entstehen, wenn zwei Erwachsene miteinander Sex haben. Dabei gelangen Spermienzellen in die Scheide. Es sind viele Millionen, weil auf dem langen Weg die meisten verloren gehen. Sie schwimmen mit ihrem Schwanz durch die Gebärmutter in die Eileiter. Liegt dort kurz zuvor eine Eizelle nach dem Eisprung, kann eine einzige Spermienzelle in sie eindringen. Im Kopf der Spermienzelle liegt der Bauplan des Vaters, in der Eizelle der der Mutter. Danach schließt sich die Hülle der Eizelle, darum nimmt sie keine weitere auf. Die Eizelle selbst ist groß, denn sie hat den Vorrat für den Start. Feine Härchen im Eileiter schieben sie weiter, denn sie kann nicht schwimmen.
+      - type: labelled-figure
+        image: images/befruchtung-weg.jpg
+        alt: "Dreidimensionale Zeichnung des Wegs der Eizelle vom Eierstock zur Gebärmutter. Marker: 1 Eizelle nach dem Eisprung, 2 Befruchtung im Eileiter, 3 Zellen mit zwei Zellen, 4 mit vier Zellen, 5 kleine Zellkugel, 6 Einnistung in der Schleimhaut der Gebärmutter. Gelbe Pfeile zeigen den Weg."
+        caption: Der Weg der befruchteten Eizelle bis zur Einnistung (3D-Zeichnung).
+        source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
+        licence: CC-BY-SA-4.0
+        author: scientificanimations.com (Manu5)
+        labels:
+          - { marker: "1", x: 16, y: 62, text: Eizelle nach dem Eisprung }
+          - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
+          - { marker: "3", x: 14.8, y: 14.6, text: Zwei Zellen }
+          - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
+          - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
+          - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
+      - type: text
+        text: |
+          Die befruchtete Eizelle teilt sich schon auf dem Weg in die Gebärmutter immer weiter. Sie ist dann eine kleine Kugel aus Zellen. Etwa eine Woche nach der Befruchtung beginnt sie, sich in der dicken Schleimhaut der Gebärmutter einzunisten. Dort wächst sie weiter, und die Frau ist schwanger.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Eine Spermienzelle genügt
+        blocks:
+          - type: text
+            text: Viele Millionen Spermienzellen sind unterwegs, aber nur eine befruchtet die Eizelle. Küssen oder Umarmen macht nicht schwanger. Dafür müssen Spermienzellen in die Scheide gelangen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      # ordering+
+      - type: ordering
+        id: weg-bis-einnistung
+        text: Bring den Weg von der Eizelle bis zur Einnistung in die richtige Reihenfolge.
+        items:
+          - Die Eizelle gelangt nach dem Eisprung in den Eileiter.
+          - Eine Spermienzelle dringt in die Eizelle ein, das ist die Befruchtung.
+          - Die befruchtete Eizelle teilt sich und wandert zur Gebärmutter.
+          - Die kleine Zellkugel nistet sich in der Schleimhaut ein.
+        explanation: Erst der Eisprung, dann die Befruchtung im Eileiter. Danach teilt sich die Zelle auf dem Weg zur Gebärmutter und nistet sich dort ein.
+      - type: matching
+        id: weg-benennen
+        text: Ordne den Markern die Stationen auf dem Weg zu.
+        pairsFrom: material
+        material:
+          - type: labelled-figure
+            image: images/befruchtung-weg.jpg
+            alt: "Dreidimensionale Zeichnung des Wegs der Eizelle. Marker: 1 Eizelle, 2 Befruchtung, 4 vier Zellen, 5 kleine Zellkugel, 6 Einnistung."
+            caption: Der Weg der befruchteten Eizelle.
+            legend: false
+            source: "Fertilization.jpg (scientificanimations.com, hochgeladen von Manu5; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Fertilization.jpg), auf 1280 px verkleinert"
+            licence: CC-BY-SA-4.0
+            author: scientificanimations.com (Manu5)
+            labels:
+              - { marker: "1", x: 16, y: 62, text: Eizelle nach dem Eisprung }
+              - { marker: "2", x: 8.5, y: 41.3, text: Befruchtung im Eileiter }
+              - { marker: "4", x: 23.8, y: 15.4, text: Vier Zellen }
+              - { marker: "5", x: 42.7, y: 47.2, text: Kleine Zellkugel }
+              - { marker: "6", x: 72, y: 22, text: Einnistung in der Gebärmutter }
+        explanation: Die Stationen folgen den gelben Pfeilen. Die Zahl der Zellen wächst, bis die Zellkugel sich einnistet.
+      - type: single-choice
+        id: zwei-faelle
+        text: "Fall A: Zwei Erwachsene haben am Montag Sex, der Eisprung ist am Freitag. Fall B: Der Eisprung ist am Montag, die beiden haben am Mittwoch Sex. In welchem Fall kann eine Befruchtung entstehen?"
+        options:
+          - text: In Fall A, denn Spermienzellen warten bis zu 5 Tage, die Eizelle lebt kürzer.
+            correct: true
+            info: Richtig. Montag bis Freitag sind 4 Tage, das schaffen Spermienzellen.
+          - text: In beiden Fällen, denn Spermienzellen finden die Eizelle auch später noch.
+            correct: false
+            info: Die Eizelle kann nur etwa 12 bis 24 Stunden befruchtet werden.
+          - text: In Fall B, denn die Eizelle ist schon da, wenn die Spermienzellen kommen.
+            correct: false
+            info: Am Mittwoch ist die Eizelle schon zwei Tage nach dem Eisprung und nicht mehr befruchtbar.
+          - text: In keinem Fall, denn Sex und Eisprung liegen an verschiedenen Tagen.
+            correct: false
+            info: Sex und Eisprung müssen nicht am selben Tag liegen, weil Spermienzellen länger warten.
+        explanation: Spermienzellen leben bis zu 5 Tage, die Eizelle nur 12 bis 24 Stunden.
+      - type: single-choice
+        id: eileiter-haerchen
+        text: Bei einer Frau sind die feinen Härchen im Eileiter durch eine Krankheit kaum noch beweglich. Welche Folge ist wahrscheinlich?
+        options:
+          - text: Die Spermienzellen können nicht mehr schwimmen, weil die Härchen sie antreiben.
+            correct: false
+            info: Spermienzellen schwimmen mit ihrem eigenen Schwanz, die Härchen schieben die Eizelle.
+          - text: Die Eizelle wird nur schlecht zur Gebärmutter geschoben, weil sie nicht selbst schwimmt.
+            correct: true
+            info: Richtig. Die Eizelle bleibt dann leicht im Eileiter hängen.
+          - text: Die Schleimhaut der Gebärmutter baut sich nicht mehr auf, weil die Härchen fehlen.
+            correct: false
+            info: Die Schleimhaut baut sich im Zyklus auf, das geschieht unabhängig von den Härchen.
+          - text: Die Eizelle reift im Eierstock nicht mehr, weil der Eileiter sie nicht holt.
+            correct: false
+            info: Die Eizelle reift im Eierstock, der Eileiter fängt sie danach auf.
+        explanation: Die Härchen schieben die Eizelle, weil sie sich nicht selbst bewegen kann.
+      - type: multiple-choice
+        id: befruchtung-aussagen
+        text: Welche Aussagen zur Befruchtung und zum Weg danach sind richtig? Mehrere Antworten sind richtig.
+        options:
+          - text: Die befruchtete Eizelle nistet sich noch im Eileiter ein.
+            correct: false
+            info: Sie wandert weiter und nistet sich erst in der Gebärmutterschleimhaut ein.
+          - text: Von vielen Millionen Spermienzellen dringt nur eine in die Eizelle ein.
+            correct: true
+            info: Richtig. Danach nimmt die Eizelle keine weitere auf.
+          - text: Die Eizelle schwimmt den Spermienzellen entgegen.
+            correct: false
+            info: Die Eizelle wird getragen, die Spermienzellen schwimmen selbst.
+          - text: Die befruchtete Eizelle teilt sich schon auf dem Weg zur Gebärmutter.
+            correct: true
+            info: Richtig. Sie ist dann eine kleine Kugel aus Zellen.
+        explanation: Eine Spermienzelle befruchtet. Die Eizelle teilt sich auf dem Weg und nistet sich in der Gebärmutter ein.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Auf der nächsten Seite, „Wie das Kind im Bauch wächst“, siehst du, wie groß das Kind nach drei Monaten ist."

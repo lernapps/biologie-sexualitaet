@@ -1,0 +1,138 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was sich in der Pubertät verändert
+description: Körperliche und seelische Veränderungen in der Pubertät bei Mädchen und Jungen beschreiben.
+competencies: [pubertaet]
+blocks:
+  - type: section
+    id: ziel
+    title: Die Frage aus der Fragenbox
+    blocks:
+      - type: text
+        text: |
+          Frau Berg, die Biologielehrerin der 6b, zieht den ersten Zettel aus der Fragenbox: „Warum sind manche in unserer Klasse schon so groß und andere nicht?“
+
+          Die Antwort hat mit der **Pubertät** zu tun. Das ist die Zeit, in der aus Kindern Erwachsene werden. Am Ende dieser Seite kannst du die Veränderungen der Pubertät bei Mädchen und Jungen beschreiben. Du weißt dann auch, warum alle in ihrem eigenen Tempo wachsen.
+  - type: section
+    id: einstieg
+    title: Die Klasse 6b
+    blocks:
+      - type: figure
+        image: images/szene-klasse.svg
+        alt: Die Klasse 6b im Klassenzimmer. Von links nach rechts sind Jona, Selin, Mia, Tarek und Frau Berg zu sehen. Jona und Selin stehen links, Mia und Tarek sitzen an einem Tisch. Frau Berg steht rechts hinter ihrem Tisch mit der Fragenbox und hält einen Zettel.
+        caption: "Von links: Jona, Selin, Mia und Tarek (11 oder 12 Jahre alt) und Frau Berg mit der Fragenbox."
+        source: eigene Zeichnung
+        licence: CC-BY-SA-4.0
+        author: Oliver Jägle
+  - type: section
+    id: erklaerung
+    title: Was in der Pubertät passiert
+    blocks:
+      - type: text
+        text: |
+          In der **Pubertät** wird aus einem Kind ein erwachsener Mensch. Bei Mädchen beginnt sie meist zwischen 8 und 14 Jahren, bei Jungen meist zwischen 10 und 14 Jahren. Das sind Spannen, in denen es bei den meisten anfängt. Bei manchen beginnt sie später. Merkt jemand mit 14 oder 15 noch nichts, kann die Kinderärztin oder der Kinderarzt nachsehen, meist ist alles in Ordnung.
+      - type: definition
+        term: Pubertät
+        explanation: Die Zeit, in der der Körper erwachsen wird.
+      - type: definition
+        term: Hormone
+        explanation: Botenstoffe im Blut.
+      - type: text
+        text: |
+          Gesteuert wird das von **Hormonen**. Sie setzen viele Veränderungen in Gang. Manche passieren bei allen, manche nur bei Mädchen oder nur bei Jungen.
+      - type: table
+        caption: Körperliche Veränderungen
+        header: ["Zeichen", "Mädchen", "Jungen"]
+        rowHeaders: true
+        rows:
+          - ["Wachstum", "ja", "ja"]
+          - ["Schweiß und Pickel", "ja", "ja"]
+          - ["Mehr Haare am Körper", "ja", "ja"]
+          - ["Brüste wachsen", "ja", "oft"]
+          - ["Hoden und Penis wachsen", "nein", "ja"]
+          - ["Regelblutung", "ja", "nein"]
+          - ["Erster Samenerguss", "nein", "ja"]
+          - ["Stimmbruch", "kaum", "stark"]
+      - type: text
+        text: |
+          **Warum ist das so?** Die Schweißdrüsen arbeiten mehr, darum schwitzt man stärker. Schweiß kühlt den Körper, wenn er verdunstet. Die Haut bildet mehr Fett, darum gibt es Pickel. Beim **Stimmbruch** wächst der Kehlkopf. Die Stimmbänder werden länger. Längere Bänder schwingen langsamer, darum wird die Stimme tiefer und kippt manchmal. Bei vielen Jungen schwellen die Brüste für eine Weile an, das geht meist von allein wieder weg, oft nach Monaten. Bei Jungen wachsen außerdem Hoden und Penis. Der **erste Samenerguss** ist das erste Mal, dass Flüssigkeit mit Spermienzellen aus dem Penis kommt. Das passiert oft nachts im Schlaf. Die **Regelblutung** ist Blut, das etwa alle 4 Wochen aus dem Körper kommt.
+      - type: text
+        text: |
+          Auch in den Gefühlen ändert sich etwas. Viele sind öfter gereizt oder traurig, und die Stimmung wechselt schnell. Freunde werden wichtiger. Das gehört dazu.
+  - type: section
+    id: merke
+    title: Merke
+    blocks:
+      - type: note
+        title: Es gibt kein „richtiges“ Alter
+        blocks:
+          - type: text
+            text: Die Zahlen 8 bis 14 sind Spannen. Ein einzelnes Alter wie 13 ist kein Maßstab. Der Körper beginnt, wenn er so weit ist. Wer früher oder später dran ist, ist nicht komisch.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: tim-spanne
+        text: Tim ist 15 und merkt bei sich noch keine Veränderung. Seine Klassenkameraden haben schon Stimmbruch. Tim fragt sich, ob mit ihm etwas nicht stimmt. Was ist nach dem, was du über die Pubertät weißt, richtig?
+        options:
+          - text: Bei Jungen fängt es oft schon mit 10 an, Tim hat die Pubertät verpasst.
+            correct: false
+            info: Pubertät lässt sich nicht verpassen, sie beginnt bei jedem Körper von selbst.
+          - text: Mit 15 muss er von einem Arzt behandelt werden, damit es endlich beginnt.
+            correct: false
+            info: Ohne weitere Gründe ist das nicht nötig, der Beginn streut weit.
+          - text: Wenn er mehr Sport macht und mehr isst, holt er alles schnell nach.
+            correct: false
+            info: Sport und Essen setzen die Pubertät nicht in Gang, das tun die Hormone.
+          - text: Bei manchen Jungen beginnt sie später als bei den meisten, das ist möglich.
+            correct: true
+            info: Richtig. Der Beginn streut weit. Wenn lange nichts passiert, kann die Kinderärztin nachsehen, meist ist alles in Ordnung.
+        explanation: Die Spannen gelten für die meisten. Bei manchen beginnt die Pubertät später.
+      - type: matching
+        id: zeichen-kinder
+        text: Drei Kinder erzählen, was sie bei sich bemerken. Ordne zu, was das Zeichen allein über das Geschlecht verrät.
+        pairs:
+          - left: Kind 1 hat die erste Regelblutung.
+            right: Es ist sicher ein Mädchen.
+          - left: Kind 2 merkt, dass Hoden und Penis wachsen.
+            right: Es ist sicher ein Junge.
+          - left: Kind 3 schwitzt mehr und hat Pickel.
+            right: Es kann ein Mädchen oder ein Junge sein.
+        explanation: Regelblutung gibt es nur bei Mädchen, Hoden und Penis nur bei Jungen. Schweiß und Pickel haben beide.
+      - type: matching
+        id: veraenderung-ursache
+        text: Ordne jeder Beobachtung die passende Erklärung zu.
+        pairs:
+          - left: Jan wäscht sich dreimal am Tag und hat trotzdem Pickel.
+            right: Die Haut bildet durch Hormone mehr Fett, das verstopft die Poren.
+          - left: Bens Stimme quietscht plötzlich beim Sprechen.
+            right: Der Kehlkopf wächst, die Stimme muss sich erst neu einstellen.
+          - left: Anna schwitzt viel stärker als früher.
+            right: Die Schweißdrüsen arbeiten durch Hormone mehr als vorher.
+        distractors:
+          - Jans Haut ist zu trocken, darum entzündet sie sich schnell.
+          - Bens Stimmbänder sind zu schwach und müssen mehr trainiert werden.
+        explanation: Pickel kommen vom Fett der Haut, nicht von Schmutz. Die Stimme kippt, weil der Kehlkopf wächst.
+      - type: single-choice
+        id: fall-stimmung
+        text: "Mia ist vor Klassenarbeiten gereizt und war nach einem Streit mit ihrer Freundin einen Nachmittag traurig. Abends war sie wieder gut drauf. Tarek ist seit Wochen traurig, isst kaum noch und will keine Freunde treffen. Wo ist es Zeit, mit einer Vertrauensperson zu sprechen?"
+        options:
+          - text: Bei beiden gleich, denn Traurigkeit ist immer ein Grund zu reden.
+            correct: false
+            info: Kurze Stimmungswechsel gehören zur Pubertät und sind noch kein Grund zur Sorge.
+          - text: Bei Tarek, denn seine Traurigkeit hält schon Wochen an.
+            correct: true
+            info: Richtig. Dauert sie lange, hilft ein Gespräch, auch bei 116 111.
+          - text: Bei Mia, denn sie hat gleich mehrere Stimmungen an einem Tag.
+            correct: false
+            info: Schneller Wechsel ist typisch für die Pubertät, Mia geht es abends wieder gut.
+          - text: Bei keinem, denn beides gehört eben zur Pubertät.
+            correct: false
+            info: Wochenlange Traurigkeit gehört besprochen, auch wenn Stimmungswechsel normal sind.
+        explanation: Kurze Stimmungswechsel sind normal. Hält die Traurigkeit Wochen an, sprich mit jemandem.
+  - type: section
+    id: ausblick
+    title: Und jetzt?
+    blocks:
+      - type: text
+        text: "Auf der nächsten Seite, „Körperpflege und Hygiene“, zieht Frau Berg den zweiten Zettel."

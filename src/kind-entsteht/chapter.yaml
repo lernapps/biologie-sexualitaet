@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie ein Kind entsteht
+summary: Du lernst, wie aus Eizelle und Spermienzelle ein Kind entsteht, wie Schwangerschaft und Geburt ablaufen und wie Verhütung eine Schwangerschaft verhindert.
+pages: [befruchtung, schwangerschaft, geburt-schutz, verhuetung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kind-entsteht/befruchtung/#weg-bis-einnistung
+        - /kind-entsteht/befruchtung/#zwei-faelle
+    - exercises:
+        - /kind-entsteht/schwangerschaft/#zunahme-pro-woche
+        - /kind-entsteht/schwangerschaft/#versorgung
+    - exercises:
+        - /kind-entsteht/geburt-schutz/#geburtsphasen
+        - /kind-entsteht/geburt-schutz/#fall-tabletten
+    - exercises:
+        - /kind-entsteht/verhuetung/#kondom-infektion
+        - /kind-entsteht/verhuetung/#fall-erstes-mal
